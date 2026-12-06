@@ -1,13 +1,552 @@
 {
-  "updatedAt": "2026-12-05T21:25:15.950144+00:00",
+  "updatedAt": "2026-12-06T02:34:21.978306+00:00",
   "articleCount": 250,
   "articles": [
+    {
+      "title": "หมอเค้ก Magic design เปิด 4 ราศีดวงการเงินพลิกฟื้น หมดหนี้ก่อนสิ้นปี! | The Bangkok Insight - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93c0NlMFlkOTl0NXRkRm15UlhPbFNpMWNKMlR0bVh4bEw1SU9wcE5LTWEtR1h3amFpaEtoVUhTVk1OcXU0dTFfMFUwYm84NjJOR0tYM25DRGVZbTJoWHNIUWhWOGZvdE1vM2ZpbWtHanBHcDB4RG9wUWFLQWRZUQ?oc=5",
+      "published": "2026-12-06T02:30:40+00:00",
+      "source": "LINE TODAY",
+      "category": "เศรษฐกิจ"
+    },
+    {
+      "title": "ภาคเหนือของเวียดนามยังคงมีสภาพอากาศร้อนและชื้นผิดปกติ ก่อนที่แนวปะทะอากาศเย็นจะเคลื่อนตัวเข้ามา - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdzJkaC01ZUNDX2RRWmtZSEtlNUN1Z2ZLNm5TbGlqMHRZN3BQMmVTZXFmdlI1MU1sQkI1dWhfUnZ3Nk1mMTdpSDJya05CTkNwdGZTSzFpd25LSnhDbFRKWTRXcWFURFFLVjZLemFZUE5zWUplc3JLWGdPaHZPZ3NwNXNqQnVvcDBSUUZjemRsVl9kXzA?oc=5",
+      "published": "2026-12-06T02:24:16+00:00",
+      "source": "Vietnam.vn",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "ต่อยอดการท่องเที่ยวไทยสู่ตลาดสุขภาพในคาซัคสถาน | เชื่อมไทยสู่เอเชียกลาง - bangkokbiznews",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VbDBVSW04SG1saTdKckFKNFUtMTl3Wk14bFo4THRWRHJXUl9mcHVEZ2x4SlU2Rl9haEJZYVZNQ0hNeHY4bmx1RlNMRkJFZW12aURoUWNZVlRqbVQxSzUzRm8taGlxUzA?oc=5",
+      "published": "2026-12-06T02:24:00+00:00",
+      "source": "bangkokbiznews",
+      "category": "ไทย"
+    },
+    {
+      "title": "Russian attacks kill 12 in Ukraine, injure children - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HWlNBNGhkcE1odFM3TGc0S1ZBTDUwNE94bDZKeVJqek1rMm1sM3JfdzF1cUNWWnNROGRSWDdpd3RTNXM1NU1OeG5OMTdaMG1qbjVleEd2WmVyZDRPTFRhUnpjOA?oc=5",
+      "published": "2026-12-06T02:22:45+00:00",
+      "source": "NHKニュース",
+      "category": "โลก"
+    },
+    {
+      "title": "สล็อตsuperpg1688สัมผัสความสนุกของคาสิโนด้วยเงินจริงได้ทุกที่ทุกเวลาไม่ว่าคุณจะเป็นมือใหม่หรือนักพนันที่มีประสบการณ์และลุ้นรางวัลแจ็กพอตใหญ่ที่สุดของประเทศไทยแห่งปีคาสิโนออนไลน์ที่น่าเชื่อถือที่สุดในประเทศไทย พร้อมสำหรับกีฬาออนไลน์และคาสิโนออนไลน์ ตอบสนองทุกควา - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU2VjMFpuMC1Nd29vekdvMUdDTlctOGozT2FOU0trS1h3NFNGWUFSazNtOUJkek1oeWZpSTc0cTVITzBSdjFfUkZnWXItNThTMlV1YTVDUHNhODdURGRUY0RvanNYU21Oc0JHVXNvZFBqRXZKYTBoOHJBQTl4V2d5V1RWaXlYeF8yRTJTckRPdUI2Ul9EdXNKWXh6Skk4WUE3cVdyNUdZX2VCRUstLTFZQ1JuYWNJVmotYXBaWg?oc=5",
+      "published": "2026-12-06T02:19:15+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "สุดสลด! ไฟไหม้รถบรรทุกกลางอุโมงค์ทางด่วนจีน รถคันอื่นหนีไม่ทัน ดับ 26 ราย - แนวหน้า",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIcU9ORXp0WENMTEpiRDVWSVFRRjBpVHk2c3Job2lPeHp3VmNMeXR2c0RwQVhCTVByS3AxdVlNT05zTm00SGhnd3hnTzF3TG5FcDVOVnpoMA?oc=5",
+      "published": "2026-12-06T02:19:06+00:00",
+      "source": "แนวหน้า",
+      "category": "จราจร"
+    },
+    {
+      "title": "สรุปดราม่าวันวุ่นวาย แฟนบอลปิดถนนทำ\"ผีแดง\" เกือบยกเลิกเกมเตะโคเวนทรี - เดลินิวส์",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SWG9YRFFLbWhHMWN5Q19ZTzZxenJNVnV1UzBNUmxnd1ZhbXZ3c09mZVBVeEdDajdTYnpQUFRoYTJ6UGpYU3cyRWprclN1dVlWQ3Jj?oc=5",
+      "published": "2026-12-06T02:17:00+00:00",
+      "source": "เดลินิวส์",
+      "category": "จราจร"
+    },
+    {
+      "title": "“ดีลเดลต้าไต้หวัน” หนุนหุ้นอิเล็กฯ! โบรกชี้ DELTA-HANA-KCE กำไรรวมปี 70 โต 40% | ข่าวหุ้นธุรกิจ - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFBrVTVWbkJ4Q3Z4SzlTZHFvQ1FTV25KMXpGbmNUeDRkN3U5T21KWkdCbmdNdGluSHR2SElmbC1WdlRjamVLSDRwRVZTQ1lEVUswNDIxRTFzRXduZVVVQWNibEtBZmtDLVgzblJnLXlZRHRkaVlyb3dkZTNnbU5JOQ?oc=5",
+      "published": "2026-12-06T02:16:48+00:00",
+      "source": "LINE TODAY",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "ที่ดินที่วางแผนไว้สำหรับการพัฒนา: หลังจากช่วงเศรษฐกิจเฟื่องฟู แม้จะลดราคาลงอย่างมากแล้ว ก็ยังขายได้ยากอยู่ดี - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQakYtTW5tRDdPTDRpRUs1NTRzQ3ZWakk2RE5razUtUVZZN1VPR3VBa0hqSElfUHhFNldpS2NWa2dudnRWMGV4bUR3N2ZYX3haeURJZm9TU0d1NVU4dl9IODBiSUJnNUJTVkRRNldsNU9ERFNRaDBYbUlYUDJhRFNyTjNpWlBpTjg?oc=5",
+      "published": "2026-12-06T02:16:11+00:00",
+      "source": "Vietnam.vn",
+      "category": "เศรษฐกิจ"
+    },
+    {
+      "title": "มข. สำรวจผู้ป่วยสโตรกอีสาน 1,292 คน พบเพียง 49.5% รู้จักสายด่วน 1669 - ขอนแก่นลิงก์ Khon Kaen Link",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Tdmc3SGkwdW1td3ZPclpaNWpvbHByOWVFbm5BNlZtdFBYeGdCdjctUDNQUG1RcU8wNnVyS2pmbi1NVTQ2SFZpbTZzZzdqdW9oc0VwWA?oc=5",
+      "published": "2026-12-06T02:13:45+00:00",
+      "source": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "[วิดีโอ] พยากรณ์อากาศสำหรับวันที่ 6 ธันวาคม 2026: แดดจัดทั่วประเทศ หมอกลงในตอนเช้าตรู่ทางภาคเหนือ - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHVVWVhyMzFzQWFqNDd3THRXUzluamlJTkh4aHRONWNJakpYbkNfdEt1ZzNhbFNOeHJ1cnJRYnZwcTVHNEFSTFI5dUVlTmpnazlKT2hhN0pxdUN1ZU1oVEFPVTV6NTRyVUVMdnl4QlU0RFJtN3E5dkhoMUtVMGlxLUVBWFJJa0V1cE1xMzhHcXZYYUpHZm1vTThuZnprVU41Zl9jbWd4QzhqVlVMbWFGQWhybw?oc=5",
+      "published": "2026-12-06T02:10:35+00:00",
+      "source": "Vietnam.vn",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "พยากรณ์อากาศสำหรับวันที่ 6 ธันวาคม: ฮานอยจะมีแดดจัดในเวลากลางวันและไม่มีฝนตกในเวลากลางคืน ส่วนโฮจิมินห์ซิตี้จะมีฝนตกประปรายและมีพายุฝนฟ้าคะนองในเวลากลางคืน - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRE12eFpEUmhvaGxwWEV4SUdPcGtLcGg0UWN3YWlhS2Y1Wlp5NEpaeV9pb0lSM2dablQ2b29JU201bjNXMWlxc1EtS2huWjBwS0w0ejd4TlFoUlBQZF9JbUFHRVF2NUJNb2lob2RrSUNpYXo4M3NiLVRLZkhaVlU1QVZuZVY2N0xXSXFhT2JvaU1tdVlLTWJXbHRvQXp3dGhzX2hWckcxOW0zN2pFcF8zVUZMdWJ4QlpqclRqcDNQT3RJNUwtRkxNM0JiQ01PV0xGUnhJ?oc=5",
+      "published": "2026-12-06T02:10:34+00:00",
+      "source": "Vietnam.vn",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "pg365สล็อตและมีโอกาสสัมผัสความสนุกคาสิโนด้วยเงินจริงไม่จำกัดในคาสิโนประเทศไทยทุกวันโดยนำเสนอเกมไพ่ที่น่าตื่นเต้นที่สุดและมีโอกาสสัมผัสประสบการณ์ความสนุกคาสิโนด้วยเงินจริงไม่จำกัดในคาสิโนประเทศไทยทุกวัน ประสบการณ์การใช้งานระดับพรีเมี่ยมและการบริการลูกค้าที่เป็นเลิ - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLUpQUUpFcmxwMk1IMGxHUUtGczJ0UkRNanB6UXE0UkNZSHZYb3FqSDRuQmdNTGo4NlMwMGt5OE5VWEpNNlRkNzhhbUJQaDV1RkVFNWtDdmQ0SU9RanVFcEdEN0ZtNFNfWjYxVUdQNjFPVVVaMGVJczZfNW92cUg0bjhuQklydS1GRk0zMkdKb2hmY3dfVDh5dnZPZ1h5MnFPeENXWWpFWTJ1V1JtNkE?oc=5",
+      "published": "2026-12-06T02:03:17+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "เจาะลึก \"TH-AI Passport\" 1.6 พันล้าน ชนวนศึกซักฟอก \"ไชยชนก\" - Thai PBS",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QLURQTzJwWWJSSlZYckd1bnJreGpjcWRkS0toTG50bFI5UFlZdkRSUjh0Q1pVdUZsRDBDZEJoNzBnSG8yOGhsdU9idF96Vms5V01zb1JKdVU?oc=5",
+      "published": "2026-12-06T02:00:00+00:00",
+      "source": "Thai PBS",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "สัญญาณเศรษฐกิจไทยปลายปีดีขึ้น ดันยางพารา มัน ข้าว ราคาพุ่ง - INN News",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XNnY5a1BfdDhLbHNMOXhCQ0FGS3Fmck1DNTlQc0oyQ0RDaDNZS1JYUmFsSHg3S243ckd3RVFJbnVoVlpXQkVVRHVwaFdVR3pIYm15eEN5SQ?oc=5",
+      "published": "2026-12-06T01:55:00+00:00",
+      "source": "INN News",
+      "category": "เศรษฐกิจ"
+    },
+    {
+      "title": "เกษตรยุค AI เกษตรกรต้องเป็นศูนย์กลาง - ช่อง 7",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jcFpFTnF2WUg0dUUyT0FPTHpwRzM3RWtOR0lWRjB5VmVmb0NDcC1kaDNmeUg1bTgxZnRHaVdDUkpBNjE5LXJsZDhWNA?oc=5",
+      "published": "2026-12-06T01:52:30+00:00",
+      "source": "ช่อง 7",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "กองเชียร์ฟุตบอลแชมป์7HD ลุ้นแชมป์สนุกแน่ สภาพอากาศเป็นใจ กรมอุตุนิยมวิทยา แจ้ง กทม. มีเมฆเป็นส่วนมาก ฝนตกบางแห่ง วันนี้ (6 ธ.ค.) | CH7ON ช่อง 7HD - ch7.com",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iTHFXZ0xNVUJaT1RZUzlkYV9ucVRaZVNSWUlpbzlqRUlIN1ppS2tDYXRpbnBUWXNKQllwTHMza3JWTnExRm1zZUtZaw?oc=5",
+      "published": "2026-12-06T01:49:09+00:00",
+      "source": "ch7.com",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "pg ฝาก 100 รับ 200สนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 สัมผัสกับความสนุกของคาสิโนด้วยเงินจริง ค้นหาเวลาที่ดีที่สุดในการเล่นกับเราขอให้สนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยปี 2026 สัมผัสความสนุกของคาสิโนด้วยเงินจริง ร่วมสนุกที่คาสิโนด้วยเงินจริง - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcXh0SHVRM3kyODlCTTJ0bV9aWGdibGZKSUQ0SmZ3ZmRfanA4U21wTmJwWW5Nc01aVFV2TVRDVE93eWJDR2NobVNFZzJHT2lseGt2Y0hIcjg5NU0zWDZQcU9jbGNfNjNDaTItNC16MklxVDZBWkYtNWc5dXMzdlU4UDZvVERaZTUzT3BHM29ISkI2bG9OSVZCcUE4Mk1uVVpQZURjcjRtWV8yakxidmhfanhCRFF1X21CRVFpN0g1bDRzekpMX0E?oc=5",
+      "published": "2026-12-06T01:48:22+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "เศรษฐกิจไทยปี 2570 พระเอกคนใหม่ ความหวังครั้งใหม่ และตอนจบที่อาจเป็นแบบใหม่ - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OaE51VmZpQ2lqbU5kRU5HNE9oMXY0VlVxV0E4dzA1ZVhoZXg4ZmdncUVBT01oQzJkam9pbHY4cjVacDFvS08tNjBEclBNb1ZmYWtEZ2NB?oc=5",
+      "published": "2026-12-06T01:44:18+00:00",
+      "source": "LINE TODAY",
+      "category": "เศรษฐกิจ"
+    },
+    {
+      "title": "superslot77 เครดิต ฟรี 50ค้นหาเวลาที่ดีที่สุดในการเล่นกับเรา ประสบการณ์ผู้ใช้ที่ได้รับการปรับปรุงอย่างมากได้รับรางวัลใหญ่แห่งปีของประเทศไทยค้นหาเวลาที่ดีที่สุดในการเล่นกับเราและนำเสนอเกมไพ่ที่น่าตื่นเต้นที่สุดผ่านอินเทอร์เฟซที่ออกแบบมาอย่างดี - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWkJpZVRjY2tyaVlDVGh1ODkxd1RsWUV4cnFiTF9Jb0l6ZVFYcEFneXZmRW5pekx3UThjUzhKX3RXUEVwaGt0dkk1aUQtS2ZyUXNmdWJVeVVpb1B1TmZFUUpYTTJVUVlGV2RUU0NabjdpLXdYUjAxTThnd0NBdmFISXYtWFlWaE95WUVZS3FLZ0RyVFhtQ0ZTSlFERXd6WDlBY1BlWjQ0dlpYYWNxZDBOQlBSaUV4NE9ab2h0MzFNdzlUUWhXSzQwTlZlZ2pac0ZZZVlOeGFzMlNLUXBpTjduV25YWFgwZXZzT2FZb0JKMzk?oc=5",
+      "published": "2026-12-06T01:40:30+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "xBloom เดินเกมรุกตลาดกาแฟไทย ชู Coffee Ecosystem ครบวงจร - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SSkNBLU1VRWlHM09YVkExekpOeFJDc3doOEZlcHpQdmp0Y3lJV0tZZy05dkMzYjZYcTJzVE9DR3JsMXFiWlVKNkJXQWdEVnlqQ3N3dUFzRmhHd2g1UEFDUg?oc=5",
+      "published": "2026-12-06T01:37:00+00:00",
+      "source": "ผู้จัดการออนไลน์",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "กรมอุตุนิยมวิทยา. . รายการอุตุนิยมวิทยารับใช้ประชาชน วันอาทิตย์ที่ 6 ธันวาคม 2569 เวลา 08.30 - 09.00 น. วิทยากร : สุรจิต จิตอารีย์รัตน์ ผู้ดำเนินรายการ : จิดาภา เพ็งสุข ผู้ควบคุมเสียง/ รับโทรศัพท์ : ปุณณภา เอี่ยมสกุล/พรปวีณ์ เทียนคำ ควบคุม Facebook Live : จิดาภา เพ็งสุข #กรมอุตุนิยม - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi6AVBVV95cUxNa1RDU2dIaGpDejY3S2xIQm1xZk0tRFNVTVBsSHlsbWZjNFVNSHVESkNmVWVvM2JPYVd5dThtS01JdGFHb1B2ZG5kaFVHTldHanBKRGVmZnYzS3VVOENGcWV5eHFmanFhNGdpZFdRc19ycmpqd0VSWHo3VlFuaXRjU2NyQkppdEQ0eE4zZTZQdGM0Sl9FbExqN19sa1diaWRwZ25PMndBLVZ4MnI4eGt1WV93bmN4XzlnZTV4S0dCLU1zVjVINElaQ0NjRWVPMVJweDlOZGZxQlEtdEppZW9Vb0tfT2FvSGFfcWJPbmo0QlJ4Mk96WE9DMDFvVG52Z2lEX1prRFIzRzRPSkJoQWRUNGJiYjBqZ3FMRDRSaVJaaERHNW0tZGZwX1hyOFVKM3dSU0Z0a3RqS2RYZ2VRQkhKZjlFUUFlSUxvNUFQQzBHb1hoNGtZc1hqOUUtSVZWNG9qNnJGbDJCTVVjVTBvd1M2aHVidzNVWkJUcmM5OGlhM2FHdjhxbTNnU1I1S1kxNTdXcGl4SlhlaExiT0lqaDF5VTZ0RVV6c29WRmFxbjlwRGhEUzMxc0hFTl9HQlFtT2d5V2xWRm1JVktvUmVPcVJURzdCeUJlSzdQZnE5Z2xOTWJ2a3RiZWV2WUFDdWVyOWI1UEY5TnBtOVRMUURIUmNacEo5SHFDd3c1ejlGRlFRTlFvTkJQU0xoYzVCUWprLXRBVGZkQjlOODFRQVRrUkw4Nm12MEFXbDdQcHlRamp1WkFEenV6WkFjN0s2YzhzajRmQXZPZDN1cGEzX0k4cnU4czRJNUxOTU1zaWRSM05SRVNDRnBQZlNMZHJob3ZzTkxhU2x1NUVNQm8zNjZmODVDaDRjamM4N2tuQ3NwUjNKVElZUTk2cGJkdXR2RU9yNlhUM1Q1Y2UwN3VvQ3QwWW55V1pybG94N3ZvaVRpNGw3T2kyd21iaGxXZnhrb2dzb0RIdms1dTVyMTE?oc=5",
+      "published": "2026-12-06T01:32:39+00:00",
+      "source": "Facebook",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "พยากรณ์อากาศวันนี้ 6 ธ.ค. 2569 ภาคใต้ฝนตกหนัก - เหนืออุณหภูมิลด - TNN Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94VGVVZ2l3cHByMU1EN09XaGQ3UDVtOG9RdG9ySHliZTVVZFpGYzBWem5obEh6RGVMeGZGcDhSUjNtaVBMdlpMQ24zWDFfQTl0SEd3?oc=5",
+      "published": "2026-12-06T01:31:33+00:00",
+      "source": "TNN Thailand",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "pg เวอร์ชั่น เก่าเข้าร่วมความสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 ที่นำเสนอเกมไพ่ที่น่าตื่นเต้นที่สุด โอกาสคาสิโนของประเทศไทยจะทำให้คุณตื่นเต้นทุกวันร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 นำเสนอเกมไพ่ที่น่าตื่นเต้นที่สุด เดิมพันเล่นง่าย พ - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVWQxZGxMb2xZX1lFZ01felB0UFA2VTFZWDBJWFVzZG11Zi1kSzJQNmRQOVJYVWx3WGQtVnBqaWU4UUVYN2ZVNER3Z1dMR2J2UjJVbmRYYU5iSk51b2Njd3VjOEFUSXZuRUFmT1NuTUtSTGhWaXg0U01heEl0TVBzTFc2d0JBVzY2M05RdlpYdGRfZXhiaW5qQm9kazlaaFMtbTJZTllScmVJNWU4M09aTWlMTHZhTHQxTEJGT1VJeE8zeVRndGp0M2ZQVTlPcW5EcGNPLXJUdjRNMGRHWmxjOXkwZXBhVGZldGpyZFlDUE8wcVNuYk43c1M1M2plVzEyMTMweVJnN0o3cnpKNkE?oc=5",
+      "published": "2026-12-06T01:23:47+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "ตรวจหวย 16 ก มภาพ นธ 62คาสิโนออนไลน์ที่ได้รับความไว้วางใจมากที่สุดในประเทศไทยพร้อมทั้งกีฬาออนไลน์และคาสิโนออนไลน์ที่ตอบโจทย์ทุกความต้องการ สัมผัสความสนุกของแต้มฟรีและทดลองเล่นฟรีที่คาสิโนที่ใหญ่ที่สุดคาสิโนออนไลน์ที่ได้รับความไว้วางใจมากที่สุดในประเทศไทยพร้อ - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRG85OTBnQy1yVVFhZ0s2QTlLOVpFMXdlY19NVFlNc3hya1FzSGFZbWtEdldWMHowSnVQQURUbW1SWWZ4VFQ3VU1CcmNJNjdLaVRBOHJSWmI2RnV2eHNyUmd6OUVFYkEySkFZRmFlbHNCSWZqemtLUnhzbzF2NUR3T0hKOExIcUpWNXZCY1hOeHNpdmIwNTJrSW1VMU9YalQtTHBlbmU2MS1ERVdsdXpxVFcxcC1LRkg4NkxaMHBqTWkwSE5Ia2FZZnlmUHZWdF95N2VJNHp4YTNrQlZ4U21ybVdEb1VmeVhDcmw5aW5wYnJqSGJtUFBHMG43MGpqanMyaVlORk95Q1RGZmpkd2NtUFM3TEQwMmhPQkcxUTFGUm9VQQ?oc=5",
+      "published": "2026-12-06T01:23:26+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "โอสถสภาโชว์ศักยภาพองค์กรไทย 135 ปี คว้ารางวัล Deloitte Best Managed Companies - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5adE9adW14MlhEVk5KMGxraTF3VnBRN25CQldGa3pMTWtIdnNJX2hYUTUwSm9ydUZ0M3dudWUzTjBxZXRnNDRkZjQzVWVqbVhPdWt0djlpX21kU2FJUVMwdA?oc=5",
+      "published": "2026-12-06T01:21:00+00:00",
+      "source": "ผู้จัดการออนไลน์",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "CMG เปิดตัว “CMG Privilege” สร้างประสบการณ์ชอปไร้รอยต่อ - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DYmpOZGF4Y29SMnpEMXBXbDlKcDRGVkRhQ1JraXpMWTFkQThtblBUT2V3QU00ZEZHTHhUdkNqcWk5VFQxUUVVbDJEc1FLT1JxS0g5cFFrX2VXenRGdGlYaA?oc=5",
+      "published": "2026-12-06T01:19:00+00:00",
+      "source": "ผู้จัดการออนไลน์",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "สมัครsuperslotล่าสุดเข้าร่วมความสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 เกมไพ่ทุกเกมเต็มไปด้วยความตึงเครียดและความตื่นเต้น เพลิดเพลินไปกับประสบการณ์ที่น่าตื่นเต้นร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 เกมไพ่ทุกเกมเต็มไปด้วยความตึงเ - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQkhuQmZNV1FweHdGNndLT3RuZlhMTDFzYzd2UkpiRlBfcVRDZ1ZNVnFTRjdXRGtFb0hGSHRPa0NiYjYwU1RSRVdPcGQzal8waGhKb0ZmbTZFcjJGTmNqazdlSkdzbjdQZjBlSFVQTkdjclBHUzlQbnh0ZkpGTThlcE5TRm5vWGNnZGpTdWFuWDR6VWFhQU5UQkdNNENwR2lDUlB4WkhocUtjRmF6Z0p5UklIQXJBcnRVNnhpUHdxaERpV2RlOWY4ajVsOWpiLTVoOHhzN2NjWUswQ1VGZGVhdzhLc0NkamNKcTlmZ0JDc2lrRFc0WDE5eGhqYzF6MGs?oc=5",
+      "published": "2026-12-06T01:13:00+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "ซีพี-เมจิ คว้า Thailand’s Best Managed Companies 2026 - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hWjNsb0hILXhZUjFqeTBYeE5haHRHcVh5R0N5em1mRnU4Q0dfcU11R0tZSnFDMkIzVmJ2TmZUaDNVYlN2WkpXUlFuRFN3bWZCdjBpQzhZMnIwU2JSbDhfVQ?oc=5",
+      "published": "2026-12-06T01:12:00+00:00",
+      "source": "ผู้จัดการออนไลน์",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "Armstrong World Industries (AWI) Stock May Be Fairly Priced On Housing Demand News - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlJRTFZ2MGhDeTFpNWNjTzIxLVF0THVZOEI0YjdqRmVWY3pqZUd0RG5kRmNkRWRLX1NQSEVFVmRYMDFoemVGVE5ncUtmTEJkWE9LWi1ueFZ0MUVGVkpaSGtFTTU1WmNjYkV3clQtbkhqMTZhNjdXcGdCYjFkVXB1M21lM3dIWFFaTkk5NXlqYWduWXFYNGJUN192MnRNd2x2Y2pJ?oc=5",
+      "published": "2026-12-06T01:09:00+00:00",
+      "source": "Yahoo Finance",
+      "category": "โลก"
+    },
+    {
+      "title": "เมื่อวันที่ 6 ธันวาคม ภาคเหนือยังคงมีอากาศร้อนจัด โดยบางพื้นที่อุณหภูมิสูงเกิน 32 องศาเซลเซียส - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzVzcEg5aGh0Qzdhcy10NFhsZHFhczRxbHFfQ3l6NmZpLWpGUkR4d2tfYjh3ZVE5eU5WeXc5ZnFmZVJ4endNdnpkTG5XNnk0SnJJSEh2Zm9QZFRzWFpuVVBnSDlkREpZNmN3MzNXQ0o0WmpQQXRBYTJiODdTRGpRR2dLTlFYQ2VxWFlj?oc=5",
+      "published": "2026-12-06T01:08:06+00:00",
+      "source": "Vietnam.vn",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "สภาพอากาศวันนี้ ภาคเหนืออากาศเย็นถึงหนาว ขณะที่ภาคใต้มีฝนตกหนัก - Thai PBS",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWmVUTGJrN1hFbUlmdXN5ckNQZ1pUR0JyMUZIbXRqZFlLdndCUExUSHN1Q21XSmo1dHBaY0pOMDUwQnN4TlZ6a2Y2alBlbTByRjdKOHNQQWI?oc=5",
+      "published": "2026-12-06T01:05:12+00:00",
+      "source": "Thai PBS",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "เซ็นทรัล รีเทล ส่งแคมเปญ “Central Retail Season of Giving” ต่อยอดอินไซต์การใช้จ่ายจากเดอะวัน รับเทรนด์ลูกค้าช่วงไฮซีซัน - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qN1NnMzJJZ1ZHdFhwYVk0T3ZwVjlEb2ZJWEdzQXUtaVhtX2tLMEV0MVNZTk91dE9ndFp5bDRWeU5IT1J3TkpGUkNPUnZwcVplSFpsNkZidDRrLVdaV19PRg?oc=5",
+      "published": "2026-12-06T01:05:00+00:00",
+      "source": "ผู้จัดการออนไลน์",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "‘ภูมนตรา' เกือบเจ๊งแต่กลับมาได้ 'ร้านนวด' เดียวที่ได้ ‘แบรนด์ดังภูเก็ต’ . เบื้องหลังความสำเร็จ “ภูมนตรา คาเฟ่ แอนด์ มาสสาจ” จากเกือบเจ็งสู่ ร้านนวดเดียวคว้า “แบรนด์ดังภูเก็ต” ธุรกิจนวดไทยพรีเมียม ชูอัตลักษณ์ท้องถิ่น ยกระดับวิชาชีพนวดไทย สร้างงานแม่เลี้ยงเดี่ยว . ความบอบช้ำของภาคการท่ - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi_AdBVV95cUxPMnB2cEtwT0tvd2tpUVQtSW1EbWVyTnk3NVJzbzNtSlp3bjRMeHVfU0M0MFRyOVNaa3Nad2ZDRVFmb01pVDJqZU1xN0djQVZlMENLb2wzdy16eTFtNWlrbUVOZlpBYlRtRHdsVUxuTGtCMzhmNW9NN1EtUF9OR1RVaUM2NkpwZXlxMW93MWs1XzJMTHUyTXVwSnBhSWJiUDB5bUEwdmJ0M044ZVduT1RHckxQTUpQVlN6R2xheGxhcTktTGwtazhIejVHNzF1dmVsTWh5T2FaVkt2aTFBSUxYRm9SMkxZM0tXWHQwejFnM2NzSXh0aEQ4SjR3MmIxWExNaFJEcFZMNDZaWFZ0UEVRVjRZSXExelFUb1VtRldOQ2ZJd1BPZUE2VDJpVzJ6OVRFaUh1Q2dET3ZydG5QUkNwdmZNMWR4NkdxQjg0Y1gtdVNIeWJ4TWQ4eTFwSTRueHZBWmRTcHFBZzBKaGhBTmhvRlRQM25rZHZBNnQ3SWZkWGx2RUxkSXBVbFlhZS1hU1JRQWNtdlRGUEZQRG92SEtNMkQ1cDFYUGxldjFyS1ZlbHVoVzZPNTRndkQ4R0tuTld4aUd5QURQTjk1dGNCM1ZHaFBwQ01SRUhPNERRcUM5MEJEeGhhNTk3aHk3M3g4amdtZ0Fhemd4QTJtZHVvWDZKVjBVZ1NrODVRNVBvNVRuNzFveWxzbUZ1TFYyWkdIN2lCWnotNm05SDFPelZTSkRralVaa090RWhWVjRGY1htR1BVXzVXajFCWDdLbXl2czlISjBOVVRCeS0yMHBRVUFJTnFvdk9EcENSTy1EUjBHaXBlR21tSVQ3OTRYa2dhbGs0d1BNaElWZWlJdXNtOHFFVUdRd1pHeFFuQjctbmxhVGtPZUx0b1NzcVUwTTdVSTFpTTZaR2NOaVdCOVRrOWNfOW5PWko1cXdULXZocXlRTjNSeTdHOWkydEZZNWVWWUl0MEpRbTdkbUQwLXVVSDJaUXRiM2hzRFFVVVAxR2pnNUs0ZGpCSnhOcnFDa2pwWlB6WW5raTdVSzJUZlA2dldGUlVqLXBPQjh4OHJkcm12NEpXSy1HLWp1NFp0UC1wcGpKN3h1djVCQlZXbGV6bTdjWTVlSjFfQXJCY0VvbUl1OERReUZsOEFFbnA5QVE2dHR0MDJXVm5TWDBvUmxuOTdBLVhtRW1fa0p0OU51dDlDeUZ6Z252N3M1bUxaYXpfU3B4U3dYcW1NM1FZanRaTU5Wa01KOTJ2T0J3UDIzeHJVSHV5a01LWTREYjNOQUxxQ2k2TGxiMERMeHNmVEdnN3dEMUZCcFNyZnRJZ2xVaktoZDZfWDhkMFA3OWRRQU8?oc=5",
+      "published": "2026-12-06T01:04:47+00:00",
+      "source": "Facebook",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "ชี้อนาคตธุรกิจการเงินยุค AI ต้องขับเคลื่อนด้วยซอฟต์แวร์ที่ปลอดภัย - posttoday",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JZzk1eVNMaHZSenRkSHlselRVSlU2cHZQSDkwOERRUGxtakRrcWZGc2NsMkg4V1FpUUY5X0FycXdTVEJQU09VazlSQmJoc25lYWVBTg?oc=5",
+      "published": "2026-12-06T01:02:00+00:00",
+      "source": "posttoday",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "เศรษฐกิจอินเดียไตรมาส 2 เติบโตสวนกระแสโลก อะไรคือเหตุผลเบื้องหลังตัวเลขเหล่านั้น - bangkokbiznews",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nYVB6TG5tcFVqbS0xanF5TUxZLThISlZqbElSeENraDVlSW5CRE1aanFlOGpzdjYxXzI0SHR2bmNWUExSSjg3OWNoSUJwS3RKNzZ5eHVnTjFNdw?oc=5",
+      "published": "2026-12-06T01:00:00+00:00",
+      "source": "bangkokbiznews",
+      "category": "เศรษฐกิจ"
+    },
+    {
+      "title": "SAPPE คว้ารางวัล Thailand’s Best Managed Companies 2026 ต่อเนื่องเป็นปีที่ 5 - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjMWl5TkwtblUxRjdTSVJ0MG5td0o1M1hCQkFOVW55TExNR3lSakxJMEl0bnNrRXJnemxral9CeEVHMWEtVlpjTVp5QlpqcV84SVRBTDB4dzYtSEd0Z3BjTA?oc=5",
+      "published": "2026-12-06T00:58:00+00:00",
+      "source": "ผู้จัดการออนไลน์",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "Convoy of Venezuelan Opposition Leader Machado Targeted With Stones, Bottles - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ3Zxcno1S1diMzNkMHJDVVpWRTlsUU83M2dJanZpZTI5U1VSZ3BxYVU5em1sN1N2NUZJZGgwSG9Ycm5NX0o5bF9feXZGX1ZJa0o2MjJ2MXRpWlV4bzlmZ3dBQjJ3VEllQzNZS01yamJDWkk0d19RblVzYWw2akRBbkdjbzd1NERzZmMwZS0tNURJRnpMcVNrVmdrWm9QRmtybGZOQVBPY0hoNlpFVXVpOW5sSVlobmlQVzlqUlM2ZVVzZkxfVnF0Ng?oc=5",
+      "published": "2026-12-06T00:56:55+00:00",
+      "source": "U.S. News & World Report",
+      "category": "โลก"
+    },
+    {
+      "title": "Anniversary of Bondi Beach Attack 'Very Difficult' for Jewish Australians, PM Says - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNER1VFRuWU9QVU12V1BBR1NaOWdvZnIzb0xVLVZXRlZiZ25Hdkt6eXJSMHc3N3VQZEJ0eUZtNVU5YU9EVUJDVWsxVWxCdXBGdDljOWlFOTZFS0s5NXYxNTNwZzFMWmZfVW5YdzJHS2FWQUZnbFQxM2RreEpqbVQxRjk1YXgxRVRqZk9CeFBhZGgzUVhjTzVibktLOEZ3YjNIcVN2M0hSc3ZZWGIxWGU0NmhublpQNkgwTXJuNUFLbVZNLXFxWVBjNC1nRVYwZw?oc=5",
+      "published": "2026-12-06T00:56:55+00:00",
+      "source": "U.S. News & World Report",
+      "category": "โลก"
+    },
+    {
+      "title": "ดั๊บเบิ้ล เอ เผยกำไรQ3 เพิ่มขึ้น 61% มุ่งหน้าส่งออกสู่ความยั่งยืน - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HLVlTZHZwUGlRandLY1BiNHV6UjMzdTZ0bGVYR0lnSGVPVF9WLTV6NFpMOWNmREJPMGRfQ1hoV0kxaWNTS2NZTlFmRlBzQTFTRWlTeDIzQ1Zoc2xMUEEtZg?oc=5",
+      "published": "2026-12-06T00:56:00+00:00",
+      "source": "ผู้จัดการออนไลน์",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "Club news: World World II Book Club discusses U.S. Army and Navy nurses, Senior Dems host combo meeting - Northwest Arkansas Democrat-Gazette",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN3RsN3NaNzV5bmx5T2JuYVhBaGlvZ1FqSXNXdUNVOUttRjhFOHZKSUllSFpDbXJ0STBkcVhDSU1JQlZHUHQ0NFR2SWczM1k5OWdoNnBOVjJTRDBLajdqOGx5cjdSdWhVQ2w4ZlJjbk11OHJUSzcyRTFURzZieVRXQTE4N3pwa2ozYTNabTlGTGFtcEFIakE?oc=5",
+      "published": "2026-12-06T00:55:00+00:00",
+      "source": "Northwest Arkansas Democrat-Gazette",
+      "category": "โลก"
+    },
+    {
+      "title": "เจาะลึก GMM Grammy ในวันที่ ท้องฟ้า สดใส เพลง - หนัง - คอนเทนต์และศิลปิน แข็งแรงทุกมิติ - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tNkQ3S2d5bE5HRzhWWERlNTFpSnVOZDNfeXpLeVNVRzB3TDlZbkoyNHBTdjg0cjItd3hESFVDcVRIbVdQY1NnVHNjOTFnSGpVa3luMWcxN296SUdmempydg?oc=5",
+      "published": "2026-12-06T00:53:00+00:00",
+      "source": "ผู้จัดการออนไลน์",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "‘ยศชนัน’ ประกาศ 2027 ปีทอง ‘ไทย-อังกฤษ’ แก้ปัญหาชาติด้วยวิทยาศาสตร์ ต่อยอดธรณีวิทยา-ฟื้นฟูเหมืองแร่ ดันไทยสู่ Discovery Nation\n\nยศชนัน นำทัพอธิการบดี 10 มหาวิทยาลัยเทคโนโลยีไทย ผนึก Oxford Brookes ลงนาม MOU 13 สถาบัน จัด Formula EV ปั้นนักศึกษาและบุคลากรไทย พร้อมรับอุตสาหกรรมยานยนต์แห่งอนาคต\n\nวันนี้ (4 ธันวาคม 2569) ศ.ดร.ยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) นำคณะอธิการบดีจาก 10 มหาวิทยาลัยเทคโนโลยีของไทย ได้แก่ มหาวิทยาลัยเทคโนโลยีมหานคร (MUT) และมหาวิทยาลัยเทคโนโลยีราชมงคล (RMUT) ทั้ง 9 แห่ง ร่วมลงนามบันทึกความเข้าใจ (MOU) กับมหาวิทยาลัยอ็อกซ์ฟอร์ด บรูคส์ (Oxford Brookes University: OBU), University of Southampton และ University of Portsmouth ณ OBU สหราชอาณาจักร รวมเป็นเครือข่ายความร่วมมือ 13 สถาบัน เพื่อพัฒนาหลักสูตรร่วมและจัดตั้งลีกการแข่งขันรถยนต์ไฟฟ้า Formula EV\n\nศ.ดร.ยศชนัน กล่าวว่า \"วันนี้บริษัทยานยนต์ไฟฟ้านำเงินลงทุนเข้ามาในประเทศไทยจำนวนมาก แต่มูลค่าที่ตกถึงมือคนไทยยังน้อย เพราะเรายังอยู่ปลายน้ำของห่วงโซ่อุปท - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMirwdBVV95cUxNNGpPQnU0OW9KMTJQeU1UOTNjaTFHQXQ1S0RRakFyVmhGZndUcmt3SGJ4bkdLS1NYR2VYUTktT0txdXpxOE8yUDNOWTlBNXVkRmhxS3FYeGZKbHI5VHFBQVZrLXV2bXdFdGxXWTQ0TzRmeWtQR2lfcnh0dFNDbExzR1pOR004eFh5MWNvM0xiRS1DZ20xaktrVjNEQU8wUm5EODVJeUctSmJtb2pFX0pPeV9mU2FzT3VXT1dVZUprNTF3eWtSaElNdVB3Nld3UjlXekNtSVhNRmRMR2JhR21FRWhKbU9NeUdnSDhSNEhhN3lYUG0ySnhNTDJyNlhQQVE1QnRiQnd6ZkY3RHNrbTNhd2lkWDM2NkFRa25sUEpfZXhrNmZISDdrQUtNYWFvODdsNlRqVHNMWVpGQk04cEFycEV5OTZ5NWRyOGo1VFdXOTBQMjlIb2lPV1FSYWRwMmNGdHgyZ0U5MnBqVzRDcmZoaksxQmJmUmwyNF9WWDhtbWx0YjIzajA3eHFpREM4dk16ZnM1alVDQXNwejBuZzM2ZkFUQW1GcmtHNmI3WDhVeE91cXlpZms3d3pSbmxmOWYxdWV1ZW10YUhVOUZFNk11Vll4TmE4Y3c2Ml9Nd2IxYm5rRTU5anU4Q21xQUlEU2hGV3N4UmRBWVc3UnhBaU1DMzZJQTdUUHBGbmFNWC1JODBpemdqWHZRS2ozdDgzVWZnZ2lwbDFHWjNvYTZZSThIYUp5Ni1kUXlFYklCRjJnUXpyMU5VNFl5d2FsSTA2dUMybWNIYjA4OUxMN3U0a2liaGlBSmJEZzFydUVyc3BFdmJ5VXFJWUZpaFBYTzJDY3BQWjV4bWFNU09jZDhOeGpnaTUtNmd3MkxLVFRiM29ubW44aml2aHhLTkJvN19JSnpqZGNULWJuSUx0dzVXNHJFeE02YmJ3aWtQVC1JZ3pvMHBObW1hNTAxWC1UT0sxTTVZeXN3a1k3MlNic3IxWjc4NC1vc0hDZ044cVJ3bHhCQ2x1RXJiY3RWVkdnZ0h0RjdhU1FLa2JrYnVwUllrYW93QUlpMl9LR0t0a3NpTDh1M09IQ3YyTGNCRTFsanRReDZNaFlDQ1FCam13d0tnQnVEYkw4OVJGbEM3RjA2dk9aSUstQkFfaGhJRV9mRFNXZkY1WVBYY1FLN2lpa01fZ0gxcHR5cE50aVZwblRjbUpzNGNuUlpwOVNPVnk4ZmVBUmRRaE1TSlFrRjhLR1Yya0Y4?oc=5",
+      "published": "2026-12-06T00:49:56+00:00",
+      "source": "Facebook",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "39 รับ 100 pgเล่นและเดิมพันทุกวันที่คาสิโนออนไลน์เพื่อรับโบนัสและรางวัลกีฬาออนไลน์ที่ดีที่สุดในประเทศไทยจะทำให้คุณตื่นเต้นทุกครั้งเล่นและเดิมพันทุกวันที่คาสิโนออนไลน์เพื่อรับโบนัสกีฬาออนไลน์ที่ดีที่สุดและรางวัลที่นำเสนอการเปิดบัญชีฟรีและโอกาสคาสิโนด้วยเงินจริง - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUF1XzFjLUN6NmdCaVJ1ZGc0aTRPUGNoLWIzaUFxNTRSeEVFam1fVWVmcS1QTXBJY0s4WVFkaE5Qd3hvaVktZ2EwSU5rTzh6UFVRX0hrREh0ZXIxZTBhckVoejRpaWJPdk1wZHdiSXR4dHNEMGJ5MnhjRUk5WUNtLXRLZnYtcEZsQ3dtNVltTDJRWUhhNDZYYkphWEFLNHM?oc=5",
+      "published": "2026-12-06T00:49:49+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "คาดเฟดปรับขึ้นดอกเบี้ยนโยบาย 0.25% มาอยู่ที่ 4.00-4.25% จ่อขยับอีกครั้งปีหน้า | The Bangkok Insight - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02QzBITVBXMENuUFJpQ0VwYThFZGlsdVRvMUg3WXM0MFFWaTljUFVyTDFpQUFLR0hsb3ppVkdqMlBKNzhQQ3ltVmI3TXNFcUVfaThrcE5n?oc=5",
+      "published": "2026-12-06T00:41:26+00:00",
+      "source": "LINE TODAY",
+      "category": "เศรษฐกิจ"
+    },
+    {
+      "title": "US Defense Chief Presses for Massive Pentagon Spending Boost - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTWZKZTdMNU5nTXNQTE53RDF2di0tUTNqUnNrOFd1VDZIQ2VkbUk4ZlZ4ZVN2T0JJQnFwb0xMZTI5aENaaXNwX0MxY3A2X1hPVzliQ2hHYmtSc3JUZWVPR0dfQTgzdGI3cjBha1FvRTNfOElYZ2c0RDVpSzA4VE9XM1JnYmY0UzN4aWdUTVJBeUlYUXU4dWJFajI0dTJ5QmZWOVRLXzhSbFZzX3Nwczlyc1pyOXk?oc=5",
+      "published": "2026-12-06T00:39:52+00:00",
+      "source": "U.S. News & World Report",
+      "category": "โลก"
+    },
+    {
+      "title": "อัปเดตดัชนีเศรษฐกิจสำคัญ จับตา WTI-เบรนท์ร่วง ดาวโจนส์ดิ่ง 396 จุด หุ้น Nvidia ฉุดตลาด เช็กราคาน้ำมัน 4 ปั๊ม 06/12/69 - สยามรัฐ",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HbnRDVjdhMkNJTG1jc19yT2JlMGV2Q2x2TUJ4SFh5Y0tzLXlCd0I1cGdHYzdXTzNDTkU3TXhuSV8yUkFvbHc4YVhaUlNCZw?oc=5",
+      "published": "2026-12-06T00:39:04+00:00",
+      "source": "สยามรัฐ",
+      "category": "เศรษฐกิจ"
+    },
+    {
+      "title": "อย. หนุน AI ทางการแพทย์ไทยจากงานวิจัยสู่ผลิตภัณฑ์จริง ดัน RAMAAI CXR Solution ขึ้นทะเบียนเครื่องมือแพทย์สำเร็จ - สำนัก สารนิเทศ",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DRXBDUlJFYWRrZEwybm5oS25QRUNjREhvbVJXZGY0SHVkRlZ2Ym9NT0FmOXlpTDIyUXJCMVBManB6VndwRWdpT0tnY2EyeWJXbVRVa3k0QjE0dw?oc=5",
+      "published": "2026-12-06T00:35:58+00:00",
+      "source": "สำนัก สารนิเทศ",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "พยากรณ์อากาศวันนี้ (6 ธันวาคม): แดดจัดในภาคเหนือและภาคกลางของเวียดนาม มีพายุฝนฟ้าคะนองในภาคใต้ของเวียดนามในช่วงบ่ายแก่ๆ และเย็น - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ0pTZVl5YUtmVmVidktzS0diQTFEcVNBd1hBMllpX21IRk8zNjJKUzJTTjFDUHJvdWhLUG5ZRGcwQ2tXcTI1dXVjel9iYXRyWmFaYnY1TlBuUkZJUkxlM2sxZ2FjOUpINllMNlUxMXBoMmZtTl9JcFJvUC1za2FDMGNWSjdwUldEbWptbVJhTjBiQ0laU2R1YnNObWQ0N3RQUWU4?oc=5",
+      "published": "2026-12-06T00:32:08+00:00",
+      "source": "Vietnam.vn",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "Huang tells House committees he left devices unattended - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vS3dFem9QZkxLSU1hN2dIMHVkUDFKaWpkTE9MWnlET3lhbTFCWW41NUotclRuaVhPUTBxZXAyR1I3XzdBRlUyUndyQUZSei1JZ2J2M3pLVVlrWTNESmJBb1hYYw?oc=5",
+      "published": "2026-12-06T00:17:06+00:00",
+      "source": "NHKニュース",
+      "category": "โลก"
+    },
+    {
+      "title": "นักวิจัย มจธ. เตือนโลกร้อนซ้ำเติมภัยพิบัติ-ค่าครองชีพ ชี้คนรายได้น้อยรับผลกระทบหนักกว่า - tcijthai",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WSjF5RW9fT2VSRDhiX1d2M3AwbmQteEpvRlloX0NZQ3lWVGtveFExOUhqa1pzQTZFTUpyVkpITWxPd003UU1vMXBFZTJHa2F1MVZkU2doOFBqV3ljN3hQWg?oc=5",
+      "published": "2026-12-06T00:16:13+00:00",
+      "source": "tcijthai",
+      "category": "สภาพอากาศ"
+    },
+    {
+      "title": "ตรวจหวย 16 พฤศจ กายน 2561 212672เข้าร่วมความสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 ประสบการณ์ผู้ใช้ระดับพรีเมียมและการบริการลูกค้าที่เป็นเลิศของเราทำให้ทุกการเล่นสนุก รับรางวัลและท้าทายโชคและทักษะของคุณโดยเปิดบัญชีฟรีและข้อเสนอคาสิโนด้วยเงินจริ - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNak04UEx5WVlXQVdpbGFHTkhzb0M2RnJVcmF6S0E0SU9JbF95Zk5PYmRZbUE5WS1BcGZXLVlIRl9sRzlWY3BRQjBmeXlRUDlYTlhxTEZaaWFTSHJjZW9BejNNQzBLUHE3dWhVaU5pa2QxYkZwSERLMXl6bnlsRlJvSDdQWmpwN2xjVkdURFV2eTBfWXVxWGJRNWNrVTEzNVRTOW5FRnVNZTZ5LVN2SkNkak1sYjhuQ1A4LTZKRTF2S3c4WHJ3QXNqelpMUG9JOEVpcU9ET0ZYZm9vRHQ2RnNnRFdPcjZoUHhaUTNXaGZQYVNpbmVzajJ2TEZXQ2RYT3piY3FNaENMTU51aXEtd09tRGlmU0NyZFVmYU9tUzVSblE5alNtNy1ybU9GcmV2R1lxRnJJb1B1RmVmMjRO?oc=5",
+      "published": "2026-12-06T00:10:07+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "Internationals: Bronze hits England milestone amid World Cup joy and heartbreak | News | Official Site - Chelsea Football Club",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVhDc0t4bnp5am5pcFpxaUJGblFDSmVLMmFiOHBFdDdaN1phSHRIdl9Mdk03LUlXQmwyWmJya1RtRjJaZUN2MkFvQ2w5NnRwaHVzUWU2dXdGWHBOS2VINUtTZ2FyZGVmLUROLTc1bHFBQVpJbXF4S2p5bjdnX3FQbFBoSVNTN1BTTC1Mc2sxLXVFRDg1dm0xR3JIMjBFbUQtN3BUNmlFR0dyVWxEekE?oc=5",
+      "published": "2026-12-06T00:06:15+00:00",
+      "source": "Chelsea Football Club",
+      "category": "โลก"
+    },
+    {
+      "title": "วิเคราะห์ตลาดหุ้นนิวยอร์ก ก่อนเปิดตลาด 07/12/69 จับตาหุ้นเทคโนโลยี- Nvidia กดดันตลาด หลังดาวโจนส์ร่วงกว่า 396 จุด - สยามรัฐ",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8taHJzcDBiSy0tTTRRUGNyN3hHMXUzeEJHbmotLXo3OUhYUTMxU0JfdHBMSzNGY0NQN0sxS0JibUJPVTNISTRWWm5nQWRkUQ?oc=5",
+      "published": "2026-12-06T00:05:13+00:00",
+      "source": "สยามรัฐ",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "112896 ตรวจหวยโอกาสที่จะชนะรางวัลแจ็คพอตที่ใหญ่ที่สุดในประเทศไทยในปี 2568 ที่ประเทศไทยคาสิโนจะทำให้คุณตื่นเต้นทุกครั้งด้วยอินเทอร์เฟซที่ออกแบบมาอย่างดีชนะรางวัลแจ็คพอตที่ใหญ่ที่สุดในประเทศไทยปี 2026 เข้าร่วมความสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยปี 2 - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjMzdzVyVFFMRF9tRW1seVUxRDd4ejR0NGYxNk5jWFZhZk9rd0ZuUEw1T0ZHRGh1V1Z1QUJ0Vl9LR3htQ2xTRDFZLWhZMXR5VVJNM0hNaXRHYU9ld1k2SG9GSmNrR2ZUY3RmelU2WjdPUkxYSHNGUDFpTFphaFQ2Rkc2LW1hWENNeTNSajhHSUpWN0l5MUg2NEhqOGJkVktkZFQyblRJNTUxZXY4VnVFNUt0QUxIcjFlMGVZVkhQQVBhTHJEdmlTelFTZw?oc=5",
+      "published": "2026-12-06T00:05:00+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "กรุงเทพธุรกิจ. . สตาร์ตอัปอังกฤษ สร้างน้ำแข็งอาร์กติก กู้วิกฤติขั้วโลกเหนือ! | กรุงเทพธุรกิจNEWS . ‘Real Ice’ สตาร์ตอัปอังกฤษ กับภารกิจซื้อเวลาให้น้ำแข็งอาร์กติก ที่ต้องลงทุนหลักแสนล้านต่อปี คุ้มไหม? . Announcer | Thananan Yoktham Editor | Sasiprapa Ketsuphan . #RealIce #อ - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMiyAdBVV95cUxQYV81bHF0bXFJbzVZQVIxM3g2VWZoWDMtc0xSMm9RVU1RcUEyeURMbE1uZjZoYUdBU0RCM1J5b3k2V0hvbXRDY0dQTEVjbktaTndkR01ObFpZYzh4YUdDeXdWVGVpQzNNWkt4Wm5vdVZFeWRKWFdONEd2MTZmOTFQSEdmZ05TTVZkMzhzLTdncmszeXpkeWQxbDJKSzNod25vRkJSc2t0cVlpUjZNUEVCdlg4X1RVT3ZlWTNEcEJqc2hQRzMwWE5xMW5tVjFBT1ViOHU5THExSkFJQXgzRGFHV2x1MjdhZ1ZlQW9Rc1NlYVY3SHBzbUpwQ1ZJS3NtWWw4em9NQ2NPOURhM1pwaG03VDhzLUN1eUJZMkl6akxxYy1fTFRUb2dOSWtNU1A4bnpvbVJpVzVYYmJnLWphb2dZdUZBLUpzR0pHZFFTaF9rSjhUQVd1b1lvajduWk9SOXgxaWM0U2xRWHVqdWRHLV8tUjZrcC1XT01FanNLdXJQcWo3MnFCS0RndFpUUm5MS0h0aEtCbmJuUUlYRXJLcURidjhQOXlrQXFZWUowM2p2V3ZQLU16QWs1cy1xOTN0OXBRYkwzQVN6NS1YT09VdWFFRWlINlpLZjI4bXJNRWpVS2lIR1hWZmlySFlLVHdNX3lNWlp5d2ZkYURwWHZkUGVLekJ0X01MQW9pNWpQNWt0U3ZueUlUWFFhX2JLa3NNQUMxNE5SNl9WWkl5RXZWb2o1b3Jlc1RXRTVaSXZPeTBMaXhkU1BQVjdlSjktWnFRNjRJV3FhakpvMGkwWndIUVQxeHppV3BGandkdm5wWWV0ZHlZelBBb2cwelhnbHFLeHJLN2JXcEhlVUl3S1EzdmFwVmozVDdZU0Nyd0VHSHNIM2Y4MDhUT2kwaDRxZkhCdmFXeHpMRDFsNmtib0hYS2pMWmo5T0xLZENNcFhHLWZzMUlJeWt5OUxWeVBqN0t0dFNoQzMzZWdXTEU1X29FZHhnWDlUeEh4dE9vS3A2RVpudkdMSVo3T29xR3c1ZXJQSEVsNXFjazNRYnpkSUVHOFd1QTRwbE84ZXBpSzJJRHhoZkpHZ21LNW0xalJrdVYtVUY4ZmNlZnJRQlBWeDVybHhsMm5ncVEzRG1uQTdqLWZrbHFvRy0yc2JsOEpjaV9yckhmajMwV2QwU05DaGR3UjNlb2ZTSU1fYllWRUQyU2g2el9RMlE1QjE3VmY5VTVHaW10RWR4VDlBYy15d0lyenRqdExGeUxqZ2lDQUhpdHowOWNOZXFCVkpwRw?oc=5",
+      "published": "2026-12-06T00:00:45+00:00",
+      "source": "Facebook",
+      "category": "ธุรกิจ"
+    },
+    {
+      "title": "เปิดยุทธศาสตร์ ก.ล.ต. ปี 70-72 ชู G-R-O-W-TH ดัน 27 โครงการ ขับเคลื่อนตลาดทุน - Thansettakij",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjQkpkVWJsZjVaS0Y5WjZNNWlyUUZvcmdXZ3Ita19oLW9JTXJVckQtNThsbkdwUFY3Z1B3TGxoMjk3N3NuTnFXd1ZCM2gwTWlwV2JNb3dsREFuU0RmYkQyOFhuak1ZQQ?oc=5",
+      "published": "2026-12-06T00:00:00+00:00",
+      "source": "Thansettakij",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "Brazil Ex-President Bolsonaro Released From Hospital - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOF9TX2xfQ05QWEtLc0JwTy02OGxqOUJfN2xvY1RxQkM0SXlub2hOT0VCZXVWaTVUck9uaTRkMk5ZajFEWFY4UDc3Rm9xVDFyLTZrZm44b2dybWVhcUhOeGJCZ3VObmtIVUpUMUFFdWRHYkcxc1dUT1hzODdkS2ZRdFN1UkFTOWxqMEF2bzMwRWVBZlJucHBqOWFkS05vOWFqUHZLQmYyLS1GUQ?oc=5",
+      "published": "2026-12-05T23:58:00+00:00",
+      "source": "U.S. News & World Report",
+      "category": "โลก"
+    },
+    {
+      "title": "Sam Burns joins Scottie Scheffler atop Hero World Challenge leaderboard - Raleigh News & Observer",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6ZDNPSndza3ViTTJkeTZrMHVLOGE0eW9JQUh1MUtHeFlpcTM1aEFYNjRwcmRHcExyano0NEUtT2RGRms3NWd3eUVKd1o0WkxheGxHRGJWc25GY0xpTnU0a041ZkJtcGI5R2hXZFVRWQ?oc=5",
+      "published": "2026-12-05T23:56:05+00:00",
+      "source": "Raleigh News & Observer",
+      "category": "โลก"
+    },
+    {
+      "title": "Iran claims 5 oil tankers have exploded, and other Mideast news - WRAL",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLV9zQnpxSVdJbW10VmdyTEpXSEtjX3JUTVNXYXBXaG1rbjVXMFU5ZkZqZGtwZ2liNGd3SlAwRGRMdmVqYnozNmE2TTZwYUktWWwxODdRWlV3NnVWQ25mZTBMZ29oYTRCWUliWTZsRFJrVl9QUncyblZaODZQSHJpWE9qS0tpdEpZdGtydkJUdERDek1Fa1dGcHplM0xnOTlUOUVFVg?oc=5",
+      "published": "2026-12-05T23:50:53+00:00",
+      "source": "WRAL",
+      "category": "โลก"
+    },
+    {
+      "title": "รบ.ต่อยอดชุดไทยบูมเศรษฐกิจ-ดีเดย์รถเก่าแลกใหม่ 4 มค. คลังเท1.2หมื่นล. ลุย2โปรเจ็กต์ - มติชนออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rRnFXaGloZW5oMHVveDd2WUZKeDRzWWRoU3FJbWxZY3FuZFg1b2JrQy1URmlOZ0prQ2NfR01MVUZEVlJFdVFHMmpXRWtnTzZtYU4yNzVaS3lxWFU?oc=5",
+      "published": "2026-12-05T23:40:00+00:00",
+      "source": "มติชนออนไลน์",
+      "category": "เศรษฐกิจ"
+    },
+    {
+      "title": "in.th ผลบอลสดร่วมสนุกไปกับคาสิโนเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 คุณสามารถเล่นเกมเสมือนจริงนี้ได้เป็นโอกาสที่จะรวยออนไลน์ได้อย่างง่ายดายร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 ค้นหาโอกาสรวยอย่างรวดเร็วด้วยอินเทอร์เฟซที่ออกแบบมาอย่างดี คุ - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMG13aU5rZURTcFRYZGJlc3dJM01DRkRGanFZZVVmblE5VVFab0FLd1NXbjR5UVgwOGpEbXlQWjJqcnRqSXNsaUVUakVwWUZNd1l2ZS1aY2o4U3R0MWE5OVBjRW44eHBLbkhPVm5BbWFxM05XNnpZMFdiMzNoNVZkQlBuOE92ZWlZY1JGTUpONHFJbTBTOGFsUTlyWnlGeGxGZ0E3c2hZUlJGeWF0dzk0RWtjSllZRG1QTEs5cmxRWW9VUDdOTGc?oc=5",
+      "published": "2026-12-05T23:29:29+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "การประชุมคอมพิวเตอร์ควอนตัมชั้นนำ - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Wa2pJUXNabVJieU1rNXY5NXEydjJEc20yRTg4SlY4Y2xMRy14akRJVW9mQXZMUUFucVViWFdIU3B5UVRVUVNlOFBEbGp1aTVicXZ4V2Zja21FelBfajJQSEJpekY?oc=5",
+      "published": "2026-12-05T23:28:21+00:00",
+      "source": "Unite.AI",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "ตรวจหวย 16 2561 พ ยคาสิโนออนไลน์ที่น่าเชื่อถือที่สุดในประเทศไทยนำเสนอกีฬาออนไลน์และคาสิโนออนไลน์สำหรับทุกความต้องการด้วยอินเทอร์เฟซที่ออกแบบมาอย่างดีเครื่องคำนวณลอตเตอรีนี้พร้อมที่จะมอบเกมสดที่น่าตื่นเต้นให้กับคุณคาสิโนออนไลน์ที่ได้รับความไว้วางใจมากที่สุดของปร - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOd3J5cUhpdzFtQVpSTWpvT1RhY2VmSllGMnVXcEUxWm1GcDl5ZUR0RVZVME9SV0N1TF9IMF9TMUhVTjNNWWFvbjNlT0R5azZBaWRsd3oxSk1LTUpMTHhFeGhOWnlNazVBSm5OMkZmeVpnbEswQ3Q2d3ZncDRkUHVaN3FNWGo3eHBLVU11eS0xaUg0cXQwWVNLQUd2VC1lT2lodDRJQlpwc0xVb3JRckhRMXZURmYwSmdDZzVWdTY4LVVKaWYzRURSSk8wczhXQm9sZ2lhWDZSREp2WmYtMUZSUVhWNG9RRjR1d1E?oc=5",
+      "published": "2026-12-05T23:23:54+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "ผลบอลสด ว นท 24และลองเล่นคาสิโนออนไลน์ที่น่าเชื่อถือที่สุดของประเทศไทยฟรี การปรับปรุงประสบการณ์ผู้ใช้อย่างเห็นได้ชัด เกมออนไลน์ที่ต้องเล่นนี้ขอเชิญชวนให้คุณเพลิดเพลินกับการเล่นเกมที่บ้านทุกวันและลองใช้อินเทอร์เฟซที่ออกแบบมาอย่างดีของคาสิโนออนไลน์ที่น่าเชื่อถือที่สุดขอ - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd2ozODdMUjlJRjdvTkJJb0JvWGxrZlh1WTlxb0hvTURLSWdZUzF6SlZOQ0ExQ0FiaUI2LW1ma2UxaU5Vbm44YXdPYWpCNlVsazhaYk1xMTBlQTdqdUZVbnMtWDZ3S19DbjFUWm1kU1dqa0J5am1XbVp1YXJseXhzc3p5M0t3dEZ3SkV0NDZKNHZPOGN5ZDFtRzZjSW43WnJWejVUTGkwa2NrOUtYZU5FRjVaVmRtQktaaGZ2SEtqam9jZnVCQlpHUUtmZDk0dV82a2Z6RExoODlUbEg5Uy1YY0NhT1FKSkNXUVMybVBB?oc=5",
+      "published": "2026-12-05T23:17:04+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "Scheffler and Burns Share the World Challenge Lead With Stars Lined up Behind Them and Woods in Last - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOWdZc2tRSjU2LTRHQlZDcEtWTnBXc2RSTEpMZ0QtdUlqX1g3b21JWmxXbTdiSGN5b3VmcURiT1ZqRlhIaWI4NmY0OTgxNzlLRkJocGxucW5zMTNQQXIyYzI0bWFiTHY3eF9HdmFVTEhIa2hoX0RPcS1xaEVhS2JFUE16eElfdkc1TjNoN04tcUw5cDdWVm1xNUp2REcxNFZQaUZCUUJudUVLVjJWZ1haWjJTNHpOWDFLalBuamRoRG1LU1JIQVFncDc3NkZoTERHWFROTmtSdVhvSTJnTnFZTDFKbWFTWHA2YWFV?oc=5",
+      "published": "2026-12-05T23:13:00+00:00",
+      "source": "U.S. News & World Report",
+      "category": "โลก"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sc1FEMHN0OVJaUDlrZloxelhFUU5Rc3ZiMlJIampmRzNHbVVjSmdpZVBfY1NpaUJWdmhkd0RHYk5EdnBFemVnVlhybkRaWWlZMEd5T2kxUVRrb3M?oc=5",
+      "published": "2026-12-05T23:09:51+00:00",
+      "source": "BBC",
+      "category": "โลก"
+    },
+    {
+      "title": "ส่องห้องเรียนอนาคต! เมื่อ AI ไม่ใช่แค่เทรนด์ แต่เป็น ‘ผู้ช่วยส่วนตัว’ ดูแลลูก 24 ชั่วโมง - แนวหน้า",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VOGJEaXJmd2dOZk9wOVVhYU9jeWo2MHBnOFNWUHBHd3JoWWFFR2lKcVd2Y2dZMGNtZVlVaTFWT1h5OEphSmpTN3BKM09BUS1mMXJUTE1aeHRjcUlXQThjNnVFQ24?oc=5",
+      "published": "2026-12-05T23:08:21+00:00",
+      "source": "แนวหน้า",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "World's tallest digital menorah - KIRO 7 News Seattle",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRDg5anNQVXBiMVNaN3BuRHlSTTRUZ2VlV2Z0YlkzVjR3MmF1UnZZR3M4SS1IdWUxcWhiOXFQOUZCR2dzVnJOUVE5LXF4enl5bFd0b2NaUHFYTXRTenRkYXdfamtNcHl1VHFJSm5XQXpBRnJQSncyTGZrMGI4RmtHQXZNRGt1R2U2bjBXeWxqa3dsUU1VWjd3UnpEb1lBQkZQQ0dr?oc=5",
+      "published": "2026-12-05T22:50:37+00:00",
+      "source": "KIRO 7 News Seattle",
+      "category": "โลก"
+    },
+    {
+      "title": "German military chief calls Russian missiles an 'attack' | NHK WORLD-JAPAN News - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82WkYwRDV2b3pOQXgyVzJ0X3RSVGRSNk5Za1prYktpaFd5QklKREZid1ZLZTYzYzU3MjdjMXd0YXJNbGlaaDBoODlNYjlEUm1SblFHVzRYazl1MkM1eFktNDJSMA?oc=5",
+      "published": "2026-12-05T22:48:11+00:00",
+      "source": "NHKニュース",
+      "category": "โลก"
+    },
+    {
+      "title": "Golf news: Tiger Woods drops US Open claim after being asked about Senior Open - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeFNTNFduOFFUOWVjemZYenhBWF9rQ2FtWlJZVXJGdnlNYTc5cnNlR3FnVGROakNLVmZrOURtSGNYbDdmMDIxRTREaEx4S1hpQ3dvYUZRaVlkdmk0NHhRMjRuR3VKMFU0OFJxTEF6b3VvRVJ3Snd5Y2hJSU53VGhoOV9uWXZ4b08x?oc=5",
+      "published": "2026-12-05T22:46:25+00:00",
+      "source": "Yahoo Sports",
+      "category": "โลก"
+    },
+    {
+      "title": "China's 'Brazen' Weapon Test Lifts Veil on Space Warfare, US Admiral Says - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVVE4SWt2U0gwaEI4YkplaS1pUk5SZ2hzSGdSUm44WW5vVHBTUy1XRms4ejBMU0FYY1lQSTc0eE90Y3piSTMtNi1pWmt6VjNIekl0VGxmZDlXY2tEaXJFaWRnSGdQRzAwb1o1c0hXdWRNYlRBc29WUE1mQ0J0dWpvOVdZQnBSSDFVSEdtemRFWEdGR0JDNW9Mb3k5dTUtaDMzQW9xcDJkQ3BMd3hjTm1GUS1ESjJoUzNUU0xsc2VSZ3I?oc=5",
+      "published": "2026-12-05T22:32:33+00:00",
+      "source": "U.S. News & World Report",
+      "category": "โลก"
+    },
+    {
+      "title": "ขึ้นทางด่วนฟรี! 5 ธ.ค. วันพ่อแห่งชาติ กทพ. ยกเว้นค่าผ่านทาง 3 สายทาง 63 ด่าน - TNN Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fLXZha0duZTJDRnVaeERiMnZXTEtaN3J4VDRqcS12aXJ2b3IzWXVON0RoSUNLaUpYUW1tTGJncklNUkV4bGQwNkxlbEVVNExZY2JaQg?oc=5",
+      "published": "2026-12-05T22:31:39+00:00",
+      "source": "TNN Thailand",
+      "category": "จราจร"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWndMc0F4WW9oN0s2ZUZkam1QUmRId2JXM2RtSHJBVkg5dVpMeUo5NVd0NzE3alBRbzVBUDVfaW5iZE05MVNoMHJTSk5vbDdxTWlzUjRlTVVsOXc?oc=5",
+      "published": "2026-12-05T21:48:29+00:00",
+      "source": "BBC",
+      "category": "โลก"
+    },
+    {
+      "title": "โปร ฝาก 50 รับ 300 ถอน ไมอั้น pgพร้อมทั้งโอกาสในการชนะรางวัลไม่จำกัดทุกวันในคาสิโนประเทศไทย โอกาสรายวันในการชนะคาสิโนด้วยเงินจริงไม่จำกัด สัมผัสความสนุกไปกับเครดิตฟรีและทดลองเล่นฟรีที่คาสิโนที่ใหญ่ที่สุดพร้อมทั้งโอกาสในการชนะรางวัลไม่จำกัดทุกวันในคาสิโนไทย โอก - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPWXN4UGxEVXdIcmpwN2lZLVZabFotNFQyY29FOEZaSXRhc05ELTJXbTl0bk96d09TNnZkanNaZElWS2V3Zjk0ZzQwVDlydExIVEhzejNWUDRCSUh1UXJ1Ykt2MGpNMHFINXBLYzRSMGVTdWRDVWpwRFJFNlV1RUN2bUVRTFpDNldCdk96dHQ3OHhVZC10aHJfTE1yUHVvX0tHN0lpNUZFcWtadzYyQ3BBWEJMSmU0UTUwNkFyN3puSzNxZlBLNm5HZnlLWXVWWk42OWVwVjZsU2lLQ0FCMk9BZllqMUlST2syZzd5NGVfMU1xVnNLb1NpVEdoT3dTemdLZWFCRnNBc1U5YXJyWnVscFRPVzgxMHR5QUx2V0JEbnBub25EX2ZiNDZPUUszY1pzYmdpRDNsekVkWlhxX2pPb29LSmh6TFdKUFhLZ2JHUVgwQ25VRkpwMmtwdmhYQQ?oc=5",
+      "published": "2026-12-05T21:41:10+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
+      "title": "วิเคราะห์บอลด้วย AI: มอนเตร์เรย์ vs กัวดาลาฮารา | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Xc1U4dm9XODNBTEF3WkltREJCRkN4Y0lnbmljWUcyTVlha3ZQX2tZQWpaZnN0U2EwYjAwMG5OdjMxTUlUS09MMVp6bThDcWZPY0Fqc1hjM3F2VkpUS1pEMw?oc=5",
+      "published": "2026-12-05T21:31:38+00:00",
+      "source": "懂球帝",
+      "category": "เทคโนโลยี"
+    },
     {
       "title": "ตรวจหวย งวดนร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 ชนะการแข่งขันกีฬาออนไลน์ฟรี ร่วมสนุกที่คาสิโนออนไลน์เพื่อปลดล็อคโลกใหม่ของการเล่นเกมออนไลน์ร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 ชนะการแข่งขันกีฬาออนไลน์ฟรี ร่วมสนุก - Portal Imbiara",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZlZoTURlZ0pOa01JQ2I4RTN2YW84dWR1Z0ZrUWZsR1gxTk9lM1lGWFBuSE1xUk1wVkNFakJrQXAweDU3WUluZ1JTYTJHWUUxTUw4OWt6MjNLWlNlMEdCdkJiTEZUZTYxbTk4dUNPeFFOWnhtLU9ZUHpscnlEMlZIMm1BR09VcXRyRHNhWmpzZ2daZGRCUGE0VjB4Y0diMlRKMFdZSklXQVJVVGJ4Znh1ZTZvdjhraHdwZndfV1doMFFjTUpibmE4ZHpHOF9PemdnTlZEUTdfdFZ5Sm9LLXdPQWp1M0M4ZXJScE43Q3FOelI0eVk?oc=5",
       "published": "2026-12-05T21:23:18+00:00",
       "source": "Portal Imbiara",
       "category": "ไทย"
+    },
+    {
+      "title": "5 ข้อสำคัญ แรงงานยุค AI ต้องรู้ - thairath.co.th",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zeDROZ2J0VGlIOXpZTll2c0pmYkREdG9laGFNU2N2NGZkNnY5QVZ2Qjd6cWViRHpjOEZfYnFNN2pBZFVZUjFQNTVoSC1pcEJMRVNjeTJtMTh4ZnA2ZXAxQ21FbUw5VTRCaHlCV19uVkM?oc=5",
+      "published": "2026-12-05T21:22:00+00:00",
+      "source": "thairath.co.th",
+      "category": "เทคโนโลยี"
     },
     {
       "title": "วิเคราะห์บอลด้วย AI: อัล ชาบับ vs อัล อิตติฟาค | All Football - 懂球帝",
@@ -24,34 +563,6 @@
       "category": "เทคโนโลยี"
     },
     {
-      "title": "วิเคราะห์บอลด้วย AI: แอตเลติโก ปาราเนนเซ vs เซา เปาโล | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qTVo2d1hQMGxWRVZMTjJxNTlBdHZRTHRaWFVqQV95ZnFyeDZIQjgxaWZQbDkwRzdxeDE1RmFlTFhqZnZfZENZMi01cUVXcVcxQjF2S05EWUdhUGFJcjhLVw?oc=5",
-      "published": "2026-12-05T21:21:35+00:00",
-      "source": "懂球帝",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "วิเคราะห์บอลด้วย AI: อัล จาซีรา vs อัล ไอน์ | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51M085OUREdmg4UmNtNTlIUS1lSEVqUGY0amVjZjBsZWhPNWVJZVZVcGsxaXFOTEJQZWFyNXI3MTlSbEZHdGY3bHYxeFVZaTFxYjBsUGt1V2ZtX3RscVZJYQ?oc=5",
-      "published": "2026-12-05T21:21:34+00:00",
-      "source": "懂球帝",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "วิเคราะห์บอลด้วย AI: ครูไซโร vs อินเตอร์นาซิอองนาล | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42dXBFUnFYNmJmeGcwcUVfVGtkTnlwV0U2SlVNd3o0Y2JENHczNXhBd0QtazAzWEpwSENwYVFhQWRWM1daRy1PcW5XRXdfYlg0TUV2a1F3dERMdzZ3Q1VFWA?oc=5",
-      "published": "2026-12-05T21:21:32+00:00",
-      "source": "懂球帝",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "วิเคราะห์บอลด้วย AI: โตเกียว vs คาวาซากิ ฟรอนตาเล | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FTS05UmtJay1mbG1QQzBfYVFuSFExSllDekRNTENXaGhIU1NDWWE2VXVVNzN2TkRYTG1haUtnTjhTVFR2Z0Y5eExCZ2N3MFZ6OU8zR2FSYWRvZV92cldxcg?oc=5",
-      "published": "2026-12-05T21:21:31+00:00",
-      "source": "懂球帝",
-      "category": "เทคโนโลยี"
-    },
-    {
       "title": "วิเคราะห์บอลด้วย AI: อัล นัสร์ ดูไบ vs ชาบับ อัล อาห์ลี | All Football - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SWFhkOGltNU94QV9ObzBmVnIxcTU2ZGEyeHlQZTZaZndFSHExektWWHJ5WUs1VURJdzM2cHRaQXVBU3FjSllzSXBhaEZWZTNtQlkyOFlwYldmcGJQWFI0MA?oc=5",
       "published": "2026-12-05T21:21:29+00:00",
@@ -64,6 +575,27 @@
       "published": "2026-12-05T21:19:27+00:00",
       "source": "懂球帝",
       "category": "เทคโนโลยี"
+    },
+    {
+      "title": "Hezbollah supporters launch fireworks and burn tyres in Beirut protests - Sky News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMG9LQkthVjEwWVhCOHpKTXNwU3FmZ1hPaUIwQXJtX3I4SWJ4VDhCdE14aXRiU2l2dExFX1o3UThEOVN0bFhVQks0U0xGMklZb2RJenpMU1hXWUdhVjN5WnQ1WTVlVjQ2WG5aU1ZwcDNTSlR0MU1GYTAxU0w0T25tSzJZTTgtZ2g3LWg2a2NaVG9OcFFTNHNlV3JOYllmVE5CRlEtRnc3eFJNUnc?oc=5",
+      "published": "2026-12-05T21:12:05+00:00",
+      "source": "Sky News",
+      "category": "โลก"
+    },
+    {
+      "title": "Scottie Scheffler Announces Personal Family News Amid Hero World Challenge - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWHZEOVJGYjZQY2pGTTBxWmNLdkNsR1FmMkVLQTQzQklqQ1h0TEpjUGpZa3VSc2IzYlhrWDg3WVFURUM1UG5MTm01b1otZ01yamZWMkdEbnJQeDlkZjFpaFBuejNxRjh0RW5sTkw4MTc3WnRCT0JnbXdBcjJNSC1DeXFUYUVHVUhGU19Td2VKa3FaTGQ2a2lOLXhBWG5OQQ?oc=5",
+      "published": "2026-12-05T21:07:20+00:00",
+      "source": "Yahoo Sports",
+      "category": "โลก"
+    },
+    {
+      "title": "El Paso Zoo celebrates World Conservation Day – highlights protecting wildlife - KVIA",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHZpZVktcHV1bGIwRGpJSTF1WXpvNm1OdGlGcUZaNWpRbDVvaDhHNWpzbmNXZUdOalpCYkIyUklnbmVySTFRMnlfcEl5RDRLS25LS0NFSmJjb3Awc0RqWHBVWEZOVDNoMTJfYkZFdmRNXzVpYS1reXNFcWE2UDF1SGJlUFZXbDRDWWExcUtLR0w1RkxRX0k5UVpTZWQ3a1ByYXBZczZ4UXFKMGgyUERV?oc=5",
+      "published": "2026-12-05T21:06:21+00:00",
+      "source": "KVIA",
+      "category": "โลก"
     },
     {
       "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert - UN News",
@@ -87,6 +619,20 @@
       "category": "ไทย"
     },
     {
+      "title": "Luigi Mangione's lawyers ask for 25 years maximum prison sentence - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YRlcyYVJ4amVyVVNUOEpfZUhva28xZk5HaDNNVG9GWUZrV2h2b21MQW1qWldaOXZLdUM1Y3NRLVdENEtKT0FUcktkbHhERkhVN2N0VnlwRzk4bG8?oc=5",
+      "published": "2026-12-05T20:46:13+00:00",
+      "source": "BBC",
+      "category": "โลก"
+    },
+    {
+      "title": "40 รับ 120 pgร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 เครื่องคำนวณลอตเตอรี่นี้พร้อมสำหรับคุณด้วยเกมถ่ายทอดสดที่น่าตื่นเต้น กำลังมองหาโอกาสที่จะรวยอย่างรวดเร็วโดยไม่ต้องรอนานเกินไปอยู่ใช่ไหม? -เข้าร่วมความสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทย - Portal Imbiara",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbTZWN3lGaXdYeklkVGF2am1qYnRmb0ZGcWdlZnN3TERHU3ZXc3ktdEljSGI5WE0ydllhbUIzdmJIVjdyRW81WF9wclBQUDRRMHl1dXFzRjNGdkNXNGgxV2dNRWdwUnVJd3E5YTQtV3lJQzBGdnBjbC1UQjQ5dmY1TFdNZmVucGRsUkhQMlBwUFduZXRZRzRuY1hSR3RFWUk?oc=5",
+      "published": "2026-12-05T20:36:40+00:00",
+      "source": "Portal Imbiara",
+      "category": "ไทย"
+    },
+    {
       "title": "pg50 ถอน ไมอั้นเล่นเกมเดิมพันและรับโบนัสกีฬาออนไลน์สูงสุดอย่างง่ายดายพร้อมโอกาสในการชนะรายวันที่คาสิโนออนไลน์ ชนะการแข่งขันกีฬาออนไลน์ฟรี ร่วมสนุกที่คาสิโนออนไลน์ ร่วมสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยปี 2026เล่นเกมเดิมพันและรับโบนัสกีฬาออนไลน์สูงสุดอย่า - Portal Imbiara",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQalhNSHJkMG5OcllESDgwelQ4dmQwNVpTS2JnRl9lM0JVcC1EYUxsVllod1piLWF5VVpZX0lqQ3dZWW56NGJQbDBrQjNGWU1rVUc4WHlZc3dhc2FkN2RIRzYzNUhHdWM1dll3eGVtVFc1eXAxZURBZmx2YS13anZ4NUQtVWtlc2VmY1g3MWx5RjU0WEgtVlJFc1ZYM0oyNWhONktHNGdPSS1Gd1ZDdFNRYllJOVp2bG53TlgwYUVDRVZxLWpGbmVsem5VNXp3cUR3SmFrSEV6N0E0dTJnY3ZHcE53?oc=5",
       "published": "2026-12-05T20:36:38+00:00",
@@ -94,11 +640,11 @@
       "category": "ไทย"
     },
     {
-      "title": "คนใช้รถย่านงามวงศ์วาน-หลักสี่ เช็ก ปิดสะพานข้ามแยกพงษ์เพชร 17 วัน - bangkokbiznews",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5veWtaRmZkR3FEakRkRWJXZXJYcFE1cEt4SDZWaFhHOENfVjVqT0loelFHdnJSTTdGQmFaNm9tbFV5dVVvcFlkZ3VXS1dPdWZnQzZtWXVnRVdyR0FRbGZaeWxaejdHdw?oc=5",
-      "published": "2026-12-05T20:33:57+00:00",
-      "source": "bangkokbiznews",
-      "category": "จราจร"
+      "title": "England seal Women’s World Cup berth, Iceland reach finals for first time - Arab News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY3ZQeVJodE56dHhLajJRWnpiY3ZyOUxWejRjck1oWV9GWDBZcXVhQ0RPWlJIZzltclk1ZndObnhRR3ZkbDFhR0kyVzBHM3ZwMnBkQXdTT2x6MWk2bkg5cDBwUXU5WnVyOTVBZkp3RFNPNTBmcHdIM1BiVkNTSkRveGcxVFUzMW9acERfVkNBOEJLNTlkZDJ5SFplZ1RfbExsTUVhVlFrZm05RUg4bFQzM3Jidw?oc=5",
+      "published": "2026-12-05T20:32:14+00:00",
+      "source": "Arab News",
+      "category": "โลก"
     },
     {
       "title": "ู ตรวจหวย 16 เมษายน 2563คุณสามารถค้นหาเกมที่เหมาะกับคุณได้บนแพลตฟอร์มเสมือนจริงนี้ คาสิโนออนไลน์ที่น่าเชื่อถือที่สุดของประเทศไทยมีกีฬาออนไลน์และคาสิโนออนไลน์ให้เหมาะกับทุกความต้องการคุณสามารถค้นหาเกมที่เหมาะกับคุณได้บนแพลตฟอร์มเสมือนจริงนี้ โอกาสคาสิโนของ - Portal Imbiara",
@@ -108,6 +654,13 @@
       "category": "ไทย"
     },
     {
+      "title": "Austrian ski racer Raphael Haaser finds late speed, takes opening super-G for 1st World Cup win - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeW1HMWlRZ2ZXRzd6WUFteGFJY2xaSkVHWXBSX0lDZi1lb1ZLVVNjbEVVbVc2UjBVMC1yNDhiYnpRX2w2N0JzdlFuZXdxU1lqWHJQYWtnODdQck9aMkdhbjRzWFlabUpQelpadGI1b1hNVFIxN2tDNjl0dElGUjdMQ1hOQlJRNmZiQ2Z6OEx3bXBFUGduVFpXVUJBcDZTQdIBowFBVV95cUxPZ0pDcG1wV3lJT3ZjUDd2UHI2TTJUSl9mVGdBWXlwVTRVMEZvWXpOeFNmcGd4M0VSTFpUVThRV2lsRGFsVmNkR3k1d2ZZaDNzLUxoemxOYi13QnFfTW9sd0ppdExxc1VicjE0UkFydVdLZFJ2QXRjSll1VFd5b2s1amZsdHZEWHdQVnhHbTc4a0ZwbHBJY1VDMThBU2NUYUdIVmlz?oc=5",
+      "published": "2026-12-05T20:17:21+00:00",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "category": "โลก"
+    },
+    {
       "title": "Hezbollah Chief Vows More Protests Against Lebanese Government - U.S. News & World Report",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWxkVTdlRUJQRVAtbTRHZ1hMa2dSempEY1lXU0pWcmhJZmFfLWJyblg1SVR4MXJIajA5T2hheG05QmdDSEpoNzEtRFJXTnMtTjRYb0dpbEItakNWOF9uR254VkNpV3k4enNTcWhDUEZfaWRwSnhsR3ZZMHFpR3owbTNYUklzUTN1eWR4WlVZM1BqYkt4ckFsTFhDUmM5MFkzRXJISHpQU3VCTlI2bUUtdTMwMkJvQ2s?oc=5",
       "published": "2026-12-05T20:11:36+00:00",
@@ -115,10 +668,10 @@
       "category": "โลก"
     },
     {
-      "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13 - CBC",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51MmNvc3pTV1pFMmlfcGZPcllrbDBZMEtHMzI0dHdoeC1VMkJVZUZsZTJHOXpnQmNjOE1FcDZyYVV0MzVDWXNkWDZ3T3FrMUlBNHhJUzM5WGxSdUhpaEV0Vy0xRFVROFdscmFsU1BwUy1TbTB4RkE?oc=5",
-      "published": "2026-12-05T20:04:04+00:00",
-      "source": "CBC",
+      "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news - thecanadianpressnews.ca",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUzFNVHdweTlNTkY1NDk3Tm5OVnlWMnh4WEhlWml4dHZmTjlhT3BnWFlkREx3d2RNbHQ3X25DOFcweDczSWdEaTVTUTl0T2hiNV9TbEhNTlU3eXN4NlE4b0RWczNZVmhZOEl2T3JTYUg2TmxGWnFtSFphR0Q1enlvOXJpNWhEeHhMVU1iR1N0aXFYWEJhT1VXdHBNTjV6a084RkVlX3dQSlZZeXBUY042RFRWNXYwTkIzdGV2ZHZSaG5EbEFTNHo5ak1yYlU4SUZjNEtGUklZQUJoMVh2ODNVdVcwdTh2RHV4UW5sZXJubw?oc=5",
+      "published": "2026-12-05T20:06:04+00:00",
+      "source": "thecanadianpressnews.ca",
       "category": "โลก"
     },
     {
@@ -143,25 +696,18 @@
       "category": "ธุรกิจ"
     },
     {
-      "title": "England 3-0 Ukraine (7-0 on aggregate): Sarina Wiegman building Lionesses 2.0 as 2027 World Cup beckons - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jdi1Sc2ZJd0FLMzZ5a0JPYnZMOElRUElzMXZ3LTVEeFEycXBqdVRXRWNBVGVpc0VsbWw4eEt2X3JDVXNBYVNfSXpIWWN3SVlZLTgxVHdtdlQ5cE5LUm9GNnpVa3ZKNUZV?oc=5",
-      "published": "2026-12-05T19:31:15+00:00",
-      "source": "BBC",
-      "category": "โลก"
-    },
-    {
-      "title": "US military executes Fort Hood attacker by firing squad - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWndMc0F4WW9oN0s2ZUZkam1QUmRId2JXM2RtSHJBVkg5dVpMeUo5NVd0NzE3alBRbzVBUDVfaW5iZE05MVNoMHJTSk5vbDdxTWlzUjRlTVVsOXc?oc=5",
-      "published": "2026-12-05T19:24:11+00:00",
-      "source": "BBC",
-      "category": "โลก"
-    },
-    {
       "title": "ส่งเสริมให้ธุรกิจต่างๆ บรรลุความก้าวหน้าผ่านกฎหมายใหม่ - Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDUxY1h6TkZEVnBqM2tNZFVFOE9TUl9xR1R1OXRaZFRhc1JFNFd0ekJ0ZVpQdHVvelZCaUhPbTZ3MDRtNF9CTlFRSnRURjFZTGtRUnlCMTluVFZBMm9vcFJrS1JHaUdKNzFlQ3BiRTl2MVV6MndRa1M0OG90eWVydXlOaw?oc=5",
       "published": "2026-12-05T19:16:26+00:00",
       "source": "Vietnam.vn",
       "category": "ธุรกิจ"
+    },
+    {
+      "title": "Wales fail to qualify for first women's World Cup after 7-0 thrashing by Norway - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbXY0b2Y4ckRuakROSWtEMDRsYmw5bk1aSUtiY2xkMXdHV0RNSUtpMGQyZk1aS19hQk5Xb01uV09FdUNta3VnSlhQTjRGRGdkakp0Ymxva2phZkVZV0pqSWJ0bks5NFB2TUU0eDhXZUpEX2lUV09PdElmMno4RGJtWEFCVkR5Wkh6a1E?oc=5",
+      "published": "2026-12-05T19:16:00+00:00",
+      "source": "ESPN",
+      "category": "โลก"
     },
     {
       "title": "กรมการจัดหางานบุกตรวจบริษัทไลฟ์สดย่านรัชดา พบคนจีนลักลอบทำงาน 6 ราย พร้อมแรงงานเมียนมาอีก 1 ราย - สวพ.FM91",
@@ -171,10 +717,10 @@
       "category": "ธุรกิจ"
     },
     {
-      "title": "Amerindians Who Died in Paris' 'Human Zoo' Arrive Home in French Guiana 134 Years Later - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY1h6RnVVN1drdVhZNEdXNGJwV21lTk5QMHJsVGxiWEV5UlpGdWtnZFpjV0lpM1QzZWFaNmc0NkdjYTN3a0gtVzJuNW1FWUZLUUlpNVlsLWF4Ulo4LWFmSW1qMmoxMUM2TTgyRXhOVFVmblkybDdUdWxzWGVOeWxJamdtQmkwTV8zck9JcjNxWXNRaGZ6RkZuVFNVaDlLcjdZdlJsR0FLeE90NThybVlGY1JpNFBOSWFSU0toRWJfTDVKSkxRcDZDX3FTdHZ6M01BOWpjcQ?oc=5",
-      "published": "2026-12-05T19:08:17+00:00",
-      "source": "U.S. News & World Report",
+      "title": "Man flies plane over Havana, drops leaflets as Cuba denounces incident - Scripps News",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMVR3MDVpOW1ZLXJRQlA0WXExcWtIYUpJUjY4eUM5N2QyaGNXcldLaHVGeHVSWkd2a3NXTWxsX0thelc4NmE5MzBfUVY1UHhoVS1jTF95NlhhSk5YT2NBUG5BQzRrZHRSYUZlRDdvSkZHM2I1WmJQRFMtaEpyMTBYY3JoSlR3ajFSekRSVXdSa1ZMWVFWMDlKRzdfUW5NTXlyMTdpbGxWaldUeHoyQ1RPMGJKRDdFZEFhWkUzazUwdzZHTGc2Sl82cUFfOA?oc=5",
+      "published": "2026-12-05T19:07:17+00:00",
+      "source": "Scripps News",
       "category": "โลก"
     },
     {
@@ -182,13 +728,6 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM3doeUVQczVQV1UzTjBzMjAxMTBiVmRJXy1EVkNaeXBPM0NjaGthUWVxZzVhQU1IbHd6cG9uUnJjb0JPS2dFYzIxN2FxS2JHbi1fQXJ6N0dET0M1ZDJUN2ViTXBLWlVvdXA0VzJHN29pN0JWbWlLLXF5dzVaODhrNw?oc=5",
       "published": "2026-12-05T19:06:58+00:00",
       "source": "WTOP News",
-      "category": "โลก"
-    },
-    {
-      "title": "Daily life around the world, in photos - Yahoo News Canada",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EdmF4c2gyU3Y0SXBOSWZoQ1p2UjVxRExNUDBlNERJOUFSMm9xcUhXc296VG5ldGRpUnlPQWJOMWhKOEVRZm94VnNlVGMyQVltdjlScEFXTnc1X0VYenlDWnQtTU4wcnZCZzUwZXVSSXl1eGNCZ0pMUE5pUQ?oc=5",
-      "published": "2026-12-05T19:05:59+00:00",
-      "source": "Yahoo News Canada",
       "category": "โลก"
     },
     {
@@ -213,18 +752,18 @@
       "category": "ไทย"
     },
     {
-      "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "published": "2026-12-05T18:58:12+00:00",
-      "source": "Reuters",
-      "category": "โลก"
-    },
-    {
       "title": "สล็อต แพนด้า มือ ถือสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 คุณสามารถสัมผัสประสบการณ์ที่น่าตื่นเต้นด้วยการเปิดบัญชีฟรีและเล่นที่คาสิโนด้วยเงินจริงที่บ้านสนุกไปกับคาสิโนเงินจริงที่ดีที่สุดของประเทศไทยในปี 2026 ที่เชิญชวนให้คุณเพลิดเพลินกับการเล่นเกมที่บ้านไ - Portal Imbiara",
       "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNNkhWdnVjUnN2cTZ4TW8tSkk3clB5dDVXT2J6aTVtb3ltdlN5ZE9NVlhNSnE3Wk1MMndrT0pNU2Y3ZjdycVZXeGduSUJfME81V2RnT2FtaURIamV3bmVYRmJQeEg1am5vdUNlTHlmNFJJS3NSanFGVE5Mb2UtYlNtM2tpcHUtSURnY0hKTDY4aVRUVDVvLU0wNVBqLWxxZmF1SklueWRUeFhoSmtNRHRPcVlPMW1oUXFlSHlLUzB5ajQtZUdNSmdpU3V1Q0FMOGFoVXVXc1RpbUc1Z3FTblZvR25xOTVZRHRoYzk1RF9oNExqZGVGdzJBdzZoTThib1I2Qk9raUxDUlN2VzRzWW92QW9US1VGUDZIZEJZdTZXQ1ZpWU05OHlOV0lCd05xdzdXaFFZa2ttb3BKTU9adEpZVQ?oc=5",
       "published": "2026-12-05T18:55:17+00:00",
       "source": "Portal Imbiara",
       "category": "ไทย"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJM3l6dlRTaTNBR2NmME9GVzNwSmNLUEZoZmVVYkcxclkzWTlHZ1BVT1NoTEhMbmlNaFBraDAxZTdLb3lHYVVnV2ctbnhUcWVpblo0X3VXQU92UHM?oc=5",
+      "published": "2026-12-05T18:55:01+00:00",
+      "source": "BBC",
+      "category": "โลก"
     },
     {
       "title": "slotted concrete fence postsสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 สัมผัสประสบการณ์ความสนุกของคาสิโนด้วยเงินจริง ประสบการณ์ผู้ใช้ระดับพรีเมียมและการบริการลูกค้าที่เป็นเลิศทำให้ทุกการทดลองเล่นเป็นเรื่องสนุกสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไ - Portal Imbiara",
@@ -241,6 +780,20 @@
       "category": "เทคโนโลยี"
     },
     {
+      "title": "Iceland qualifies for Women’s World Cup for the first time and Sweden through - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNk1udTUwYTlDNUxFMTdOb2F2Tm1PbEV4UGJsOGhaUHBlS2RYQkZzZk55M1VZcFg3alR3eHBWSUlFdkd2elVEYTR4WEI3Q0RVcHZvcXh4ZnNnVnBkam0yQWtoQmdFeUdZNW5JZGhCdmNfWlUzSVNlcUFhVU83WldhRWtJOFVtbmQyMDVUNXk5SzBHMWNVYVVqU9IBngFBVV95cUxQZDUtWU9HaVhObEVKTy1tLXpkQTNfb1BMVTJpaExkRTZELTJSNVFvR2gycU5nZlZ1YnZlMzdweEo5ZEM5TlhJcU9jTHhwcEZEd3BVZHBKTF9vWTFQSlVQeVJRX2tVMDlDc0dubGlDOF84TWRackRTa2VZcEk5aE8yN1VhSF85SzVRbm44N1lhenlKZlBUNFNkdzJYbE5jZw?oc=5",
+      "published": "2026-12-05T18:36:57+00:00",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "category": "โลก"
+    },
+    {
+      "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13 - CBC",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51MmNvc3pTV1pFMmlfcGZPcllrbDBZMEtHMzI0dHdoeC1VMkJVZUZsZTJHOXpnQmNjOE1FcDZyYVV0MzVDWXNkWDZ3T3FrMUlBNHhJUzM5WGxSdUhpaEV0Vy0xRFVROFdscmFsU1BwUy1TbTB4RkE?oc=5",
+      "published": "2026-12-05T18:33:00+00:00",
+      "source": "CBC",
+      "category": "โลก"
+    },
+    {
       "title": "สล็อตsuperpg1688เข้าร่วมความสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 มาร่วมกับเราในการเดินทางที่พลิกผันนี้ เล่นเกม เดิมพันและรับโบนัสกีฬาออนไลน์ที่ดีที่สุดอย่างง่ายดายร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยปี 2026 มาร่วมสนุกกับเราในการเดินทาง - Portal Imbiara",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWx1ajduRW80eGpPWG9pVnlwX2EyWFYwVUpJbXQ4R003NVNvcDVhUVJkbmlKdzhkV3Zlb1RVVFRNSkQ2X2VfNlVJTE5SdS15eEF5Zk8tQ2t1QkdZTmxsUUdtZGw2TGZueDJjSGZieU9PU2ZmWE9GRXVTOXB6U1lnUGJQMmFiU3Rsb1NaY0VLVFF1VnZsMERBYmFoU2t5XzFxU3VzUEVFWktKczlQVGpwVUhBbzVPWmpTOXc?oc=5",
       "published": "2026-12-05T18:32:02+00:00",
@@ -253,13 +806,6 @@
       "published": "2026-12-05T18:31:59+00:00",
       "source": "Portal Imbiara",
       "category": "ไทย"
-    },
-    {
-      "title": "“สุวรรณภูมิ”เปิดวาร์ป! บริษัทคลิปฉาวโยนกระเป๋าสายพาน เป็นพนักงานบริการภาคพื้นการบินกรุงเทพเวิลด์ไวด์ไฟล์ทเซอร์วิส จำกัด (BFS) ของ Air India Express *จี้บริษัทภาคพื้นและBFSสอบด่วน-เร่งชี้แจงทัวร์ลงผิดที่ _____________ ท่าอากาศยานสุวรรณภูมิ (ทสภ.) ชี้แจงกรณีคลิปพนักงา - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMioghBVV95cUxQcnRqNFZmS3Z1VG9WWkUxVTFKQlBybVBDMl9XVTNWak1EZWUyY1RJWE5FaGxEbVNac3BvSVVHT0VLT2I2U1JLM3YxRC1BQ09xUHo5Vk9tU0d0Mm9wLVRpTWpoNlg5UlBTX0lPYlJnTkxfb19xQTdJTGh4cVNBX1FkTThneVI4NTVaRi1lQS1sTy1YT0VOMnlDWEdyQ1laTjdvUm9lYmRka19mUUdVSTNac1VZWjBaR2FodDYyRkZoczJqS2pzUGJZQW4xWUVNNGxpTHVTZ181bjNxdVdHSG1QdzF4aVFXclVFUUhENHp2ck9LbUJpQzNaLTR2M3hGWml2WjlOSlVmQkRJWkt0X1hNTzZ2TnpYc2ZndWhHZHFURXFZSlNkb0oxRV94dnV3S3lLV1RCOXNYUnNjTjdHdlZHNVZnUGFodTVpRDgxalduSTFxSHU1eUZoNDlYWDFuMEFPQnhVNWdBVVhnM2c5R01iUnFfMmNEQ3pmOG83RDA3RVZib3ZNQWtlanFwOWI0WlFGaHJ1WUJaOE5tRnFJZ2I2LUNWYmdnZnRpYmV6eFhtMUpLZ0U1NXN6c0VSNWNiZGR5cmFKZjhwXy1HZk9wTkgyblN6S2Z0Z2t0OWdOUFpLNFlLamdiRlFOT2FCcVQ0UUM0OFhObnFaWDRoeVlmSGxOc1NvY3BaUXZzSkpHeElFV0c3UHZldHVGQVdIbzdkelZFbHFON3h6Vnlua1AyekVVVGc5YTNjNVd3aTUzeG9nZFhrNHJDWWtyMnZKc2VWOGJpSlJGZWlYNUVJWEIwalFWZU11VXM3VjVobHBNV3Z5MThaYngxM3VvaUdMRjItcERIZTlGdkRhQS1jREdfdWxlR3QwbFppZEJ0QU9seUZNMEZYOUJIamt5THNiUS0ySERyUkN3ck1KWmlOa3pYZkZJMk9XUVl0a2Y3RUJFVk1kQUE5dGpWTkMwMndWRjZEakZ2UFVsbHpFbl9MQ19CbGlOSFF5cDZhZjNmcDktSnd3WUh4bERZODZPYWZtMzczbjdad1d2TlduQWdsaTFOVnV3WlZ4eG1iaDQ1NWRuM3hVdC1LbzQ4Q1hqS3FkNWM4aVV6b1AwWXAzaElhd3hSdDJxVHRUdjNqd0RtNGEtbmdUdkphaXgzZ1k4bElia19EZzFQNXJDQzgzQkNyNmVnZXZyQVNrbjloVzQwTHRKa0xKdUpNYmF2NjJPaTl2aTZMaGV4Mkl2eGFVR2NtMTEzNy1vYnZ2MkRZRmxuaWdRV2d3a1hYdjdJV0t1ZGNpLTZMeF85al9iWDZkOWE3c2w3YkVxU1pKQUVMcmF5Qm9wbkpZdE84b3g2ZVA0NVcxRi1qbElOeGpMd2VCRjlDdktLTUlHdng3QmNvX19tWGlfMDluQTRrQQ?oc=5",
-      "published": "2026-12-05T18:22:36+00:00",
-      "source": "Facebook",
-      "category": "ธุรกิจ"
     },
     {
       "title": "บริษัทเทคโนโลยีของสหรัฐฯ ให้คำมั่นว่าจะเสริมสร้างมาตรการควบคุมความปลอดภัยของ AI ให้แข็งแกร่งยิ่งขึ้น - Vietnam.vn",
@@ -283,25 +829,11 @@
       "category": "ไทย"
     },
     {
-      "title": "German military chief calls Russian missiles an 'attack' | NHK WORLD-JAPAN News - NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82WkYwRDV2b3pOQXgyVzJ0X3RSVGRSNk5Za1prYktpaFd5QklKREZid1ZLZTYzYzU3MjdjMXd0YXJNbGlaaDBoODlNYjlEUm1SblFHVzRYazl1MkM1eFktNDJSMA?oc=5",
-      "published": "2026-12-05T18:16:00+00:00",
-      "source": "NHKニュース",
-      "category": "โลก"
-    },
-    {
       "title": "วิทยาลัยเทคโนโลยีพณิชยการอยุธยา จัดกิจกรรมวันพ่อแห่งชาติ ประจำปี 2569 เชิดชูพระคุณพ่อ พร้อมเปิดรับบริจาคโลหิตถวายเป็นพระราชกุศล - เดลินิวส์",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqeVU0Q2wwa2ZyYU1yQldCQXh0dS1kRFU4aTdLMzg5eTBrSmhmTXdNVzAzUkMwbVpVZ21QU2FRNWVGaXdGeVVBbnVnc1o0dG9lS19J?oc=5",
       "published": "2026-12-05T18:13:07+00:00",
       "source": "เดลินิวส์",
       "category": "เทคโนโลยี"
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sc1FEMHN0OVJaUDlrZloxelhFUU5Rc3ZiMlJIampmRzNHbVVjSmdpZVBfY1NpaUJWdmhkd0RHYk5EdnBFemVnVlhybkRaWWlZMEd5T2kxUVRrb3M?oc=5",
-      "published": "2026-12-05T18:08:07+00:00",
-      "source": "BBC",
-      "category": "โลก"
     },
     {
       "title": "Anthropic และ OpenAI เผย AI ที่ยังไม่เปิดตัวพบจุดอ่อนการเข้ารหัสบนเว็บ เร่งใช้ Post-Quantum ภายในกลางปี 2570 - Siam Blockchain",
@@ -325,6 +857,13 @@
       "category": "เทคโนโลยี"
     },
     {
+      "title": "UK Championship: Judd Trump will play world champion Wu Yuze in the final - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82Y2F5c1VwdDhBbTZmTlVoeHhFVmJJYlZjbWo4T0RnVVYxb3VScjVuS0ZucmRJU0tURFBBVW1GZlRtOVFET3NHYzdJM2ItNkFRLXhYWWd6Z0xoLXZhUm5ENTRlU1Z3b0E?oc=5",
+      "published": "2026-12-05T17:58:03+00:00",
+      "source": "BBC",
+      "category": "โลก"
+    },
+    {
       "title": "Moment people in Ukraine dodge drone strike - Sky News",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSm5TeUZpRTMxOEl4Ml9sVU5ETHBIMVZiYlRSUmZSX1E0UGZscmMzbEt0VG82MlF4bF9fb0tLQ2RiWmdTNGRhcjlhZTBUYklsbGFpQmNFUDVXbW5vczNWYXBxSHNXd2pfcmtWSzJYTGxUa0JZN3libl9jZGM3UGl3TVd5b1VmQQ?oc=5",
       "published": "2026-12-05T17:39:51+00:00",
@@ -332,37 +871,9 @@
       "category": "โลก"
     },
     {
-      "title": "VinFuture 2026: ศาสตราจารย์จากเคมบริดจ์กับเทคโนโลยีชาร์จแบตเตอรี่เร็วพิเศษ - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0hKbU5hTHlKOC1nYXNNc1pTN25nTnBLY2MwaEkyZjd4TF9LWTdPYzRJYlR1TUJvQWJ0N09vVTlVS1h4b0JaR0VQUDh4STRTY3U4UE1sZ3hiQ1lJckNBbkJ4b1BzVkNINTR4N2ZvMDRzRnBjalFCajB2WEotdU5kNFlFSkM3ZktvZW1vNWVmOVJGNGRHcDBHUFpR?oc=5",
-      "published": "2026-12-05T17:31:56+00:00",
-      "source": "Vietnam.vn",
-      "category": "เทคโนโลยี"
-    },
-    {
       "title": "สล็อต pg ฝาก ถอน true walletขอให้สนุกกับการเล่นที่บ้านกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026สนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดของประเทศไทยในปี 2568 ประสบการณ์การใช้งานคุณภาพสูงและการบริการลูกค้าที่เป็นเลิศทำให้ทุกการเล่นเป็นเรื่องสนุก - Portal Imbiara",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY3Bqd2Uweks5SXl6WmxUMU40X0xxRkJZV1d2TkgwZ2FJclljc0luN1l5T2g5MlRXRXlOV0NCUW5KbWZLODc5emFwR0JheDJITlVHeVlrYW4tMDFwaERYNEo5SlptX0FScnBQMFRVOUpTRl9QQWJhMWJVeGVRSG83VVVtMFZFaDh6LVQ1WTFHby1LTkZKN2prTjNhSVV3MjVxYTJqcDdfak9iRUJCaUpjYnBmeEFxS3QydEZXaTd6a09kRThoSW9xT0xmY3BDMEdoQUpPODZFT19DWElvX3dUM3Vqc3RwQU5kOHl3ZlZfVDl0V2tGekQzM3pqOTNxMEtBOW04NExBUDA?oc=5",
       "published": "2026-12-05T17:29:42+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
-    },
-    {
-      "title": "สล็อต ถอน ขั้น ต่ํา 100รับโบนัสคาสิโนไทยไม่จำกัดทุกวันและเพลิดเพลินไปกับประสบการณ์ที่น่าตื่นเต้นที่คุณสามารถเล่นได้ที่บ้านรับรางวัลคาสิโนประเทศไทยไม่จำกัดทุกวัน รับรางวัลแจ็คพอตที่ใหญ่ที่สุดในประเทศไทยปี 2026 - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORXp5S0pEOEJjSjN6RHlMRGRVLXRBdEo1ZUd6NWZsZTBnVTNNOW9LdUt2dEpKQUZIM01rLUlmaFVLa1lEVXNaMnNFY0VsRWNfS2Q1MmR1TTdZVHpKWWk1LXh0T0gyay0zQ2NrZ05uYVBLUDR1SUFkSzdBeTBRdW5sNThGS0Q4ZjkwakUtWGhZMTNmU3hSRXZsWTNhYTA2dTZ4U2Q3VWZTNG84NF9aaTcxeFBOTUN0clg2NmVuT1BpbDJXSXNfVDJXaE5FN2d4MGVjZXFiNDZGdzRLUXdJX2o1cjRzY0lPLS1ESGNmVHlER3ZKUzJQR0h1aWRoWUhCVnl5STNTM2h3c2dtVzFxenluZXRFbTNMSTRZMFVwdkwzd0tQWllCZElQM0RDTGtXTDlrVGphWWpfZU4?oc=5",
-      "published": "2026-12-05T17:26:17+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
-    },
-    {
-      "title": "Chinese highway tunnel fire kills 26, 5 taken into custody - upi",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSjJEaGx3OVoyYUtyMnlFMFpKVm9Hd1VZVzZpbVNHNWlMRWQzcGdVNk1TQi1NYVU1a1lrNDVSbm4wQnE4Z1NRNmc0aWh0WGhNdWFPcFFyUVhIa0R6Z2Vxd1JwWjlvclJfdEZ2MHdENndSVVNzRE5CMFlIckVaYjNaYzJVYUtxaTBMQU11UWZCNNIBlAFBVV95cUxQQzVvcl91VHVValhUN0tFOUtidU00dWl3VFdNcFp4YS16TlJfV2JhTnZtcEU1WEk4UUl2TmctRjg5c2FnYVNWSVU1YWt6b2ZtQzNxMkczZlY2bEJmSjJZdk5XTTl6XzdqVV9tMWJrSVhMSkw3dnZ0VnlnTE93TjgwTUN0RmE5TlJvajRMVEN3Q05KaVZs?oc=5",
-      "published": "2026-12-05T17:25:54+00:00",
-      "source": "upi",
-      "category": "โลก"
-    },
-    {
-      "title": "ตรวจหวย 1ม นาคม 2560ประสบการณ์ผู้ใช้ระดับพรีเมี่ยมและการบริการลูกค้าที่ยอดเยี่ยม แจ็คพอตที่ใหญ่ที่สุดแห่งปีของประเทศไทยช่วยให้คุณเปิดบัญชีและคาสิโนฟรีด้วยเงินจริงประสบการณ์การใช้งานที่ยอดเยี่ยมและการบริการลูกค้าที่เป็นเลิศด้วยคาสิโนที่เชื่อถือได้และแต้มฟรีที่หลากหลาย คา - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU2dNWWl3czJkTDE1U0xCZEYtbmdUbzdGalViczJaQnVQYy1UT2phekRpdHdSbEVwOGdvVzV1ZFRSZDlLbkRHb2ZTZjNVaGxOaUVVUE9ubkhPVFpOektGa1RQeU0zNDRXVDFqMXJTMEdMTUFnQkJYd3dpYXZVdnMxQ29GNGlINmx5LVVCeGRuX0tIcWFCbHg2TmF4SWptUWlfT3JOS3UwdC1MQ281NE4xa3ZyeXhzUWotM1JlbURqcVdJVmV0ak9Sd1ljckszdjBacFY4X3dmczdEOE9HUHpteFVwR1NjNXNUZmgtaGtLcDJtZ2JFb29WbHozZE1wYkFPa2JnRUpaemU?oc=5",
-      "published": "2026-12-05T17:24:51+00:00",
       "source": "Portal Imbiara",
       "category": "ไทย"
     },
@@ -374,18 +885,18 @@
       "category": "ธุรกิจ"
     },
     {
-      "title": "Iceland qualifies for Women’s World Cup for the first time and Sweden through - AP News",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYkU0ZzJCSHYtQTc3STJ4OThHLTMyc21GYllicFoyb2swZ3hZdUs1VXFOdjRyS25HMGp3QjZJWldMUDVPZFJSSnhJT1B3VkZ4V0lOSlpFYVRtdnE2N0lIWnZOZnI4QnphcTlrcEhpSWhqUy1MeEpCX0M2ZE1qUnQ1dTVCajJxTnJ4a2x1Y3p3?oc=5",
-      "published": "2026-12-05T17:14:00+00:00",
-      "source": "AP News",
-      "category": "โลก"
-    },
-    {
       "title": "WeMM-Decision-27B กับ Liquid AI D1 Ultra: ครึ่งที่ซ่อนอยู่ - OrcaRouter",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Ub1lYZFdQM3d6eDZfbXJYRUp5SGpsRmdCbDFuUnJDY1BIX0pGU2UzY2FxSXdFRG02NldVRzhrSXpadF9LdHZwSlFrVXBfTURaNl9pTlIzQzRxWjZqeG04OTVSMlE0anhxVkRnLXhKSFQ4MFFHdlpUbFRtSWltQQ?oc=5",
       "published": "2026-12-05T17:09:46+00:00",
       "source": "OrcaRouter",
       "category": "เทคโนโลยี"
+    },
+    {
+      "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmJtZnlEY0ZVWFNFYjk5dmFIRW9MRDY0bXVhOHJacWpiMWhKVE94OEJoeThXZmtGLWp3NEgzZFdJSXV1U0JBczZONzJIekRMLTdMVVBWLWt0WDBWTW1NUzlxT3hQNjM0cU9oRTcwLW0tNndTanBTUkpUMWV5REdPYnktZFJPOUF2TEpPMk44MEJ2V1lzcTFsZUM5LWltME9TOGxBWnFCRkpnUzBSd1A5TmZlRTVsLVF20gG-AUFVX3lxTE0zbko0c3ZsWUxnWXlueXFVUWI1dThGakNEUjFVQnJaLXdZUnJBY2d4SFFjaWVpWjZkdXowWnJZbHo0aUdiNTlRZDFON29yTDFvbHpHZmNJRVppM0pXdTBVTXZjWE9NX2VSdEowT0JvY2pRUkMtaVBHRmJ3VS1OZ1ZzQU9FNmFMN2trMUlLNFZzb2lYaEctSnBMcFhzSGoyU3RlWHRmcGRuSlBNQ0lzOFVpN0tWSTRUTTU0a0hFUlE?oc=5",
+      "published": "2026-12-05T17:03:49+00:00",
+      "source": "PBS",
+      "category": "โลก"
     },
     {
       "title": "ประเทศไทยสั่นสะเทือนจากกรณีนักศึกษาชาย 29 คนกล่าวหาว่าถูกล่วงละเมิดทางเพศ - Vietnam.vn",
@@ -402,6 +913,13 @@
       "category": "ไทย"
     },
     {
+      "title": "Trump renames California forest for John Wayne days after airport name change - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkREhKdEFWc2VtazRTRzRIOEFwSWxZZG5Wb0pmZFZZWXpVT1hjNmVNbWhITUt0MXpFbmFlc3c0aW8xc1F0UWlMbFAxUnBpbmM4d0Y3THNvcVF2SUU?oc=5",
+      "published": "2026-12-05T16:59:38+00:00",
+      "source": "BBC",
+      "category": "โลก"
+    },
+    {
       "title": "Scottie Scheffler Announces Career News at Hero World Challenge - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2pseXpNbHpEclRSMzk1LVBHN2p5Qks1aHpuMWJjSFpRYWNUQ0VSMWNUa3hqQ2dsYjNndERSWnBOdTFrenhscFBXSklXeUJ3Wm5VbTN5cDAwVWxIYzhabE5LelpsRXBmLUlNczlyN0kwVHpmaTRmdUdMczZYeEp1WFJCVEI5OG9HSDAtd2NndjBnOGJZT1JmRg?oc=5",
       "published": "2026-12-05T16:47:16+00:00",
@@ -416,7 +934,7 @@
       "category": "จราจร"
     },
     {
-      "title": "Justin Leonard is relishing his chance to lead the U.S. team at Skechers World Champions Cup - GOLF.com",
+      "title": "Justin Leonard is relishing his chance to lead the U.S. team at Skechers World Champions Cup | News - GOLF.com",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWG10ZFk4dUo5Z09VbklqNnA3NGNfaEpwMEFqQi1GQm5TbEsybFJObmJnNTBRVkVaUTk3YXBHaW4wcDlnd1RPNTktNzM4SkNkVzV5ZTZKMG9WdE9adm52Z3p6Mm5kOGMwdV9wZmZZQy1OLWI0Y1l0RzFhaEd0UUZocTFZSUU2SXhLWXpBbFFpNHFVQkJFOGtrM0d4MmE?oc=5",
       "published": "2026-12-05T16:25:14+00:00",
       "source": "GOLF.com",
@@ -430,25 +948,18 @@
       "category": "ไทย"
     },
     {
-      "title": "Love-Powell 4th in season debut for US in World Cup bobsled, leading new American pilot lineup - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZEpLbkFNbnFXTHFSTW54b29nWkRYcENtQ1JNTFAzdmZxNGlJNzNBM0pobEN3X3Naa09mS2lObW5fbnBqczd5Nm04aGNlM0hBemlyUmZFSEFiZEpmaGNqZDJsSFBfenN6ZWJWS3ZHbHZIODM4dUZ4UDhyZ0hWN1lUZWk5Q3NxTkxESlJlcnNPTy1kd9IBlwFBVV95cUxORWN1LWdtYWRDamdHR2hUZE5JT1M1ajNfSXNQOEs4ZmhGZmhwS083TmJNUS0xWTNBR3BGY3ZnZFlaWEIzekFoMUJYdjVvYW45WC1xTHZHcDFCMHJvS1FJNVdmYmZwUmhHTzYxd2Mxakdjai0zQ2ozdTUyUzZzTnhoVHdrUk42SnZMN0V4T19hcmdfRS1yNl9J?oc=5",
-      "published": "2026-12-05T16:22:17+00:00",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "category": "โลก"
-    },
-    {
-      "title": "'ระบบไฟอาเซียน' เสี่ยงอัมพาต สภาพอากาศสุดขั้ว จ่อทุบหม้อข้าวพลังงาน\n.\nภูมิภาคเอเชียตะวันออกเฉียงใต้ กำลังก้าวเข้าสู่จุดเปลี่ยนผ่านสำคัญด้านพลังงาน เมื่อวิกฤติการเปลี่ยนแปลงสภาพภูมิอากาศไม่ได้เป็นเพียงเรื่องของสิ่งแวดล้อมอีกต่อไป แต่ได้กลายเป็น ภัยคุกคาม โดยตรงต่อ ระบบไฟฟ้า ของทุกประเทศในอาเซียน\n.\nดร. ดินิตา เซตยาวาตี  ผู้นำฝ่ายกิจการภายนอกและยุทธศาสตร์ประจำภูมิภาคเอเชีย จาก Ember กล่าวในงานสัมมนาออนไลน์ในหัวข้อ ซูเปอร์เอลนีโญเข้าสู่ช่วงวิกฤตสูงสุด: เจาะลึกความเสี่ยงและผลกระทบต่อประเทศไทยและเอเชียตะวันออกเฉียงใต้ ว่า ความเสี่ยงเชิงโครงสร้างของระบบพลังงานในอาเซียน พร้อมแนะแนวทางเพิ่มความยืดหยุ่น (Energy Resilience) ที่เร่งด่วนและคุ้มค่าที่สุดในปัจจุบัน\n.\n📍เปิด 3 จุดอ่อนระบบไฟอาเซียน ร้อนจัด-ภัยพิบัติ-พึ่งพานำเข้า LNG\n.\nดร. ดินิตา ชี้ให้เห็นว่า ระบบไฟฟ้าแบบดั้งเดิมของอาเซียนกำลังเผชิญกับภัยคุกคามรอบด้าน ประกอบด้วย\n.\nอุณหภูมิโลกพุ่งสูง (Chronic Climate Stress): สภาพอากาศที่ร้อนขึ้นเรื่อยๆ ส่งผลให้ประสิทธิภาพของโรงไฟฟ้าพลังงานความร้อนและระบบทำความเย็นลดลง 2–4% นอกจากนี้ ปรากฏการณ์ เอลนีโญ ( - Facebook",
+      "title": "'ระบบไฟอาเซียน' เสี่ยงอัมพาต สภาพอากาศสุดขั้ว จ่อทุบหม้อข้าวพลังงาน . ภูมิภาคเอเชียตะวันออกเฉียงใต้ กำลังก้าวเข้าสู่จุดเปลี่ยนผ่านสำคัญด้านพลังงาน เมื่อวิกฤติการเปลี่ยนแปลงสภาพภูมิอากาศไม่ได้เป็นเพียงเรื่องของสิ่งแวดล้อมอีกต่อไป แต่ได้กลายเป็น ภัยคุกคาม โดยตรงต่อ ระบบไฟฟ้า - Facebook",
       "link": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxQMWxKQjI4NWV6VGdqSTdYa3dYalFVbUp4R25Xc1k5a1lXZVBudHFNVHgwZDhnTVlrQy1xd2s2YTZvVGNkT3NxSkVVUWJlczE0UUFDLXUycnlFbXNCTXVrRnpvenF2dDQ4VE5EYk8xNjlocXlybHdXbnFsU2tDZHdHa0hLYnF4UGxfRXFkME5JeWlWd3dTNHloem1DbU1vQUpXMzlGdmxnNC1CMVFDSGVmZktiNlFJT2dvWXlkamlSSFduc2NlRnFEMTQ5Y2tWbXNXYXI5ekZoZ2VqdFZwQUMzcUZLdG1nd0pLYVI5Zm5zZ1Zwdy0yWEJENkwwVkFJV3Q4TXlxeHMzekNaTU9IU2xrenZ6Q1pROHVUZFFXeXVLZzY4dDZNd1cxeXRHaDhMazA1VmFocjd3REVLTW5RSDRabU42WXBxSDNZSUlHYngyTnBwR05qT1psZFFxUGxWMnF6U1hRa290UWNiRW0yTE5qMXpKVlhTeG1ocGFad19CVWFlMHhwZGptX1hyaUJwb1RuQURZd0E3NjZxRnpub2JDeEhtMTZENFdEZTZfT3ZRY28zVWVoZ0ZpanUyUUxkTFRYb3VfZ1ZPQXJrOHRTb1pJaEtnZXlGOVBubmF4bUhENVVDVlZPRFhWNm52WVFoc3JWYWVRU3oydWxyZDdBVzFOMTZfN0FYY3d5NTlpQ3B1MnFQZ3NlbVNwR2luRlJ5N0RKWko2SGFhTXRNdEN4cDhLRXcwTGF4TlZxcHl2ZDZQLUt0OTFYLUFiLWRRT2xHVFd2eW5ZSV9ROHN3bkthalE0ZEhaUDBnR1pGU2xKVzM3bDhMUnY2M0NPQ0YyQmwzNUZicVNJUEZTcUJxaHlFWkwxeUJ5aXZzUkVhSEVJZ2FsWUdOX1VNNm1oMGJoSjJLVDlFUlNHcmxucmtQdUR6azNVbEM2TndLUmRYUVMwSndNZkY1NG9wdnJ1bzNHay1xT3R2TDNYQUw5b045b2NBNU9WV3ZMa0txbGZvN2d0cnVXcFdtMU1MMVZoZHRKYU1yTFQzSzJWRng2LWQ1Nk5lMDdyV0dleUIwWXplUWdZVHp0WTlUQ2NzWlhMOW9MN09VaDl2U2RKYWVPV3FOUE9VdW5ncWFxQ19aMGEzRVZEaXZ0d01rMmRCbDE1WWZiVzFQOHFyRkI1V0ZnR0hOSE1WcEpKRkQ5eFMwMEhQVTFqZjY2dXlMa2NQNkdpdElEVnV4dlBDNkczemV2NmFMb3JCLW1nbGtFTHRJcUFueWh6UXExSjBYTk9PUThqQmhHYm1EMFo5ckM2a2xKSmZTZ1ZyclUwVHhvQjFwYXFYbVN2ZVNGYVIxS3o5d21YUGI1LTF0bXJCSUV0eEVQNE0?oc=5",
       "published": "2026-12-05T16:17:56+00:00",
       "source": "Facebook",
       "category": "สภาพอากาศ"
     },
     {
-      "title": "'ระบบไฟอาเซียน' เสี่ยงอัมพาต สภาพอากาศสุดขั้ว จ่อทุบหม้อข้าวพลังงาน\n.\nภูมิภาคเอเชียตะวันออกเฉียงใต้ กำลังก้าวเข้าสู่จุดเปลี่ยนผ่านสำคัญด้านพลังงาน เมื่อวิกฤติการเปลี่ยนแปลงสภาพภูมิอากาศไม่ได้เป็นเพียงเรื่องของสิ่งแวดล้อมอีกต่อไป แต่ได้กลายเป็น ภัยคุกคาม โดยตรงต่อ ระบบไฟฟ้า ของทุกประเทศในอาเซียน\n.\nดร. ดินิตา เซตยาวาตี  ผู้นำฝ่ายกิจการภายนอกและยุทธศาสตร์ประจำภูมิภาคเอเชีย จาก Ember กล่าวในงานสัมมนาออนไลน์ในหัวข้อ ซูเปอร์เอลนีโญเข้าสู่ช่วงวิกฤตสูงสุด: เจาะลึกความเสี่ยงและผลกระทบต่อประเทศไทยและเอเชียตะวันออกเฉียงใต้ ว่า ความเสี่ยงเชิงโครงสร้างของระบบพลังงานในอาเซียน พร้อมแนะแนวทางเพิ่มความยืดหยุ่น (Energy Resilience) ที่เร่งด่วนและคุ้มค่าที่สุดในปัจจุบัน\n.\n📍เปิด 3 จุดอ่อนระบบไฟอาเซียน ร้อนจัด-ภัยพิบัติ-พึ่งพานำเข้า LNG\n.\nดร. ดินิตา ชี้ให้เห็นว่า ระบบไฟฟ้าแบบดั้งเดิมของอาเซียนกำลังเผชิญกับภัยคุกคามรอบด้าน ประกอบด้วย\n.\nอุณหภูมิโลกพุ่งสูง (Chronic Climate Stress): สภาพอากาศที่ร้อนขึ้นเรื่อยๆ ส่งผลให้ประสิทธิภาพของโรงไฟฟ้าพลังงานความร้อนและระบบทำความเย็นลดลง 2–4% นอกจากนี้ ปรากฏการณ์ เอลนีโญ ( - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMikghBVV95cUxPTlRobzdfR3hxcUN2dnBudHNqOXVZdERXT0t4QlpaZ01LU0o0V3YwWHFqQzNydVZINF9nUF91LUxhMDhaQ3JRT2t1Xzcwd29RM3N1djFFdUpJMmtVRng5YnB2bVhZUUYyUWNlMHBjSFJ2bFhwV3hRZnRlUWtxVGxmX0laclk0VEpLbF9fV3VlM1JOYk1lVTBwT2N2V3FXRXJzcjFkR191Qjg1WHFGc05tUEpKN0paanVRaUNKbGNlaFhSVHRhVGRWTUF5YmZCdVQyRDhhak5HZ21mTkV5MFJUMkF4UGdHSFQ3YzV3LThHeDYzNlJYaUlXZmpGSDVuX1M1Q09JcFh2N1piRGozNlo3dm11ZmVWMXIyOUp6Sk5wVk1sOWJKbVF5OHZraW1RY1VOcXdTU0hPUnVJZUJFQXZ2MTlhcU9Sai1mNmRtR2RBdnNscE0xNVlsd2pPYk9LYXpHVndxQjJpU3NXS1oxa0Y1UHdYSjNUc0YydzduWXBDb01mWFhOTC0zUU9Mb0NWdkNOQlRNMjByQVF5TWhBRzZwQ0NlVF9DVWlXaVQza1M5T2Y0ZmFMQUFnWXcyYTJQeThTWHNZa0pPOVBycmduYzRaR25yS2VobjBuSk0zODZQNDRjSjZ0WlZVRmJUa2FMR3NSUkJDcjRQSTMxaEM0OUVkNEQzV0JvTjdnQUN4V1RiNVhsQlIyaTZ6d2hiR0Z3RDVHQ0NsSUFyYWZlOXNrcGVxa0ZrbVVOWG1DOENrZU82dVgwTnZJMndzaWdNZkVRdVpVN1ZVdFJxd0RnU28yZkxSa1MtN1l1aG1samFRMGxGTEU4YkUzWVNzaFZ1S25ZMkQ0YjVKc3pJeGFrMnNpa3ZHUVJpNGh1cmhRalVKcy1fNVFaMkczZXJpRTI2ck9SZDVRX1BDcHFmNGxsOUtDbU1jNzhLSnRYUlJrUzJVclRJeXVWNmo5UEFlc1A5YUFYQWJ2X2wxMUkyX1hmWlZsUnhYb1dRWG5rOHA3dzl0WmpobWlQMW4ycVlDcnEyNGRhOXFxMEtneHJlVG5NUjRyVFlwSy04MXZhZUhubnh6aERQTGRWX2xrSGdvT1lYSkNTcHp4OVpsRlpzVTZ5Q2hMMEhfOU5mbTBYY2ROZFNqbmFreWJyX2Z5TUtIQXZsQnJ6ZThKaDJEVVhMOXdhY3I4Q2dBeFZCVV9lNmw1NjQ2WEtfZ2pDNndHLWxTMV9jR1cwcWlLOGh1cjVTa1JLQ2JoVEplUXBFbktvTEJ3OWFjbjA0anpYZ3VNbmJWNkpNaDN5SVVMT204WmVxMzhjNGtvNFVSNW01M1J4WGh4WlFmWXlMNDYwU09DU0NZQUNBaXI0WExZZldEa1UwODlIVXJIb19jNFRn?oc=5",
-      "published": "2026-12-05T16:17:55+00:00",
+      "title": "💥ผลการแข่งขันรอบสอง ประจำวันที่ 5 ธันวาคม 2569 การแข่งขันวอลเลย์บอลวิทยุการบินฯ มินิวอลเลย์บอล DOMESTIC POWER รุ่นอายุไม่เกิน 12 ปี ครั้งที่ 26 (ปีที่ 44) ชิงชนะเลิศแห่งประเทศไทย ประจำปี 2569 ชิงถ้วยพระราชทานสมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดา - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMizwdBVV95cUxQcHlnVzMzVnduT3lKUFZ2cFBnNU0yMGppZGt2a3VPbncyMG4zenFjdXpRV1B4c2xRcHVodzhZN1NTSEE1S2diVXVGUXlnZU1RNTFBNlh0aFZzVWlGMTRtSHNDbEh4TnZNTFZvdE9fVlkwMDJsTjE1NXVkdkNvQVVELU55dG1FdE9uV3prRHEwRExMb3Z2blk5TzY3ZlFpRTY1TWZyUXVSeVFUTW9fa2dkeGhQN3REUUFRMXZTNXhVbHhvM0JnaVhBaTZIYWNqQnMzdWRyNkRmZXllN2JTNVFieG03S21ickMxTlJ4NV9mcHBIcGpnYmFjd3laVkozdEhaU3dQRVVhSlNCVENRdFNzX3NseElqWDBVWUl1Y3FfYlRlT3VUNUU5SW5jak00WlhNN3ZQOU1tRDJJRXQ2eG55YkE2STM2VE9ZdFp5WnRoTkdiTWtfaDl2b1paNllrZFZ6V05ydVVodG4tR2t4Yk5WbDNxZm5LcFhYd1R6LXJveWRQQ3RtR3lubXdHWnBJVFlrQjBXSy04Ti15VE1peFMwX0dyS1pxRTd0UnBqUTk2cmFWd2phU0Zkb3dYanJOVGVMYkcwVFI3RWJYOHRaZlo2MndxR0hjOVl1TzRkNUZMeXpzNnFUbjEwbjU5YXFfc2xJUUQxMGM2X1JYZWJRV0cyWmRKU0wwak12eVMwMUFGalhnVUdlNmhZQ1pLNVBkZTRGQmZPT1ZWVTBvRjF5NE5oNWIzZkY3T3BReFZNNmZUeWUwTVp4aWhoRmJSTjM1VV9RdEU1ZXNUOFJBWlhaWllCQW9qeGUxeEFyd2RYNE8xNHJRSS1Od1FSSVIyYUs2eXBfYlpRdllPcUVJWDNmcElPdE5uTDZWR1VxQnRRWXJVVGFnM255elFWdGFhWjJYazlOUmNDUmIwSEV0aHJxZXJGcXo1ei10WnRkN0wzYUdhSldfakU3MC1XVUFxMVBZVzFyZXhWZmtrQzN3WjNhZERlbXlaT3MzVGRkSUJkYkRETU1aYnByT041WXNtaVdLQVRvbXgteTVWQlRsblJhalpXX1FfaFZDWVk1NUs1Ni1yVUx5S0dKcU1uM1h3SFFXRWNGY0ZVWEdyMmZpX2Y0akhWMVJvaWtQdjVldll1R0podkRrOUxEMXFGVW1UZ2VpcHQySzFXR3VYVXFreHFOZmFiTVA3RF9MQTZPempNMFFuLUg3U2VudjVfaVFCTHpaaVFTay1laE9wU3JQWE9WZFh3TWlrQW9GYXlZV3VLWnFFVVhmWEVMLVRmODVCaTlYakE?oc=5",
+      "published": "2026-12-05T16:14:08+00:00",
       "source": "Facebook",
-      "category": "สภาพอากาศ"
+      "category": "ไทย"
     },
     {
       "title": "[FULL EP.] ไทยรัฐนิวส์โชว์ | 5 ธ.ค. 69 | นราธิวาสอ่วมข้ามคืน! ฝนถล่มหนักน้ำทะลักท่วมบ้านบือราแง–ชูโว - thairath.co.th",
@@ -458,14 +969,21 @@
       "category": "สภาพอากาศ"
     },
     {
-      "title": "เลี่ยงงานวิ่ง 2569 ปิดถนนรอบอนุสาวรีย์ชัยฯ ลาม สามย่าน-บรรทัดทอง - bangkokbiznews",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yV0dCd0NDWXZlYVl0RGpwbXV0X1JTa0k3bFFqTl82M09GTU82Qk4wSlJ3cE9LR296aFN6d0RRVUlkeE9TWDBLeU9XNUxNckJiUms5Mk0tUXB4b0FMeGk4QXA5Sl9iUQ?oc=5",
-      "published": "2026-12-05T16:01:09+00:00",
-      "source": "bangkokbiznews",
-      "category": "จราจร"
+      "title": "Rory McIlroy Has Career News Emerge Before Australian Open Finale - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdTN1cldNSmxFT08zU2hvbm5Qa3pxSW5oY005a2VhQjlhLVRMdC1tT29hSTJfUURCQ2NuMFAwejl3RjhDOExTR0dFQmVvR3FnVGN5c0p2S3Z1akhVTnlwNWNmMTJ2QlJrWld4YXJpR29CbkJTMHg2MjdTOGFNM1U5VnRKcTRmeHhFUUQ3anFn?oc=5",
+      "published": "2026-12-05T16:09:53+00:00",
+      "source": "Yahoo Sports",
+      "category": "โลก"
     },
     {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of airspace - BBC",
+      "title": "AMD ผนึกกำลัง HPE ขยายโครงสร้างพื้นฐาน AI ระดับแร็ก พร้อมเปิดตัวเซิร์ฟเวอร์ EPYC เจเนอเรชัน 6 รองรับ Agentic AI เต็มรูปแบบ - BiztalkNEWS",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYXlJa1BUbVB1cXJkQV9UaVdsYWtqNkZoSWF5ZnFuc3hTTzNSZkRVR2MzRHNlUWtMTjcxRE1JMko5d2RDOUNnbWVEMFFCSnBfaFdkRUpuWGxHbWFRU1l5VkxIdC16Nk16SGF2cTRZUy1nUUdycXMwMFFVNm5oeDlxcXhmWWh6VVlIT2puazJTTQ?oc=5",
+      "published": "2026-12-05T16:04:04+00:00",
+      "source": "BiztalkNEWS",
+      "category": "เทคโนโลยี"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yanVpb1FNckwtSXVwOFVrOXBSSUFHV250ZHFaZUxTb0lPQWtVNHBpOHh3cGlDaGxtOWo1Y3ZHLWt2eW9UR2FZbF9XMmFyM3Zrd04wUWpKMDVHV3M?oc=5",
       "published": "2026-12-05T15:55:50+00:00",
       "source": "BBC",
@@ -479,32 +997,18 @@
       "category": "เทคโนโลยี"
     },
     {
-      "title": "ตรวจหวย 1 มีนาคม 61ทุกวันคือโอกาสที่จะชนะในคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 ค้นหาเวลาที่ดีที่สุดในการเล่นกับเราได้ที่นี่โอกาสทุกวันที่จะชนะในคาสิโนเงินจริงที่ดีที่สุดของประเทศไทยปี 2568 ช่วยยกระดับประสบการณ์ผู้ใช้อย่างมาก ทุกครั้งที่คุณเล่นเป็นโอกาสที่จะรวยอ - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObVplOHBVLWZFYTgwR3MxVEo5MXNMWUVRQnl1MFNuQTFkTHoxSUVZd21lTXFBejlWZXRXWS1maFFtZDEwNnowM0FYaWpQSEMwazdTM3VJOVludElaTWR5TFBtLXFvOHFBaU9yeFU2SmM4Q013bWhyc3JqM0tTVFFnV1duaUlfRDdaNGJTREQ3UkUxb05ua1BkcmFVdUpsS1NqMll3VU5kQzJ3djFESUY1R3ViSkVobC1odG5QbzNxbWpDQ2M1N25PdGpiYS0xNzRKandNWXlSaWxIZE55SEFvOTJ6UDdDa0dzWXR3UWJmNGJpOGU3OHNtbmFvQlExU3lRN19YQ0QyUW90cnlETE1jNl9wZw?oc=5",
-      "published": "2026-12-05T15:45:10+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
-    },
-    {
-      "title": "ตรวจหวย 16/3/67คาสิโนออนไลน์ที่น่าเชื่อถือที่สุดในประเทศไทยนำเสนอกีฬาออนไลน์และคาสิโนออนไลน์สำหรับทุกความต้องการ คุณสามารถค้นหาผู้เล่นที่เหมาะสมสำหรับคุณบนแพลตฟอร์มเสมือนจริงนี้คาสิโนออนไลน์ที่ได้รับความไว้วางใจมากที่สุดของประเทศไทยนำเสนอกีฬาออนไลน์และคา - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX1hwMU95dzNWTEltUTRNcWs1Wjc3amV4bDR0em9jek9WZWZHTUV1U2hOYU5EaURnUG5qakV1ZVNZaTBJQlBNZVA4NGFkZzJlYjZ4bWkwMFM5TDdDcGt2Y1N0ZHg3TFd5OXBOOFJDOGVlb2k0TFdjM0Utd19TUDZlWWRSM3VKX3c0Q0NQQXlQMXdFVWQyRHdvSDVoOUhVLXdCcms4dkZna2JJZjZyN2FSQnhReklqWFBQNjRNMnY3VGVFTVJNdG03d1pPZ0txbm80UEE?oc=5",
-      "published": "2026-12-05T15:45:07+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
-    },
-    {
-      "title": "วอลโว่ คาร์ ประเทศไทย เปิด “Volvo Safe Space” - สำนักข่าวบางกอกทูเดย์",
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNa0d4TjR1Ykw1b0s2RURZM3lnc09KaVpOajQ2SWtiSGRJcDlQQ3I4VjJuTkpnYXBHZWk2OE5paXgzd0N4RFRmeWRlTnVyZndjcVdLcFhHZGNVQ0RXbm45QWpGRzRzd1FnMkhlS1R0OURuMWQzUjl4dkdyX0NjMFo2NXlVMzZMWWhWcU91VG5CNkRfLU9Sa193UjZSTlE0bTJvZUNGNXFjMk9fWTNSbTJlcWFkbHpyTGl1X0stRzBndl8tNWNGTkpzT1lIMkZzMmZMa0pKb2VMU19kekRfenhqZVlNNEFaTzVQa05CS09SUmFJem9ZTWViZ3o4Wm92aFRWVUNxRlpxN2RrVDNlWFYwY3czTkxYc3hmaVF3akZVRC1SaTlBRDNIUVNiQXNfVVBWN0lRRUVHMGNwMlo0S1JLQXVzRQ?oc=5",
-      "published": "2026-12-05T15:38:21+00:00",
-      "source": "สำนักข่าวบางกอกทูเดย์",
-      "category": "ไทย"
-    },
-    {
       "title": "CLICX ใช้ AWS วางระบบครบวงจร ปั้น Virtual Bank เต็มรูปแบบ ชูบริการเร็ว 24 ชม. | ข่าวหุ้นธุรกิจ - LINE TODAY",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKZEtpU3BvenJpbE9MSVh0dmgtSjFySGotdkMxTmxORVFNQzh6aXg1QXFoVHJlR0ZuaEFWcHdhNjNYLTJvVkN6NHRZR282d1VMMExuT2FB?oc=5",
       "published": "2026-12-05T15:34:12+00:00",
       "source": "LINE TODAY",
       "category": "ธุรกิจ"
+    },
+    {
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHpfMmczcEtUdHMzMEdQWXUybGJWZXBHUy1NN091V0lwVl9hbU9nVlpwQi1KU01vM2JncUotcEFZdnc1ZEx4TGFGS2VteWxjSnhnY1VWUWw3VVpHbDYzY2JBYnhtVHJ4UGlha2EzZXVhXy1mVmRrcXgwWlJRNHF5T1dLTnNyOF84RWhyNEYtaHJnNF9OV0lEYjZHX1dibFVuRlNPWklSdjEyQXVELVJ4Vl9PaThwdjhTcjg1VS13?oc=5",
+      "published": "2026-12-05T15:34:00+00:00",
+      "source": "The Guardian",
+      "category": "โลก"
     },
     {
       "title": "แนะนำ เกม pgสัมผัสกับความสนุกของคาสิโนด้วยเงินจริงและรับรางวัลแจ็คพอตที่ใหญ่ที่สุดแห่งปีของประเทศไทย แพลตฟอร์มนี้ได้มอบคาสิโนและโปรโมชั่นที่เชื่อถือได้มาหลายปีสัมผัสประสบการณ์ความสนุกของคาสิโนด้วยเงินจริงและรับรางวัลแจ็คพอตที่ใหญ่ที่สุดแห่งปีของประเทศไทย พวกเข - Portal Imbiara",
@@ -521,13 +1025,6 @@
       "category": "ไทย"
     },
     {
-      "title": "ตรวจหวย 16ธ นวาคม 2561สนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 สัมผัสกับความสนุกของคาสิโนด้วยเงินจริง เกมออนไลน์ที่ทุกคนต้องลอง ชวนคุณมาสนุกไปกับการเล่นเกมที่บ้านทุกวันสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 สัมผัสประสบการณ์ค - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMmRENGtZS0JFN3hzMTcxNkpnaFA0eXBiRVlGUTF3YU1NVnByUm0wUzNXVEdHTDRjNEk5VkE0UTJ1UmFVbnBFNDVUb0pyOHNwaDBJYTBtQU10Z2ZxQVBkamx1Wlp6RndFdElMRmFsTEhtcnV0U0dScUZxVGxyMWFycG00RG1qa2NtdjB0bE90R0Z5TE9oNTktM0p6ajRKZVFZb0xveDRqTm9ncG4wdFNySzdIYzk1dUVQajltT212dW1EVDNrallDSFhFZEpQVkFXVjh0OFAwQ1JDekwxcUZkdUFzWUNMVXhlay1xbWZqaGVHcEszOUN3cW4zWXVLaHZOUGNrMHg5a1FpZlh0UHZfbGVjVnc?oc=5",
-      "published": "2026-12-05T15:26:20+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
-    },
-    {
       "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
       "published": "2026-12-05T15:23:42+00:00",
@@ -535,24 +1032,10 @@
       "category": "โลก"
     },
     {
-      "title": "Iran War: Latest News, Live Coverage and Video - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRFdEaTJrbkd5dmlGNzFrY19yTEJFZko2aXBSejFKbXNsbl95eFBsM2dSNkRjdVNudjhZTl9DSzFud3JoTTJ2R2ttX3lBNkE?oc=5",
-      "published": "2026-12-05T15:11:44+00:00",
-      "source": "NBC News",
-      "category": "โลก"
-    },
-    {
       "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRFktdkVmWjVTcVRqcE9nWkVjRnlORmJDNGdzbnN4UUFkMFBSQTFqdDRWdzk2VnRLeG8waWh2Wld1c3dsVEx4TWMtWFVuYVFETVNWQjZmWUxtaWM?oc=5",
       "published": "2026-12-05T15:11:37+00:00",
       "source": "BBC",
-      "category": "โลก"
-    },
-    {
-      "title": "Convoy of Venezuelan Opposition Leader Machado Targeted With Stones, Bottles - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ3Zxcno1S1diMzNkMHJDVVpWRTlsUU83M2dJanZpZTI5U1VSZ3BxYVU5em1sN1N2NUZJZGgwSG9Ycm5NX0o5bF9feXZGX1ZJa0o2MjJ2MXRpWlV4bzlmZ3dBQjJ3VEllQzNZS01yamJDWkk0d19RblVzYWw2akRBbkdjbzd1NERzZmMwZS0tNURJRnpMcVNrVmdrWm9QRmtybGZOQVBPY0hoNlpFVXVpOW5sSVlobmlQVzlqUlM2ZVVzZkxfVnF0Ng?oc=5",
-      "published": "2026-12-05T15:10:33+00:00",
-      "source": "U.S. News & World Report",
       "category": "โลก"
     },
     {
@@ -577,6 +1060,13 @@
       "category": "ธุรกิจ"
     },
     {
+      "title": "ตลาดตราสารหนี้ไทย จากเสาหลักเศรษฐกิจ สู่ตลาดที่เติบโตอย่างมีคุณภาพ - thestandard.co",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZcV9jYV9QZHJVNUpQYnJ2cTdOX1JyQTF1TERPY2Z0aTg3UjAtbnBIMWt6VGVPTDBWOTc0aDNTeTMwSnM1aW9yRi1EcVNvTmllaWZ1MXd3dk1Td0NQVjlFLXdLLWcyUQ?oc=5",
+      "published": "2026-12-05T15:04:44+00:00",
+      "source": "thestandard.co",
+      "category": "เศรษฐกิจ"
+    },
+    {
       "title": "อิตาลีแนะเอกชน-ภาครัฐเร่งสำรวจระบบเข้ารหัส รับมือภัยคุกคามจาก AI - ผู้จัดการออนไลน์",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvdjFYQ3BDcVk0V1lsalV1V2VmeUxYWXZ6aDF1cV9NdVhudkpfNWZfLXhsYzRHQnd0NjI4VFFlaXZEaV9vMld0YTFCVjRiNTBlX3Ztb1BuSE00ODdjSlE?oc=5",
       "published": "2026-12-05T14:56:00+00:00",
@@ -589,13 +1079,6 @@
       "published": "2026-12-05T14:53:43+00:00",
       "source": "Portal Imbiara",
       "category": "ไทย"
-    },
-    {
-      "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9 - Chess.com",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
-      "published": "2026-12-05T14:43:00+00:00",
-      "source": "Chess.com",
-      "category": "โลก"
     },
     {
       "title": "Elon Musk's Father Errol Hospitalised in Rome After Suspected Mini-Stroke - U.S. News & World Report",
@@ -633,20 +1116,6 @@
       "category": "เทคโนโลยี"
     },
     {
-      "title": "ทดลอง ซื้อ ฟรี ส ปิ น pg ฟรีเล่น เดิมพัน และรับโบนัสกีฬาออนไลน์ที่ดีที่สุดอย่างง่ายดาย ลุ้นแจ็คพอตใหญ่ที่สุดของประเทศไทยประจำปี 2568 สนุกไม่รู้จบกับการลุ้นรางวัลใหญ่เล่นเกม เดิมพัน และรับโบนัสกีฬาออนไลน์ที่ดีที่สุด ชนะเกมกีฬาออนไลน์ฟรี เข้าร่วมคาสิโนออนไลน์แสนสนุกที่ทุกคนต้อ - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPTjZRTnJCQXZaYml1a2J0WWV1aWpuTzFsVUhESXNRekhxS2pObTM1b0p6OFFhZjdZSWZuVFZ6QmJKaFZzZm1vUmhLR2I3OHpHcUoxbldXaXRZYlJDRVVoVE4tdTg3OUlQVm80TkRDMkJmQUdoTGFTV0VQY192eVYwSjkxQy12bm5yMWVxdGx2ZUxGcEFTeWRtcUFicGxnRHF3allxZ0lVNVRQV1h0cU95c3dvVzViVFJiMzRkbmpQYXVocjF3VTI4UWhYcGp2REU4NWVZTzZyOTFRWkFPSzJfQ3hmWWh4M0xFcmJlMm1jcEJncFpaX1lRMWN0SlZGRDNoYVZKMmhmbDk0UVRrOEVkWHhuREN2dENFLThvQ3ZEOVZrVEhKR184SldKY2FUZEZsVlpuTWk2SWcwUnhacHlEbFh6RTJ5Xzh2aXdXMlpOZk1HeE0teXFVU2NrR3VzQQ?oc=5",
-      "published": "2026-12-05T14:30:52+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
-    },
-    {
-      "title": "ผู้ชนะรางวัลใหญ่ VinFuture 2026 เตือนถึง 'การเสื่อมถอยของสติปัญญา' ที่เกิดจากการใช้ AI มากเกินไป - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUXdjbVVhMzc2ZGRDNmZaWm5sVXN3eHZPT2J2Z3NNbGc4bW5NZVRlNTQ2cUxwN1dDcE1TT3ltQi1TaFpnWE9OM1ExUFF2M0RLajV1YmlyRXQwaTJ3WHN6NXc1THNSejhxQ2VTVlRiOHhNZ3hrblBETXZ0UWs5aUVOdG5EYlg4UEV5U3NSXzlhNnZreHBldFV6S0J5OVREUUwtRWZ6TnJGYw?oc=5",
-      "published": "2026-12-05T14:25:11+00:00",
-      "source": "Vietnam.vn",
-      "category": "เทคโนโลยี"
-    },
-    {
       "title": "British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\" - CBS News",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
       "published": "2026-12-05T14:23:00+00:00",
@@ -675,13 +1144,6 @@
       "category": "เทคโนโลยี"
     },
     {
-      "title": "เครือสหพัฒน์ – SPI ร่วมยินดี ศ.(พิเศษ) ดร.สาคร สุขศรีวงศ์ ในโอกาสได้รับการแต่งตั้งเป็นศาสตราภิชานแห่งจุฬาลงกรณ์มหาวิทยาลัย [PR] - Brand Buffet",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxczdlUWpjMUlUdGZnaWdBc2VNOW5PaURIUXRkeE9EQUVFY3RzZUJ0UkJvekxhQ2lGVWNWelVzZ29Kb1E4cXVQY2tab0ptSndsS1IxYzZQU3pOOFRpVEU5aGo0MXlHejVuVGNRbGpaS0k1VFVm?oc=5",
-      "published": "2026-12-05T14:08:15+00:00",
-      "source": "Brand Buffet",
-      "category": "ธุรกิจ"
-    },
-    {
       "title": "แกร็บ ผนึก NIA เปิดเวทีเยาวชนโชว์ไอเดียแผนธุรกิจ แก้โจทย์ต้นทุน-สต็อกร้านค้ารายย่อย - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcmJsZ1lhR255Rkd5Um5PQUtIajcydmpxVExhc2ZoeTFIR2dBU0ZJSVdzOEFid09MbWJ2S3dJUFZ4T1c1ZXBnMXJVeXl0amZuWU42WEp6aDdVRmlhVEFN?oc=5",
       "published": "2026-12-05T14:04:00+00:00",
@@ -689,24 +1151,10 @@
       "category": "ธุรกิจ"
     },
     {
-      "title": "Volvo's Enormous VNX Semi Truck Might Be the World’s Biggest RC Car with ‘Remote Steer’ Feature - Car and Driver",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTROY2x0akNYTU9mWGlsbkJtNnpTbTl3N1pWSlFraVpWRkE2eFBNOWhTU051b1BGUEJyaXZTRFdyaGoyM3VIQkxfUjhTWWU2UmRmckdzSFRRWjZMc3BQb2tqQ09jcm1renZJS2szZUVCVVFJN2FoTGVLb0tTNnhDQU02dEdMSFNjTW5iag?oc=5",
-      "published": "2026-12-05T14:02:42+00:00",
-      "source": "Car and Driver",
-      "category": "โลก"
-    },
-    {
       "title": "How To Watch FIDE World Championship 2026 Game 10 - Chess.com",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHB0X3FnQjk5WXBoQkFRMWhLaXJsS0VydF9VdHRBZk1EN3FMTVBNd0xpb0xwSTlUVXJCNjFnUmxFMmtEVktJd0JBODBwRld2anJtX1FybEV0bWdoWTBRakpUbWF6WHRnVGlCOGVWMThRMXdVYlJkOHhKS2pMUk1NcG13?oc=5",
       "published": "2026-12-05T14:00:00+00:00",
       "source": "Chess.com",
-      "category": "โลก"
-    },
-    {
-      "title": "2026 Hero World Challenge TV schedule, coverage: Where to watch Tiger Woods' return to the course - CBS Sports",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTjNyNjRYWmtoVVVtZzBrenZCckYyQl80SGJmRUwtUVpna3dEbzhrZGZINUo2enFoU0pheW5XdUhzMVlBcGhsNzE0bjlzSDBHZG1PckdzV3ltLWFtZ2lrWV8tQk5zbVJIY1liZ3ZqOGJlN3R5VTlTSWJNaWhzUzFZRmdzc3h5WUxtT2NFQjNadXlnVHZnU2gtTFh5SUtyQmJadnZJNGdxTHBXVFE?oc=5",
-      "published": "2026-12-05T14:00:00+00:00",
-      "source": "CBS Sports",
       "category": "โลก"
     },
     {
@@ -766,13 +1214,6 @@
       "category": "ไทย"
     },
     {
-      "title": "‘ยศชนัน’ ประกาศ 2027 ปีทอง ‘ไทย-อังกฤษ’ แก้ปัญหาชาติด้วยวิทยาศาสตร์ ต่อยอดธรณีวิทยา-ฟื้นฟูเหมืองแร่ ดันไทยสู่ Discovery Nation\n\nยศชนัน นำทัพอธิการบดี 10 มหาวิทยาลัยเทคโนโลยีไทย ผนึก Oxford Brookes ลงนาม MOU 13 สถาบัน จัด Formula EV ปั้นนักศึกษาและบุคลากรไทย พร้อมรับอุตสาหกรรมยานยนต์แห่งอนาคต\n\nวันนี้ (4 ธันวาคม 2569) ศ.ดร.ยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) นำคณะอธิการบดีจาก 10 มหาวิทยาลัยเทคโนโลยีของไทย ได้แก่ มหาวิทยาลัยเทคโนโลยีมหานคร (MUT) และมหาวิทยาลัยเทคโนโลยีราชมงคล (RMUT) ทั้ง 9 แห่ง ร่วมลงนามบันทึกความเข้าใจ (MOU) กับมหาวิทยาลัยอ็อกซ์ฟอร์ด บรูคส์ (Oxford Brookes University: OBU), University of Southampton และ University of Portsmouth ณ OBU สหราชอาณาจักร รวมเป็นเครือข่ายความร่วมมือ 13 สถาบัน เพื่อพัฒนาหลักสูตรร่วมและจัดตั้งลีกการแข่งขันรถยนต์ไฟฟ้า Formula EV\n\nศ.ดร.ยศชนัน กล่าวว่า \"วันนี้บริษัทยานยนต์ไฟฟ้านำเงินลงทุนเข้ามาในประเทศไทยจำนวนมาก แต่มูลค่าที่ตกถึงมือคนไทยยังน้อย เพราะเรายังอยู่ปลายน้ำของห่วงโซ่อุปท - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMirwdBVV95cUxNNGpPQnU0OW9KMTJQeU1UOTNjaTFHQXQ1S0RRakFyVmhGZndUcmt3SGJ4bkdLS1NYR2VYUTktT0txdXpxOE8yUDNOWTlBNXVkRmhxS3FYeGZKbHI5VHFBQVZrLXV2bXdFdGxXWTQ0TzRmeWtQR2lfcnh0dFNDbExzR1pOR004eFh5MWNvM0xiRS1DZ20xaktrVjNEQU8wUm5EODVJeUctSmJtb2pFX0pPeV9mU2FzT3VXT1dVZUprNTF3eWtSaElNdVB3Nld3UjlXekNtSVhNRmRMR2JhR21FRWhKbU9NeUdnSDhSNEhhN3lYUG0ySnhNTDJyNlhQQVE1QnRiQnd6ZkY3RHNrbTNhd2lkWDM2NkFRa25sUEpfZXhrNmZISDdrQUtNYWFvODdsNlRqVHNMWVpGQk04cEFycEV5OTZ5NWRyOGo1VFdXOTBQMjlIb2lPV1FSYWRwMmNGdHgyZ0U5MnBqVzRDcmZoaksxQmJmUmwyNF9WWDhtbWx0YjIzajA3eHFpREM4dk16ZnM1alVDQXNwejBuZzM2ZkFUQW1GcmtHNmI3WDhVeE91cXlpZms3d3pSbmxmOWYxdWV1ZW10YUhVOUZFNk11Vll4TmE4Y3c2Ml9Nd2IxYm5rRTU5anU4Q21xQUlEU2hGV3N4UmRBWVc3UnhBaU1DMzZJQTdUUHBGbmFNWC1JODBpemdqWHZRS2ozdDgzVWZnZ2lwbDFHWjNvYTZZSThIYUp5Ni1kUXlFYklCRjJnUXpyMU5VNFl5d2FsSTA2dUMybWNIYjA4OUxMN3U0a2liaGlBSmJEZzFydUVyc3BFdmJ5VXFJWUZpaFBYTzJDY3BQWjV4bWFNU09jZDhOeGpnaTUtNmd3MkxLVFRiM29ubW44aml2aHhLTkJvN19JSnpqZGNULWJuSUx0dzVXNHJFeE02YmJ3aWtQVC1JZ3pvMHBObW1hNTAxWC1UT0sxTTVZeXN3a1k3MlNic3IxWjc4NC1vc0hDZ044cVJ3bHhCQ2x1RXJiY3RWVkdnZ0h0RjdhU1FLa2JrYnVwUllrYW93QUlpMl9LR0t0a3NpTDh1M09IQ3YyTGNCRTFsanRReDZNaFlDQ1FCam13d0tnQnVEYkw4OVJGbEM3RjA2dk9aSUstQkFfaGhJRV9mRFNXZkY1WVBYY1FLN2lpa01fZ0gxcHR5cE50aVZwblRjbUpzNGNuUlpwOVNPVnk4ZmVBUmRRaE1TSlFrRjhLR1Yya0Y4?oc=5",
-      "published": "2026-12-05T13:27:11+00:00",
-      "source": "Facebook",
-      "category": "เทคโนโลยี"
-    },
-    {
       "title": "39 รับ 100 pgเพลิดเพลินไปกับความสนุกไม่รู้จบในการชนะรางวัลใหญ่ เข้าร่วมความสนุกกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 สำหรับผู้เล่นเพลิดเพลินไปกับความสนุกไม่รู้จบในการชนะรางวัลใหญ่ เข้าร่วมความสนุกของคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 พร้อ - Portal Imbiara",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON3VzTzlCaVlVVGVWQm1Xb2F3OG43dHFmb0RkdDFlXzFlc0V3ZzBNbU5jaHltV2NCYXlhbWF0NVdtUFUxRU1XVUxtMTd0UEFsVHVGWkJNemlKalJ2Nm9feWlIaDR2ZHFJTGdBeVdRTWRiMnNFUEpaR0xsel94aUVxMzczM2JsSlBKNWhjMm9zWmpPUGZUZTJ3LWgtUGxBRkU?oc=5",
       "published": "2026-12-05T13:24:16+00:00",
@@ -780,18 +1221,18 @@
       "category": "ไทย"
     },
     {
+      "title": "เมืองนราฯอ่วม! ฝนตกหนัก-น้ำทะเลหนุน น้ำทะลักท่วมบ้านบือราแง-ชูโว | 5 ธ.ค. 69 | ไทยรัฐนิวส์โชว์ - thairath.co.th",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBteTFtQW92V3VXeU85RF9VZTBQSUJScF9QbEFrV3JnNFp6aGk5c1E1ZVpNaU5RZWh6QXRvemNEVGNnQ1NNTWdvWmdTR1R2VjdNcHhLUE1IRjVTa3Y3RWFjMDlZZl8?oc=5",
+      "published": "2026-12-05T13:19:24+00:00",
+      "source": "thairath.co.th",
+      "category": "สภาพอากาศ"
+    },
+    {
       "title": "ขึ้นทางด่วนฟรี 5 ธันวาคม กทพ. ยกเว้นค่าผ่านทางพิเศษ 3 เส้นทาง รวม 63 ด่าน | The Better - LINE TODAY",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iem92X0pLRmpTcVN1NGRnVHRqMjdrdk9TYXZyZzVNcnllU3VVNFphOEZPRE1DNm5NYmx0YmM1cE9yeWMtWDNlenR6OTREdmdYVmJHdF9n?oc=5",
       "published": "2026-12-05T13:19:23+00:00",
       "source": "LINE TODAY",
       "category": "จราจร"
-    },
-    {
-      "title": "ไทยบันเทิง - Thai PBS",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4THl6Mzd4SmVWa2xrTUl0TFhpWjhGX1Q3bjdTLVJDSl9EWU44S29KR3Fuc1otY1R6QURsNUFHSFZscFQxNDVXemZsMlR5QUZWZ0lUbTRpbGp1ZVJoRG0yWFZ5QnRmeXJzb01xMnprRFA0Yzg2RWlkclNmblRXQQ?oc=5",
-      "published": "2026-12-05T13:15:00+00:00",
-      "source": "Thai PBS",
-      "category": "เทคโนโลยี"
     },
     {
       "title": "ถ้าทักษิณไม่ถูกยึดอำนาจ ประเทศไทยคงไปถึงไหนๆ | TOJO NEWS - LINE TODAY",
@@ -808,25 +1249,11 @@
       "category": "สภาพอากาศ"
     },
     {
-      "title": "‘ภูมนตรา' เกือบเจ๊งแต่กลับมาได้ 'ร้านนวด' เดียวที่ได้ ‘แบรนด์ดังภูเก็ต’ . เบื้องหลังความสำเร็จ “ภูมนตรา คาเฟ่ แอนด์ มาสสาจ” จากเกือบเจ็งสู่ ร้านนวดเดียวคว้า “แบรนด์ดังภูเก็ต” ธุรกิจนวดไทยพรีเมียม ชูอัตลักษณ์ท้องถิ่น ยกระดับวิชาชีพนวดไทย สร้างงานแม่เลี้ยงเดี่ยว . ความบอบช้ำของภาคการท่ - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi_AdBVV95cUxPMnB2cEtwT0tvd2tpUVQtSW1EbWVyTnk3NVJzbzNtSlp3bjRMeHVfU0M0MFRyOVNaa3Nad2ZDRVFmb01pVDJqZU1xN0djQVZlMENLb2wzdy16eTFtNWlrbUVOZlpBYlRtRHdsVUxuTGtCMzhmNW9NN1EtUF9OR1RVaUM2NkpwZXlxMW93MWs1XzJMTHUyTXVwSnBhSWJiUDB5bUEwdmJ0M044ZVduT1RHckxQTUpQVlN6R2xheGxhcTktTGwtazhIejVHNzF1dmVsTWh5T2FaVkt2aTFBSUxYRm9SMkxZM0tXWHQwejFnM2NzSXh0aEQ4SjR3MmIxWExNaFJEcFZMNDZaWFZ0UEVRVjRZSXExelFUb1VtRldOQ2ZJd1BPZUE2VDJpVzJ6OVRFaUh1Q2dET3ZydG5QUkNwdmZNMWR4NkdxQjg0Y1gtdVNIeWJ4TWQ4eTFwSTRueHZBWmRTcHFBZzBKaGhBTmhvRlRQM25rZHZBNnQ3SWZkWGx2RUxkSXBVbFlhZS1hU1JRQWNtdlRGUEZQRG92SEtNMkQ1cDFYUGxldjFyS1ZlbHVoVzZPNTRndkQ4R0tuTld4aUd5QURQTjk1dGNCM1ZHaFBwQ01SRUhPNERRcUM5MEJEeGhhNTk3aHk3M3g4amdtZ0Fhemd4QTJtZHVvWDZKVjBVZ1NrODVRNVBvNVRuNzFveWxzbUZ1TFYyWkdIN2lCWnotNm05SDFPelZTSkRralVaa090RWhWVjRGY1htR1BVXzVXajFCWDdLbXl2czlISjBOVVRCeS0yMHBRVUFJTnFvdk9EcENSTy1EUjBHaXBlR21tSVQ3OTRYa2dhbGs0d1BNaElWZWlJdXNtOHFFVUdRd1pHeFFuQjctbmxhVGtPZUx0b1NzcVUwTTdVSTFpTTZaR2NOaVdCOVRrOWNfOW5PWko1cXdULXZocXlRTjNSeTdHOWkydEZZNWVWWUl0MEpRbTdkbUQwLXVVSDJaUXRiM2hzRFFVVVAxR2pnNUs0ZGpCSnhOcnFDa2pwWlB6WW5raTdVSzJUZlA2dldGUlVqLXBPQjh4OHJkcm12NEpXSy1HLWp1NFp0UC1wcGpKN3h1djVCQlZXbGV6bTdjWTVlSjFfQXJCY0VvbUl1OERReUZsOEFFbnA5QVE2dHR0MDJXVm5TWDBvUmxuOTdBLVhtRW1fa0p0OU51dDlDeUZ6Z252N3M1bUxaYXpfU3B4U3dYcW1NM1FZanRaTU5Wa01KOTJ2T0J3UDIzeHJVSHV5a01LWTREYjNOQUxxQ2k2TGxiMERMeHNmVEdnN3dEMUZCcFNyZnRJZ2xVaktoZDZfWDhkMFA3OWRRQU8?oc=5",
-      "published": "2026-12-05T13:07:51+00:00",
-      "source": "Facebook",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "SCB EIC ชี้รายได้โตไม่ทันรายจ่าย ดันคนพึ่ง BNPL ประคองชีพ หวั่นผิดนัดชำระพุ่ง | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93NjZFZVFGTlVjZlh3eHU0WU5YTElmQkIzY2hUWEZuM2dORUZURk9vTzduNHMyakhhb0k3dTVmS0NMWGNHN1dQYk43UEhBMFRBRDJnMlVR?oc=5",
-      "published": "2026-12-05T13:07:23+00:00",
+      "title": "MADAME เทิร์นอะราวด์เต็มสูบ! โชว์กำไรสะสม 163 ล้าน ปี 70 ลุยเปิดสกิลแคร์ใหม่ 20 SKU | ข่าวหุ้นธุรกิจ - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85UFM3SU5LV0dJeVZsbGFRdG9uTmxmX3hydU5vaHN4Uml5c1ZUcXlZdXZqOGE5ZUt2U21FTVE1VXdDeVZCVTdTdlJlenRSWTN1VVhNcDdR?oc=5",
+      "published": "2026-12-05T13:11:22+00:00",
       "source": "LINE TODAY",
       "category": "ธุรกิจ"
-    },
-    {
-      "title": "“อรกัญญา” มอง GDP ไทยปี 70 โต 2.7% รับเม็ดเงินลงทุน AI–ดาต้าเซ็นเตอร์ | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QWVN4MVhLZHdnbFVfbzNmWk5YQ0xIUndFcHN1WDBOSHFYV2laU0NOU2FJM05xNDdqNVlvZ283OVo1QldKclBrX0VPUXdLMWhUMGRobkF3?oc=5",
-      "published": "2026-12-05T13:07:22+00:00",
-      "source": "LINE TODAY",
-      "category": "เทคโนโลยี"
     },
     {
       "title": "PRAPAT รับไฮซีซั่นโค้งท้าย มั่นใจรายได้-กำไรปี 69 โต รุกตลาด ESG-Wellness ปี 70 | ข่าวหุ้นธุรกิจ - LINE TODAY",
@@ -871,13 +1298,6 @@
       "category": "โลก"
     },
     {
-      "title": "Facebook และ Instagram เริ่มดำเนินการปราบปรามเนื้อหา AI ที่ไม่ติดป้ายกำกับ - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjYtaFBtdHRhYUhYUDlDZDlOT0VtQ0lKYUd2LTVPR3IwcFljT0dfOTVObTJ4bTFjMHBBMVNTT2psdWszeUE4TUhreW0xVTdjSWJNZ0hqdHU0WTcyR2VrWGJxSkZ4dE05ZnJQNTVNMFRhSExSLUxWNEs3TkZzSUlKOHRR?oc=5",
-      "published": "2026-12-05T13:00:58+00:00",
-      "source": "Vietnam.vn",
-      "category": "เทคโนโลยี"
-    },
-    {
       "title": "ประเด็นร้อนข่าวการเมือง เศรษฐกิจ ต่างประเทศ โลกออนไลน์ วันที่ 6 ธ.ค. 2569 - สยามรัฐ",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pNFN5SHlKb1FxRzhrUnZTZ0NEVUVYVjVKQmlQMjJxczRWYVVGWWlMckNfU3lOLThkR2hvRThmRF9lUktSb2FLeW9QbkFHUzA?oc=5",
       "published": "2026-12-05T13:00:00+00:00",
@@ -899,25 +1319,11 @@
       "category": "โลก"
     },
     {
-      "title": "นักเรียนร่วมกันอภิปรายหาแนวทางแก้ไขปัญหาสำหรับเทคโนโลยีพลังงานที่กำลังเกิดขึ้นใหม่ - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNlhOd3VBYkIxaXRrTy1lcmdKUWFRS3lVTUlRNGFnY2ZBM2d3Q2s1M0xxcVR2YW4yNGFwT2Yyd1k0ZGthaGY2UWJJbzc5R0NlUVFIcWhRWVd5dHVDdHR4SXY0LWVFOEFfNmlWRHlrd2l4OTVDYWcySm9hYzItcC0zalZsbmVxMktjU1Jr?oc=5",
-      "published": "2026-12-05T12:56:48+00:00",
-      "source": "Vietnam.vn",
-      "category": "เทคโนโลยี"
-    },
-    {
       "title": "TTB บุกเวทีโลก COP31 กางแผน Transition Finance ติดปีก SMEs ไทยลดคาร์บอน | ข่าวหุ้นธุรกิจ - LINE TODAY",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBb0loS3UyOGEtUUFZcGV3V0llOFVmLTFCbDM2aEkxQ2k5VFhZcTNMNjdDSUNrSVdxR2haRFZBZ19yNEI0dlVCZ3FGOHlCTHpIR01uRWtR?oc=5",
       "published": "2026-12-05T12:55:14+00:00",
       "source": "LINE TODAY",
       "category": "ธุรกิจ"
-    },
-    {
-      "title": "Trump picks UN Ambassador Mike Waltz as press secretary - CBC",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43alZiai00cmRNelVTNDAxNkJLbHBaV0xqaDVoNzdTSjdqOVNDWU5kVUg4T2xQOUdsT0VKS2FHcXhGbEVITHpTZlNhOWVJUWNFek5iSFBkNG9tV3pzSzYzZ1ZyNWxwTDVOUHRKaTdMZ0pGZFAx?oc=5",
-      "published": "2026-12-05T12:53:45+00:00",
-      "source": "CBC",
-      "category": "โลก"
     },
     {
       "title": "ผ่าวิกฤตสารพิษไทย จี้ปฏิรูปสิ่งแวดล้อมก่อนสายเกินแก้ | ประชาชาติธุรกิจ - LINE TODAY",
@@ -945,13 +1351,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QZUxYMXBnbVBEX0xiNXFxYVRlLXFuMFVWeFRVMXlyTDJfVkRUT3BnWE5qWHhMU1NYbzh3cmVBWDg0cDItR2ctR0Y5OXZjQ2VQaVpNamRLY1l0MmtU?oc=5",
       "published": "2026-12-05T12:42:00+00:00",
       "source": "ผู้จัดการออนไลน์",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "ส่งเสริมการศึกษาด้านวิทยาศาสตร์ เทคโนโลยี วิศวกรรมศาสตร์ และคณิตศาสตร์ (STEM) ในโรงเรียนมัธยมศึกษา - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yVlptY2NZaDFLb3BwQkZsZm83V0JUTnp4UFFxWHBKbWdNUzBhcWpSNXN0UzhwbHFPYmNZT3RTV05KRVpwOVNkNW1scVk0cU55Q0ZYOHZIZ2xwN1RzYS15WVFtLXY4YWtPdTNEUWpWd0tZNmlPSjQxLUR5Yw?oc=5",
-      "published": "2026-12-05T12:36:56+00:00",
-      "source": "Vietnam.vn",
       "category": "เทคโนโลยี"
     },
     {
@@ -983,18 +1382,18 @@
       "category": "สภาพอากาศ"
     },
     {
-      "title": "ปัญญาประดิษฐ์ (AI) และกระแสการเสนอขายหุ้น IPO ได้ช่วยให้ความมั่งคั่งของมหาเศรษฐีพุ่งสูงขึ้นอย่างมาก - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2lTWkhlczVtMFF3ekVRMXRCZ3JwWU5zSU05dnFjTHlFeUxMNGVlUG9RVTFsV25hRXpqX2RaOUdzTEEwZHBXZ251NjFwU29HWjJxbk5EUGVHNzZ0cTB0cWNteVhEVGhhRHpVeTVnaHNrRnZhT2J6bEhMb09uVzVQeGFkQ2I?oc=5",
-      "published": "2026-12-05T12:30:41+00:00",
-      "source": "Vietnam.vn",
-      "category": "เทคโนโลยี"
-    },
-    {
       "title": "จอร์จ รัสเซลล์ ยืนยันเอง เตรียมมาประเทศไทย เป็นเพื่อนเจ้าบ่าว งานแต่งงานของ อเล็กซ์ อัลบอน - Mainstand",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tMWQ0VnNrRnNsc1lKZ0lUeDV5b1pBb1Z6MUttUmFjbjJudTJqV1A1cTJPS3BZQXo0b2FnTi1TdUg4em54ZDRVTlh0Y0NpZmFIVWZnOW9RN0QwZWM?oc=5",
       "published": "2026-12-05T12:23:46+00:00",
       "source": "Mainstand",
       "category": "ไทย"
+    },
+    {
+      "title": "Iran War: Latest News, Live Coverage and Video - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRFdEaTJrbkd5dmlGNzFrY19yTEJFZko2aXBSejFKbXNsbl95eFBsM2dSNkRjdVNudjhZTl9DSzFud3JoTTJ2R2ttX3lBNkE?oc=5",
+      "published": "2026-12-05T12:22:52+00:00",
+      "source": "NBC News",
+      "category": "โลก"
     },
     {
       "title": "แวดวงการเงิน : 5 ธันวาคม 2569 - แนวหน้า",
@@ -1011,18 +1410,11 @@
       "category": "เทคโนโลยี"
     },
     {
-      "title": "FM91 Trafficpro. . ธันวาแล้วทำไมอากาศร้อน สรุปปีนี้จะหนาวไหม? : DJ อยากแชร์ : 5 ธันวาคม 2569\n                                                    \nDJ อยากแชร์ : DJ จิตรภณุ ภูมิฉัฏฐ์มงคล : ทุกวันเสาร์ เวลา 19.10 - 19.35 น.\n\nสัมภาษณ์ นายสมควร ต้นจาน รองอธิบดีกรมอุตุนิยมวิทยา ฝ่ายวิชาการ\n                                                      \n#หน้าหนาว #อากาศหนาว #ฤดูหนาว - Facebook",
+      "title": "FM91 Trafficpro. . ธันวาแล้วทำไมอากาศร้อน สรุปปีนี้จะหนาวไหม? : DJ อยากแชร์ : 5 ธันวาคม 2569 DJ อยากแชร์ : DJ จิตรภณุ ภูมิฉัฏฐ์มงคล : ทุกวันเสาร์ เวลา 19.10 - 19.35 น. สัมภาษณ์ นายสมควร ต้นจาน รองอธิบดีกรมอุตุนิยมวิทยา ฝ่ายวิชาการ #หน้าหนาว #อากาศหนาว #ฤดูหนาว - Facebook",
       "link": "https://news.google.com/rss/articles/CBMipgZBVV95cUxPbUdWRzFyV01ZUDJFMmVGRjl2WEg2ZUZETDhSUGVPbHNVR3NJR25KYlhqWjgwaUtfR25OTkZ3Tm8tdjE5aDF5THBHMkJ0MmQ3SUZnLXV6SG9VUUlxZklkLU4tTjdxTFE1SHc2b2ZTSHUtb2k1RnliWWZiWU5JNmFtYmtsV2VpUERCck9PSG0weWRMSEg0NklCUDJQTWktR1NVX1l2OEQ1Qzg2VE9ValZqRUE4b2U3N3hjbG41ODRTRmphRkpoMTM1cGF1NGRIdVBKcm1nUnNuejEwTlN6dG9ESGkxUFM3bFpyUmFrRGZqX2dVVl9xSUdHUzBKVF93cEV4V2JfdmZKTVcxOWthdWVtZ29RMzVBUFRjSEo1OUJzNF82bEZ5MmN1WGhZVFkzYjkyX0p0R2xfVG1CdGZHSFFtVlpiQTE2RmFkYUM3YUFyOXBGeEU2cDNheTdJMVRybmNza3FuMXhiVmJZYzdERHppR1Z3VlFTN1ZXU3FOSlVtVjlSTXZCQW1kTzFNUDZlckFPWXYtQmtqWUl6c3pXMTVXd0twWjdVR00wU3I2dm9TeUNZRVlvNC1xQ3h3OUY1SkVPazZ4ZXZtRXd1RllyMW52YTU4b2diUG5SSmJvY1hHRFNqX24xVExwcUJ4TV8xMkVxX25oZTQ1MTZHd25xSU1yaEptUHZ3VTNMY0txN3dINnhHRzZGc2ZuMElLR1otS0ZYUmVkNUFiR3Yzc0lQUjJlbVZaOWNMUjV2c2NOTjVUb1hNa0w5ZGZTZE9RSnAzTGdUMUF5RUEzTlBZY3pxczVMZ3BGR3k0WFVfSG5NeGpmcXVuRzBremlkRW5PZmRDNTAzTjcxZUM0bExXRkhTZnVia01DOXJFVDJ2NmFQVVlYQTBNNDRSYTNxeUg4Nlh2RVVEUmx4VVFCR3hWR04ybDc4TGtpRUh4NlF6NzJIZnBrTXJUZlN1alFHWFg4WncxOTh3MDRNcWw3VnBzdXFLS1h0S0NydUZKX0NlV2dESnZlYWd0bFVOSENQb3h1cFg4bEhDWm1OTHRGcmNNNENCaGpmVUVuMFQtZw?oc=5",
       "published": "2026-12-05T12:07:23+00:00",
       "source": "Facebook",
       "category": "สภาพอากาศ"
-    },
-    {
-      "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news - WSLS",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjhyeFBBdEJaSjAzNVUwWTRiNGpsN1JRSG1IT181a2t6NmROYTlaRWxNTFpWX2tFZXlaR25FQzVrV29wTEVtOGlSd0pOaE1wcFFLQXRMOUZjeWJua0dSMzB1U29UeGtHemIyYjVLTDhpRU83MkVCc2d1eGpNWUZ1TExFR3VfSTlkNXYyRFd6bVMxRXRISGxjZ0JOcHBhdVlNSE9lWmM2V25hXy10RnU4?oc=5",
-      "published": "2026-12-05T12:04:55+00:00",
-      "source": "WSLS",
-      "category": "โลก"
     },
     {
       "title": "Saudi Arabia Accuses Houthis of Port Attack, and Other Mideast News - U.S. News & World Report",
@@ -1050,13 +1442,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43ZE1XcWxmZlNvZ1I1V1E4TThYVnFpSmxoTnZGMDh3Skd5Ykl6ajJrVmJ1d0J1SzVvZTA1X1RrdUFhSUhLUWlOdkVOTV9keHhZU0RlX20xRjI?oc=5",
       "published": "2026-12-05T12:00:10+00:00",
       "source": "thaipost.net",
-      "category": "ไทย"
-    },
-    {
-      "title": "ตรวจหวย 30 ธ นวามคม 2561ร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 ให้ผู้เล่นได้เล่นและเดิมพันทุกวันที่คาสิโนออนไลน์เพื่อรับโบนัสและรางวัลกีฬาออนไลน์ที่ดีที่สุดร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 เพื่อให้ผู้เล่นได้เล่นเกม เดิมพัน แล - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPQmFZZmpEOVYtUXBPeUtYNnV3MHQ5SjRvcFB2OEpFUURqeW5KMkVMZnRiMHZTTHk5MXRoN0dFZkhLRmxJaHRHeG9NeXNJcmJCa1RPaHppMm9Mcm16LUYwbGk3anJfQUQ5Q1ZjcklYcjctXzlRYXFQejA0TElUMUlRMHlmdk4yVGJUcGZoeVVKNE40WEtJZEtYZVN0VWhWVzQ3SFVMclBFR01VTkhTcWR4YWNvSGhGVW9QUzFZSHUzX0M1WXVPNzZNT1c2Yl8ycTZMcDJNUGpkU0ZrSVptN29MS2t3X3g4emc4UmNCWFJHT0k5dGV1RUtOdGhxVkdETGZJX3R1NFFweVR2NjE1UXo4bHp1N2VtQ254Q21IN25SOHFwX0E?oc=5",
-      "published": "2026-12-05T11:54:22+00:00",
-      "source": "Portal Imbiara",
       "category": "ไทย"
     },
     {
@@ -1095,7 +1480,7 @@
       "category": "ธุรกิจ"
     },
     {
-      "title": "News1. . THAILAND 2570: เศรษฐกิจไทยจะไปทางไหน เมื่อผู้บริโภคไม่เหมือนเดิม : News Hour Weekend 05-12-69 : ดร.สมเกียรติ ตั้งกิจวานิชย์ ประธานสถาบันวิจัยเพื่อการพัฒนาประเทศไทย (TDRI) : ดร.นณริฏ พิศลยบุตร นักวิชาการอาวุโส ด้านนโยบายเศรษฐกิจส่วนรวมและเศรษฐศาส - Facebook",
+      "title": "News1. . THAILAND 2570: เศรษฐกิจไทยจะไปทางไหน เมื่อผู้บริโภคไม่เหมือนเดิม : News Hour Weekend 05-12-69\n: ดร.สมเกียรติ ตั้งกิจวานิชย์ ประธานสถาบันวิจัยเพื่อการพัฒนาประเทศไทย (TDRI)\n: ดร.นณริฏ พิศลยบุตร นักวิชาการอาวุโส ด้านนโยบายเศรษฐกิจส่วนรวมและเศรษฐศาสตร์ประยุกต์ TDRI - Facebook",
       "link": "https://news.google.com/rss/articles/CBMi1gVBVV95cUxQY1FrWDlhZkhlUVJSZkJyMnVLMUNCRGdaZFpOdHl1dnV6eEhEVllkaDBOdUt6ck92ODNrRVZVeDFFRU1lOXNRQy1HVWVIS3ZhZWwzSlZWM3FvS1ZscmVUNlVwWUFXVzJjaXZLZk51MEY5WHpVT1RsSlV1ZWtlU1VPcEpuSlk3WnZhUVYwalU2WjJXUzcxX3RUbTlUMlBjcWxtRFhiRlFGcGxfRUNVendLTVhUUkIwZ0tEVzc4a0ZHYUNacjFacUFVbmtjNk9NQTkyYXRGb1lhZGpwQ1FFZXVSM1B2dUpjU29EVWJaV3R0QV9aSXdqUDQxbzFEYmppR3o3Q3ZYYjVGU01jN21ZSkhNZFp3cHNTUF9qckJ2Ny04Q21od2NaSHVFUmVnZl81Y2VJcWhMTm5rcDFIanJacmZEMmVIRGh0UWVSel9kcnJoWjgwY0dFelpaSXFRU0stWnB3VWlfVU1rRXJCbEU1eHc2NEQ1RmtOSGN2ZUtWdVoyb2E3OHR2QktJUzdMQ3ZaNkNvWkN3R3ROMmlOM1RKMUN4UEJ4UnU0UEVhbk5PMTh3VzY3VkEydzFGYjJGSVlZSkFhczNfMnlib01KN2ZNWkd3SUxBZFl6SW5lX3l0cGI4bWlIZmNRZjFLbVUzOHhFNU9kZTRHNlphb2FWWEJHeURHQVIyZjdKRXRHN1hFWmR6RHo3QlBDbXlBeTk4MkI4QlM1TnJzVkI3VlNPN24wbkp3bVFmZXhRRFJPS3dDZXVnUE9lOGNqam11aE9yQ1pjeHpQMHByTFRfdHNlUkt6X1VRcURPbEdUSFpjaDZ4Wk5oblFnWjNrV3lyLTIwNlJzN3BRd3g4R3p4c0lCTmxHZTdFZWh6ZEVGcUZuSmxsNUh5TE5EOGM1bGM3allCUXNFbzRoMXpaQ2lZYzNxZFJlMmhEWHo4MDVlUkk2dnFfSnY5VU5xc2J0Snc?oc=5",
       "published": "2026-12-05T11:30:15+00:00",
       "source": "Facebook",
@@ -1114,20 +1499,6 @@
       "published": "2026-12-05T11:22:24+00:00",
       "source": "LINE TODAY",
       "category": "ธุรกิจ"
-    },
-    {
-      "title": "อย่าเลื่อนอีก!! ‘ดร.สามารถ’ ลั่นปี 70 ทางด่วนภูเก็ตต้องเริ่มสร้าง | The Bangkok Insight - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IU3o4b3E2SV9vQjIzSW1xMjhqS0xSQlVnbVlYMUJMMHRKQllaejFYU3cxM3l5NjNSQl9vR1EtblBCVEZiLUhHd1pYdVBiSGIzYkkya1hR?oc=5",
-      "published": "2026-12-05T11:19:47+00:00",
-      "source": "LINE TODAY",
-      "category": "จราจร"
-    },
-    {
-      "title": "Ghanaian Woman's Ordeal Shows Stakes of US Supreme Court Deportation Clash - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVBkM25Nd2ZlLVN6UFNsdnFRMGdJVE1PcnJzTVUyRDR0ME4ycnV0NXFtUEo3RnpPTFFGckhHR2xwVjMwZjQ2VmxOSjNtdWR2dWxfRk9WNGI4LThVVDI5MndMTUtyUEdZVi12MWVLaGJRVzV5WDUtVHpvWjB0eXNFNl9pTklFMzlBaC12Y2c4QmN4NksyY3hnX3NMaURHTkVqcFUwM1RxbXJSTGQ3SDNrd0ROb3JhSksxck1WLVllUDBKQ1BieVE?oc=5",
-      "published": "2026-12-05T11:18:30+00:00",
-      "source": "U.S. News & World Report",
-      "category": "โลก"
     },
     {
       "title": "ตรวจหวย 1 ม ถ นายน 2559 kapookลุ้นแจ็คพอตใหญ่ที่สุดของประเทศไทยปี 2026 ค้นหาโอกาสรวยเร็ว ไม่ต้องรอนานรับรางวัลโบนัสก้อนใหญ่ที่สุดของประเทศไทยประจำปี 2568 สัมผัสความสนุกของคาสิโนด้วยเงินจริงพร้อมประสบการณ์ผู้ใช้ที่ได้รับการปรับปรุงอย่างมาก - Portal Imbiara",
@@ -1165,13 +1536,6 @@
       "category": "ธุรกิจ"
     },
     {
-      "title": "Channel 4 shakes up board amid documentary tensions, Sky News reports - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVA1OFVOLVV2dE5HbmF6YW5YdFAwSmVYZVhDTURQUTRrdXBUMGNNenBWVENHXzdWN0g3MTV1OHFyZXJSY3lZaEQ1bEk4RFpjQWhwVHc2cy1oeUlkajhhTVZPQ2N3alFIS3JjMTFpb3V6T2pndExwT0ZPdDM1UUxFVDNaV19FR1ZFSXFFM1paWlZLWkVhTWFZZEZWMTNZX3EwVDFQaWdxOG5YRkJXYS10bHJEVQ?oc=5",
-      "published": "2026-12-05T11:00:01+00:00",
-      "source": "Reuters",
-      "category": "โลก"
-    },
-    {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
       "published": "2026-12-05T10:59:40+00:00",
@@ -1186,14 +1550,14 @@
       "category": "ธุรกิจ"
     },
     {
-      "title": "“บัวหลวง” สานต่อ “รู้ ปัน ทำดี” ปี 3 เย็บผ้าโพกศีรษะมอบผู้ป่วยมะเร็งชลบุรี | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15V0szR1VabjBTbS11TXZUWjUtc3IwZndmaFJCUUZzUmR2N2JPcTd5Nk55Q3BoaTNzVkxGc1BxWGE1VHdGd0NfOVp4ZERrSHAyV25WTlhB?oc=5",
-      "published": "2026-12-05T10:45:01+00:00",
-      "source": "LINE TODAY",
-      "category": "ธุรกิจ"
+      "title": "weather ช่วงนี้ อากาศเปลี่ยนแปลงบ่อย พร้อมรับมือทุกวัน ทันใจ - TrueID",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjakYwZGVaSjd1cENMWlpLRktvc054OTA0VDRidEZJZGVIbVFzUjdPcm12QTU3bHRCX1dfOFZqMkZXSHJsOWdYMjdrbTZpdk5VNVRoLVJB?oc=5",
+      "published": "2026-12-05T10:45:25+00:00",
+      "source": "TrueID",
+      "category": "สภาพอากาศ"
     },
     {
-      "title": "ขึ้นมาได้ยังไง? 5 ธ.ค. 69 เวลา 17.08 น. มีผู้ใช้ทางพบรถจักรยานยนต์คันหนึ่ง ขึ้นมาใช้ทางด่วนเฉลิมมหานคร ช่วงทางลงดินแดง อันตรายมาก #รายงานจราจร #ทางด่วนเฉลิมมหานคร #มอเตอร์ไซด์บนทางด่วน #สวพFM91 - Facebook",
+      "title": "ขึ้นมาได้ยังไง? 5 ธ.ค. 69 เวลา 17.08 น. มีผู้ใช้ทางพบรถจักรยานยนต์คันหนึ่ง ขึ้นมาใช้ทางด่วนเฉลิมมหานคร ช่วงทางลงดินแดง อันตรายมาก \n\n#รายงานจราจร #ทางด่วนเฉลิมมหานคร #มอเตอร์ไซด์บนทางด่วน #สวพFM91 - Facebook",
       "link": "https://news.google.com/rss/articles/CBMikwdBVV95cUxQWTZMMTREMUpNMFVnYmNEYkJHb2lOTG1MNzkxSWN4WkljY0RmN1MwdzRlOFBTT2Z2QjlTMEpyUWFSaDE4OEp6WWo4bmR2eWh5ZTVrT2JyS3l2MkJOU0poMkE1NlRpUlFCWTIyVmlDSEFZNnphVno0b1FtN2JNVXJnYUlsbGRESGljdlc5aTR5YmJBODkxazNyU0hXNTBTVE0yeWxsX2ZkX1pGRFdveXZTeGhHZjlwQUVQV3pwM1ItZjZma0dFSE9CZEc1LWgxYl85RnpDYkR1a3dmWDFlMDM0ZWJ0QnltMnpZcjlUUk5uVmdxMjdJR0gwek5GcFZ2TGhJSnB4U0lFUnlCSk1wNlJHMlp5ZGRHWE56dnRkaU1zZ2kzLU5RWjR3LUZqeHB1ZU94M3hWdUtDOEtXNGlmZGxZdXR1TEZscktQcVFNd3lBalJHbktFbWw1WjY3VGpwbGJlNGFaTVBYZWFoaXZVVFhDbnMxaFFUZUNBSkI5ckNEWEJETlJZS3ZuZGduY1dYdTdXRmNaaVFESEVTTHRORHg5azFxX3EzNjV2QVFLTXpETkltWjFWNWpMU1FfTkxGOXl2a0NRbkp3MmtNUU02ZmFuaXVnVnFoc0Rrc19RaFJrdUZDakRLZ0d6b1BjRTVrVktHQ0h4T0R1MjRoUkpReU5pVjNuSUdHU1pLcS1vNkNXbERseHN3ZGJYUWpDV0JvbWhXbjlWQW9vWnlMV0R2OHp5TlZmY0RsVndwdEpLQ2c2V3NkZVJqNy1ZVWFKS0F0UjRlY3hUM3I4cGdST0lVMHRjT2dlZU9rZnpIU21ycFppUTBNenpXdlBGQW5VS0NTUDgtajh2Vk55ai1EblZUa21iVUItNVluQVpIUWluM1lWaUI2UkN6V2xhbGIwRzJPdmc5bFhOT1ZBZVdOOW9HSVRTTGkteGdBTXBmTHNRUjBxeWVZd3NFUXdSQzNZanh1amdKRVFYd0J3VU1CUEtLUktyV1Y0MHlsUFhqTG5CUGJmSjZ3Yk5RNGYzdzJpUktyNkRoaUNSbklyTGt0Ul9wT3d4eTVmMC1tVTgtemZMOHZDS1RiRDBOeFpKNnZQWmpIMzNITDRfMGpkYm55VkNuT1l1VER0SzY1dHp2ZmdRMi1RX05NZ0RNZHVtT184STFqbHJPaVRKV283cmltcHFrVDBoakd1elRjT21NOTZ2MktkWklNREU?oc=5",
       "published": "2026-12-05T10:44:25+00:00",
       "source": "Facebook",
@@ -1205,6 +1569,13 @@
       "published": "2026-12-05T10:35:25+00:00",
       "source": "ThaiPublica",
       "category": "ธุรกิจ"
+    },
+    {
+      "title": "OpenAI-Anthropic เร่งวางมาตรการป้องกัน สกัดใช้ AI โจมตีระบบเข้ารหัสข้อมูล - สำนักข่าวอินโฟเควสท์",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QOHlqMTlxTDkzQld2VDk4VnFMNFVFXzhnSFR1MjM4aDNiUG1LMjZtS0Jpb1ljd05MeDVwbTc1eVdQN09nSWhJRURpd2ViYUF0?oc=5",
+      "published": "2026-12-05T10:35:00+00:00",
+      "source": "สำนักข่าวอินโฟเควสท์",
+      "category": "เทคโนโลยี"
     },
     {
       "title": "Road tunnel fire kills 26 people in China, state media reports, the world's deadliest in decades - CBS News",
@@ -1219,20 +1590,6 @@
       "published": "2026-12-05T10:32:07+00:00",
       "source": "ThaiPublica",
       "category": "เทคโนโลยี"
-    },
-    {
-      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration - KSAT",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0lsS25ReWc5TUppRHBBa2xtSXdHZTFYekNobndUc1FzYXNXRm84LVdVT2tyREszV3dLZ2Y2X3RjaGJzV2h4YlVpQjE5UndiWVBLeUxxYXk3bHZQeWpmdWJlR0NBSTU1ckdwc0R0eEJ4dnhkNTgzTUI5dXJKb2toLUpDYlVCV25JeGZSSzZGV0E3Q1lIeUlELThzdWwxVDFaN1dpSXlXYWhLOU14UlViZUtxVVJCb0VsbllReHowSE8?oc=5",
-      "published": "2026-12-05T10:30:29+00:00",
-      "source": "KSAT",
-      "category": "โลก"
-    },
-    {
-      "title": "39 รับ 100 pgสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดของประเทศไทยแห่งปีด้วยคาสิโนที่เชื่อถือได้และโปรโมชั่นตลอดทั้งปีสนุกสนานไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดของประเทศไทยแห่งปี ทั้งหมดนี้เป็นไปได้ผ่านอินเทอร์เฟซที่ออกแบบมาอย่างดี - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ081VW8yQzFRWWlwdExHQVlsNmw4ZG9PdXVGOTBSODdLSU9aY0haUmV0MVZ5SFJIYXBITWpmTy0zTFZTeHFQRUY3MWFSZ3QyM29HMVhxNEJuQkNwamZJN1ZrR3Zaa0Nkc3RHeEJHdGdkY3J6dzQwVm9Sb2JfMkRZeExrWXllVHdnQURQcXZJYzRmV25fcGFONndKNGpLWjA?oc=5",
-      "published": "2026-12-05T10:29:59+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
     },
     {
       "title": "20 รับ 100pgและค้นหาเวลาที่ดีที่สุดในการเล่นโอกาสคาสิโนของเราในประเทศไทยเพื่อโอกาสในการชนะรางวัลที่มากขึ้นและค้นหาเวลาที่ดีที่สุดในการเล่นโอกาสคาสิโนของเราในประเทศไทยและสนุกไปกับการให้คะแนนฟรีด้วยการทดลองใช้ฟรี - Portal Imbiara",
@@ -1256,25 +1613,11 @@
       "category": "สภาพอากาศ"
     },
     {
-      "title": "The World of Motorcycling- News detail - fim-moto.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1Ria09IVTZLSnVLUWFuN2dtdlNDYXN6dThPNFlMUDBMR3FpQkVCYmpxVUFhMTg0Q09DanRaekpxVEUzR1hjS0RMZU5fUThsMl9FaU9yZ25tYzZWeEJZYlFWaUJjdF9YOXJQNDQ0VXIyeE1IYzRLS3dEQ2g1cDJCdVc0aFNUS1JQWUdUUk5YODdhMkhDMGotdUZB?oc=5",
-      "published": "2026-12-05T10:24:33+00:00",
-      "source": "fim-moto.com",
-      "category": "โลก"
-    },
-    {
       "title": "ตรวจหวย 1 ม ถ นายน 2556ร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 เครื่องคำนวณลอตเตอรี่นี้มีเกมสดที่น่าตื่นเต้นรอคุณอยู่เข้าร่วมสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 เครื่องคำนวณลอตเตอรี่นี้พร้อมที่จะมอบประสบการณ์การใช้งานสดที่น่าตื่นเต้น - Portal Imbiara",
       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNb2hkUC03VDAzV0R6V2xyQjJTRDYtLTFMbmFnV0ZqN1VLYnhmTk1kbDI3Y1JnWGJKVjdGWjl0Ykp5d2N0STJXWFlmNnlTeE5oak1RVnlnbk9FQXhfSDRfVjVGNlFpVFZLTUl0WWtJTURHNS1LaU95ZC1ndl9CcHFOV05ZZGNJdU5CNU9qSG1FQU1tV292c2Y5ZWxfbDY4YVFGbEVWQVNKS0VLQ1lKcl9FeXp5dTVUSG82TUY4em11S3FISGFhNnF2a1plU1lUTkNrZ1k5cjh4R3dBeEVfalZrRkNHUjl5ZXFaME5rUHdnMHd2SUNfakRERHFMejNlVGNucVFYeV94c2VvX0NqTmRWTko5aXo?oc=5",
       "published": "2026-12-05T10:24:05+00:00",
       "source": "Portal Imbiara",
       "category": "ไทย"
-    },
-    {
-      "title": "Bicester inclusive cafe opens after hitting fundraising target - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11c0NLcjNKSmRQOWw5bjRFVW55dHF5c19JTmVFcTRxbTBpbExjVHZBcjFseDFWSEplNFNuNmZoVUF5UjZDYmZFMk53RlRjUmNEN1pHZ0w3eXFNbE0?oc=5",
-      "published": "2026-12-05T10:22:35+00:00",
-      "source": "BBC",
-      "category": "โลก"
     },
     {
       "title": "กรมอุตุฯ เปิดแนวโน้มอากาศปีใหม่ 2570 เหนือยังเย็น ใต้เที่ยวได้ - TNN Thailand",
@@ -1284,25 +1627,11 @@
       "category": "สภาพอากาศ"
     },
     {
-      "title": "KS คาด SET สัปดาห์หน้าแตะ 1,500 จุด จับตาประชุมเฟด-ทิศทางฟันด์โฟลว์ | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR0V1MWFHSUd0OGY5SHpuUm1DV1MwT3FoR2NHSkRNMTFqWUFNVGU5cjhZMUc3aWVEenEyRWFSdUZnYVJYRlQtNk9xeUJBcnVpMk9EUDBJQ1E4cXJYYWZQZFZtYmdERW1fMFhVNFV6OFZCTDZzcW1ySnJlQ2pVYmV3eg?oc=5",
-      "published": "2026-12-05T10:16:53+00:00",
-      "source": "LINE TODAY",
-      "category": "ธุรกิจ"
-    },
-    {
       "title": "KTC เปิดเกมรุกปี 2570 กลยุทธ์ “Leap Forward” เน้นบริหารความเสี่ยง พร้อมเขย่าตลาดด้วย AI - thairath.co.th",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tQTlxTFJrallUdGRNb2pjN2F5Qzg2VU9nU25SWG5jdUpqNWZhVXh6VXhaZW9YMk1BT3h1dXdNdnMybExQUnZwdkExT2NxdDFOaEN0Mk1RNkl4VV9OVXIzNHRXa0oxSkRsV1E?oc=5",
       "published": "2026-12-05T10:09:43+00:00",
       "source": "thairath.co.th",
       "category": "เทคโนโลยี"
-    },
-    {
-      "title": "กรมอุตุนิยมวิทยา สภาพอากาศพรุ่งนี้ ฝนฟ้าคะนอง หนาวเย็น เปิดชื่อจังหวัดเสี่ยง กทม.โดนด้วย - ข่าวสด",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxU0p5aFZPV3N5czRlbEZsaWYxYkJOajBNOFRjZGpRbEJqUXFYYVRjSEhQWHZIN0JIdkdTSkU4TFlsYkV3OUszUFFRVG9IT1lwOEpmeXhfc2hkaWtLZVpoZHZpbw?oc=5",
-      "published": "2026-12-05T10:05:00+00:00",
-      "source": "ข่าวสด",
-      "category": "สภาพอากาศ"
     },
     {
       "title": "“บล.พาย” เปิดโผ 7 หุ้นใหญ่รับอานิสงส์ TISA ลุ้นเข้า ครม. พร้อมชู AMATA-STECON เด่น | ข่าวหุ้นธุรกิจ - LINE TODAY",
@@ -1319,18 +1648,11 @@
       "category": "โลก"
     },
     {
-      "title": "KS คาด SET สัปดาห์หน้าแตะ 1,500 จุด จับตาประชุมเฟด-ทิศทางฟันด์โฟลว์ - ข่าวหุ้นธุรกิจออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94YTZRSjNueXl5RmVHc0ZOQmRQdXFod2lHSmVIdGo4X2ZiWi1HeTI0UzhSMndnQ1JqejNhX3c1OXpxOFRNalA3SHlhOA?oc=5",
-      "published": "2026-12-05T10:02:18+00:00",
-      "source": "ข่าวหุ้นธุรกิจออนไลน์",
-      "category": "เศรษฐกิจ"
-    },
-    {
-      "title": "20 รับ 100pgร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 ชนะการแข่งขันกีฬาออนไลน์ฟรี ร่วมสนุกที่คาสิโนออนไลน์ เพลิดเพลินไปกับประสบการณ์คาสิโนที่เชื่อถือได้และสม่ำเสมอทุกที่ทุกเวลาร่วมสนุกไปกับคาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2568 ชนะการแข่ - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaVNqMGhsTUFqTEJ1OUNxbFpKMDRjWkFXZWlrWGZvSUVUOFJpcmhEQWFVOUpxRjNsTWFPTFJYMnB4QkY0X1VBN09ObVo3M2ZlLXlPcXNaNTBMZGRHSTk3VTJ0UlZFeERiODJtN2ZSM01BYTNJTTg3WUtEUmR4NkFBeEZ0QzBTeEJXQmplLTE4aW1NMlFDd2dNcjl6NVN4MURl?oc=5",
-      "published": "2026-12-05T10:02:02+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
+      "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US | Donald Trump - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcFpfUEpKYkhDaGdMdF9Dd1ZuNFhzTjROMldYZ3BRbmNoNmU5NXl0V1VWZFlURWdwRFNTSnU5b01kWjhWNkFzOFBySWszUHpPYWhlaUhNUDA4LTRTVVp0SGkyMUlHQU56Ykh1VjZNUXQ3REtxWjJBZWNzaWgyYUcwcmpDYklLcW5DVE04?oc=5",
+      "published": "2026-12-05T10:02:00+00:00",
+      "source": "The Guardian",
+      "category": "โลก"
     },
     {
       "title": "ซันเวนดิ้ง ผนึก โอสถสภา สร้าง New Growth Engine ธุรกิจตู้เวนดิ้งโค้งท้าย ปี’69 - ประชาชาติธุรกิจ",
@@ -1347,13 +1669,6 @@
       "category": "จราจร"
     },
     {
-      "title": "ชวนมอง “การเข้าถึงความยุติธรรมของ SMEs” ต้นแบบระบบเศรษฐกิจยุติธรรมที่มีคนเป็นศูนย์กลาง บนเส้นทางนำไทยสู่สมาชิก OECD - ผู้จัดการออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUW90Z1pXLUlWSHhySjR3V002SkFSajduQ01TNXRZa1hONjlfYlBuSmVpQXRTNDBqMks5MjJmeVVZeDFEN0l4NDdwcUhyck15VFE4S1p1Yy1JU245MG9ZZA?oc=5",
-      "published": "2026-12-05T09:58:00+00:00",
-      "source": "ผู้จัดการออนไลน์",
-      "category": "ธุรกิจ"
-    },
-    {
       "title": "SET ปิดลบ 10 จุด แรงขาย DELTA-อิเล็กฯถ่วง กังวล AI ชะลอตัว จับตาประชุมเฟด | ข่าวหุ้นธุรกิจ - LINE TODAY",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpaEkteTBhVTNneU9hYlMyR0xZSDVlT21NYXJMT29leWxSWmxRcTVGVGJrcjRSN19HOV9jd2pMZ3c3OHBya3EtUlFuNW1NLU53THQwTVRB?oc=5",
       "published": "2026-12-05T09:54:51+00:00",
@@ -1361,18 +1676,11 @@
       "category": "ธุรกิจ"
     },
     {
-      "title": "#ทันหุ้น #ปันผล #Thailand #ลงทุน #ตลาดหุ้น #SET #TTB โบรกแนะ \"ซื้อ\" ING ขายหุ้นไม่กระทบธุรกิจ . บริษัทหลักทรัพย์ อินโนเวสท์ เอกซ์ (INVX) คงคำแนะนำการลงทุนหุ้นธนาคารทหารไทยธนชาต จำกัด (มหาชน) หรือ TTB ที่ระดับ NEUTRAL พร้อมคงราคาเป้าหมายกลางปี 2570 ที่ 2.70 - Facebook",
+      "title": "#ทันหุ้น #ปันผล #Thailand #ลงทุน #ตลาดหุ้น #SET #TTB  โบรกแนะ \"ซื้อ\"  ING ขายหุ้นไม่กระทบธุรกิจ \n.\nบริษัทหลักทรัพย์ อินโนเวสท์ เอกซ์ (INVX) คงคำแนะนำการลงทุนหุ้นธนาคารทหารไทยธนชาต จำกัด (มหาชน) หรือ TTB ที่ระดับ NEUTRAL พร้อมคงราคาเป้าหมายกลางปี 2570 ที่ 2.70 บาท โดยมองว่าการที่ ING Bank N.V. (ING) ขายหุ้น TTB ที่ถืออยู่ทั้งหมด จะช่วยเพิ่มสัดส่วนหุ้นที่หมุนเวียนซื้อขายในตลาด (Free Float) และสภาพคล่องในการซื้อขาย \n.\nขณะเดียวกันช่วยลดแรงกดดันจากความกังวลเรื่องการขายหุ้นของ ING โดยไม่คาดว่าจะส่งผลกระทบต่อกลยุทธ์หลักหรือการดำเนินงานของธนาคาร ทั้งนี้ INVX มองว่า TTB ยังมีจุดเด่นจากอัตราผลตอบแทนเงินปันผลที่ 6.97% แม้คาดว่ากำไรปี 2570 จะลดลง 7% จากการสิ้นสุดสิทธิประโยชน์ทางภาษี\n.\nING ขายหุ้น TTB ที่ถืออยู่ทั้งหมด ส่งผลให้สัดส่วนการถือหุ้นลดลงจาก 10.44% หรือ 10,184 ล้านหุ้น เหลือ 0% โดยธุรกรรมแบ่งเป็น 2 ส่วน ได้แก่ การขายหุ้น TTB จำนวน 5,383 ล้านหุ้น ผ่านโครงการซื้อหุ้นคืนครั้งที่ 5 ของ TTB ระหว่างวันที่ 16-27 พฤศจิกายน 2569 ทำให้สัดส่วนการถือหุ้นของ ING ลดลงจาก 10.44% เหลือ 4.92% และการขายหุ้ - Facebook",
       "link": "https://news.google.com/rss/articles/CBMikgZBVV95cUxQR082REdJRlRJQW9hQVdJeGtkd2VldW5GbVMwUXZFSUlVT04xZzdEM3JpRm1RN3JMc1Q2MjJ2cXBIM1NyQ0Nqbm55dnJpdW9TdnZJSEFJbVUwUUVtYktDMkdFdkkzbXlJUk5xczZZSnU5M1ViYkpuVFFZamE3V2xVR0NfSlJnS0MyNExhSlB0WUpFUl9jUGVBVl91Y3VzZFFGVGJYV2NRSjlrUnZaSVk0Z1ExVDFxRUd2d2cwQ09rRlhCWllqZTNhVjdMbTZVVjlBeVUzdlpwOF9EM2cwTEFtMTg1azZNcTd2Q0luZ2tnTHVCeFd3dk10cFBjbTdCaXp6cHlpTER5dldRbncyYmE3Wkw5NThCNzIxYzBvNl9FODkwelBoT1l3aTkwVnNVeDFlbWpKVW01Q29XRC15dHNtU29WMUpZdWpXVVQwS0lIOURtT3dXQ24xY2diWW9HTzg4SElKRW9xOEQzcjZIOXlLbzQ5b05KbWVIZzlmSjgyZnRMVTBReGUxbFE1X0FHNElCSWVFOFhHZk8wVmg1MmhyWldUR1QwTmFYWjl0eUFtdXRZdk5VSjdFRndob2xUa0sxYkVRZzRwVS1VaTlWTXBDb09xeFZMZmdSeENKSF8wUDNiUzZObzliak5MVVFfTEZ1ay1aV2wwMnZVc2FjdXp0NXZ3MlVLQ1JJVXZOT2ItSXpEMVBJUmRrVFJqVWp5RHdxcnNkV3RNb1A5ZUphT1FySWpvNUNjNFpfSEpUVGMxaTJRYXdFVk1xc2NtSi10Nk9ZdE9JeHhLdlZDOGprOHRHQzZOUmlIcmlsZU0zbUhaTlZoX0RGclVkaFowUVQtUC03UzRyYnJzNHFRbEhFVkZoRjRVMXBRNTZVUzlUcWxDdk5ZcFhCdjVzZGNCSmRYZGdWVUNDMW5IUXlZWWRQNEV2SmdkOFdGTC1JUzFYa285R0NKVHBJcDgzYm5uTE5RMFAwTFNPaThBcTJTZERESEZlN0JnVkQxRGVHQVAtNHdTSGx2U2pKMlpVSXgzM0xQbHJVZHc?oc=5",
       "published": "2026-12-05T09:53:33+00:00",
       "source": "Facebook",
       "category": "เศรษฐกิจ"
-    },
-    {
-      "title": "รมว.สุชาติ ผนึกกำลังเครือข่ายขับเคลื่อนประเทศสร้างภูมิคุ้มกัน พร้อมรุก รับ ปรับตัวต่อการเปลี่ยนแปลงสภาพภูมิอากาศ ในวันสิ่งแวดล้อมไทย และวัน ทสม. แห่งชาติ - topnews.co.th",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxaHpCWmF3T1dvWDloR193cktzN294eUxOZUVUVkppMHdJWWE2bFJ6N045ZVBrUDUwUUZ1LW5jXzEtcnJvOXVoVmJiNkVzdU0?oc=5",
-      "published": "2026-12-05T09:51:30+00:00",
-      "source": "topnews.co.th",
-      "category": "สภาพอากาศ"
     },
     {
       "title": "จีนเสิร์ชเที่ยวไทยพุ่ง 40% สะท้อนตลาดนักท่องเที่ยวจีนกำลังฟื้นตัว? | การเงินธนาคาร - LINE TODAY",
@@ -1389,32 +1697,18 @@
       "category": "เทคโนโลยี"
     },
     {
-      "title": "ชื่นใจแทนพ่อ! น้องชายอนุทินพาซิโน-ไทย ลุ้นคว้างาน 1.8 หมื่นล้าน โครงการสะพานเกาะช้างอีกแล้ว!\n\nจับตาโครงการลงทุนขนาดใหญ่ของรัฐบาลอนุทิน หลังการทางพิเศษแห่งประเทศไทย (กทพ.) เปิดเวทีรับฟังความคิดเห็นภาคเอกชน เมื่อวันที่ 2 ธันวาคม 2569 เพื่อเดินหน้าโครงการทางพิเศษเชื่อมเกาะช้าง จังหวัดตราด มูลค่าการลงทุนรวม 18,762 ล้านบาท ระยะทางประมาณ 5.9 กิโลเมตร\n\nโครงการดังกล่าวแบ่งเป็นค่าก่อสร้าง 9,715 ล้านบาท ค่าเวนคืนที่ดิน 815 ล้านบาท ค่าบำรุงรักษา 8,153 ล้านบาท และค่าใช้จ่ายด้านสิ่งแวดล้อม 79 ล้านบาท โดยคาดว่าจะเริ่มก่อสร้างในปี 2574 และเปิดให้บริการในปี 2578\n\nหนึ่งในบริษัทรับเหมาก่อสร้างรายใหญ่ที่น่าจับตามองคือ ซิโน-ไทย ซึ่งมีประสบการณ์ด้านการก่อสร้างสะพานขนาดใหญ่ ทางยกระดับ และโครงสร้างทางทะเล รวมถึงมีความเกี่ยวข้องทางธุรกิจกับครอบครัวชาญวีรกูลของนายอนุทิน ชาญวีรกูล นายกรัฐมนตรี\n\nก่อนหน้านี้ มีการเปิดเผยข้อมูลว่า ซิโน-ไทยได้รับงานจากหน่วยงานภาครัฐ 15 แห่ง รวมอย่างน้อย 48 สัญญา มูลค่ากว่า 40,104 ล้านบาท ในช่วงปี 2558–2569\n\nอีกประเด็นที่น่าสนใจคือ โครงการสะพานเชื่อมเกาะช้างมีอัตราผลตอบแทนทางเศรษฐกิ - Facebook",
+      "title": "ชื่นใจแทนพ่อ! น้องชายอนุทินพาซิโน-ไทย ลุ้นคว้างาน 1.8 หมื่นล้าน โครงการสะพานเกาะช้างอีกแล้ว! จับตาโครงการลงทุนขนาดใหญ่ของรัฐบาลอนุทิน หลังการทางพิเศษแห่งประเทศไทย (กทพ.) เปิดเวทีรับฟังความคิดเห็นภาคเอกชน เมื่อวันที่ 2 ธันวาคม 2569 เพื่อเดินหน้าโครงการทางพิเศษเ - Facebook",
       "link": "https://news.google.com/rss/articles/CBMi1AdBVV95cUxNM0Z6cU9VNkZYTVZ2cHU1b3J2SjVOQU94T280dFpwZTVmRjM1VVE2MzA1ZW9vemhDVXk4ZXYyaERhNnZ1VXJUVFBOZ1dTZk1jRElmbkR2SmtnYWRXNUhkTWtWRHl1bTNJWHJYNDFSSjkySWNwTVk3S2tuUmJjZWkzbWZuR005aTFNWVFPMFE1M3g4ckxiX3JQc0JxX0o3U2lvVzF0c2QwYU95SzBOYWcxY1hOMW94YU9ocVhsTnNkRnVGcWs4c2dyQzVHYUxFT29udl9oUXR1c1Z6YXExUV95UkhXdUs0NzJNb3NubDhwSjdYYmlCaDhtZGgtSkIwRkFWU3NnaWZvVDB0MzBwR2xJaEF6dlJaaVRNZlZhWFRSM3Y2MG9NTjdQbnhBLXlSUzlGMEVXcTJQOG5PZkhYdGhsVXdEZVF4N1QtUWRRV2hqX1JFelh4SG52QzJJa0J3LS1VOW80T19laTByVG1nQVF1OGx6VW05YUFCZTZhRzBHRW1BZXlmQk1naC1PZXpjMHNaZFE1NTJhUndBZkU5c2hQcURuY1ZnOWJWMnQ3LVJ5VFlMejVWUFBaRDJtUU1QTVVIaUZteVVxREdQeGVjUGV1T0FMMkR5VHppUXRXMXZianhaMGtmRHhvcENmcGVkOVdZNXJIVUJnVjhrYzdUdkZ0bEFTNzJTVUNrdmw3LUlONm00SWxNVGQ1aTZHdDFnU3dYc2Q2Si12RlFfYTM5U2tYMzJJTzlwRm1wb0taYnBwd2Z3dGtwbWRWVEFRNjFaWkhrSktXaTVIeFF3N0dNRzNBcjVNZU1JdGI3cFMtZ3hJZ291YW1JOUZMcnozWHdmb0tPeEt3ZF9pd3pHTGtUS0MtZW10ck9oZktFb1g5UVBYRGhZeHdiaXBYVmEzU2MwT21lSFcwMzhfX25LckFkTXc0ci1TV0dMV0VqbHhtYmZseDYyV3F6N2RkcWtQTnZvUDVSVVUxWmRHR2NraDVjal9fdTRDelVTRno3cXh1d1NraF9nSHpHR21hbGUxRWM5dmdfb2lhOVhxLTZVQUxfUUl2LUVHeTh1M0ZPTG9NZFRMeVZWc3NoUlVyVWQ2UllISmh2ZkxFUlFsNjlyYzJMYUpXSWhRbktrMG5iVUtycTJ0bWt5R3h5bjBsSG5lZnk2M0trZUxTUEoxSzgtcGlvUk85RExPVjd2LTNJTW44eTNETk1vRmd2Yl9xTHE1QzdkRUNrelJ0d3NsYkdZdF9LSGw4RlpfekU5V1BqanZOZDRkX2hYcTVPeWpKS3FfSzh6eTIwOElsdg?oc=5",
       "published": "2026-12-05T09:42:04+00:00",
       "source": "Facebook",
       "category": "ไทย"
     },
     {
-      "title": "“ดีเอสไอ” พบเส้นเงินมูลนิธิ “กันจอมพลัง” ซื้อสินค้าจาก CMT ก่อนโอนต่อทอดอีก 2-3 บริษัท เตรียมสรุป 8 ธ.ค. - ผู้จัดการออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IclNPOGgyUVRvYXdZQWpqeGI0Q2gzUERpbVdQOWNlUnZWVTE0ZE9OdmlVcE4wSVg5VlpxYVQxTzVzVTl3dk1RNUtLY1lUWVBRTkNVUXYxenF0ZHJQ?oc=5",
-      "published": "2026-12-05T09:36:00+00:00",
-      "source": "ผู้จัดการออนไลน์",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "งาน motor expo 2026 วันที่ 2 - 13 ธันวาคม 2569 ที่ IMPACT Challenger 1-3 เมืองทองธานี เวลา 16.05 น. วันที่ 5 ธันวาคม 2569 สภาพการจราจรโดยรอบ - ถนนแจ้งวัฒนะ ขาออก จากหลักสี่ ไปแยกเมืองทอง รถมาก ก่อนขึ้นสะพานข้ามคลองประปา ท้ายแถวสะสมหน้าศูนย์ราชการแจ้งวัฒนะ - Facebook",
+      "title": "งาน motor expo 2026 วันที่ 2 - 13 ธันวาคม 2569 ที่ IMPACT Challenger 1-3 เมืองทองธานี\n\nเวลา 16.05 น. วันที่ 5 ธันวาคม 2569 สภาพการจราจรโดยรอบ \n\n- ถนนแจ้งวัฒนะ ขาออก จากหลักสี่ ไปแยกเมืองทอง รถมาก ก่อนขึ้นสะพานข้ามคลองประปา ท้ายแถวสะสมหน้าศูนย์ราชการแจ้งวัฒนะ ส่วนขาเข้า มาจากห้าแยกปากเกร็ด ชะลอตัวแยกเมืองทอง \n\n- ถนนเลียบคลองประปา มาจากแจ้งวัฒนะ ตอนนี้ติดเข้าถนนป๊อปปูล่า ท้ายสะสมแยกคลองประปา \n\n- ถนนติวานนท์ จะเข้าถนนบรอนด์สตรีท ไปเมืองทองธานี ยังเคลื่อนตัวดี ชะลอตัวเล็กน้อยตรงปากทางถนนบรอนด์สตรีท \n\nทางพิเศษอุดรรัถยา ขาออก ลงเมืองทองธานี ปริมาณรถมาก วันนี้ 5 ธ.ค.69 ทางพิเศษอุดรรัถยา ยกเว้นค่าผ่านทางถึง 24.00 น. \n\nส่วนสภาพการจราจรโดยรอบเมืองทองธานี การจราจรหนาแน่น - Facebook",
       "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOc3ZqaFZnV3o5OWptcjJzUTdsOEg0RktqMDBUSnlqQTY5eTdjakUzcDlCVm9rQ1VDaGx3cm9wQ1VhTnExclE1Ul8yTlRoWXh4WWVKUHdtNG1zN1NzMFNTX1M2WVF4ZTdQUWFtU2hCel9rT19WQk9CeFRTTHNtSUlnN3MtdXJpS2d0ZFVzX1B0WVR3d2h1ZktYRDVQUGh3TWg5VndFR0pSaEcwWmZYbWlzTU4wNEV3d2Y1d1dlYTE3ZWxub2huT0RVRUVTTzFTZS16YjFCSW5ubklmaWJhWHFkVENwM2Z1QmZfRGxqNC0tVjNRVjVBUnhkVy1sbnVLUDhaOWlfeVNsWG05TFh1aDloWFpDNy1vM0xRQ09ud2tJajFPdXg3eE9FUDVpaTFvSUxNYVVfUjBRc0NTWWI2MndpTFR5QXcxZHB2N1I2UWgxRC1kVDFCTmZKU3lqcmRSVHZPNlV0ODFidHZhYlRNdlp2c081Y3FPc3gwcUs1Y0I2UTRvZWRQcDdScEl4dGRORFhlSHUxTTFHbTBnc2hQR0YyMUxUQm5ySDJqenBzOHI2QnFqdHJsNU8yZjVfZl9XOG9sdDJiZndyLTh5YXFtQlVXTHZHNlNvcVpMQW9lRWdaVmFrU0FDb1o5ZWNfZUwzMkR0QU1VOFBtM2FYY2lrMnc1Wi00cUdkNVU?oc=5",
       "published": "2026-12-05T09:33:25+00:00",
       "source": "Facebook",
       "category": "จราจร"
-    },
-    {
-      "title": "Incumbent Barrow Seeks Third Term as Gambia Votes for President - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODU3X0lzOUNmVTlZRDRsUi1BRktSYTc4TDNwcm82NFF5Q1oxNUt0c2tjN0V4VXNNSWpjNUs1akdGRXZzWEVxc0xtbXRYVmp5VnhCWm1iNzdkd2tPYVFYY1pud2lmS2o4NE13WVdkVlcwN0ZhdWozWExIM0JmZHp6X1ZMZGo0THE5S3djMC0zLW9WVXV5bHhDVUxDZExaaHhyU2hKUldSSTkyVGtSR2J5SEU3eFRRSGF2?oc=5",
-      "published": "2026-12-05T09:30:49+00:00",
-      "source": "U.S. News & World Report",
-      "category": "โลก"
     },
     {
       "title": "กบข. จับมือ สพฐ. ติวเข้มการเงินครู 4.3 แสนคน วางแผนออม-แก้หนี้รับวัยเกษียณ - Thansettakij",
@@ -1431,10 +1725,10 @@
       "category": "เทคโนโลยี"
     },
     {
-      "title": "กรมน้ำระดม 46 เครื่องสูบน้ำ รับมือ 7 จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน - Matichon Online",
+      "title": "กรมน้ำระดม 46 เครื่องสูบน้ำ รับมือ 7 จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน - มติชนออนไลน์",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iMm5mMWxlcERCNk9ZRWIzclg0dFRPWWpyc3pQM2ZQUGxqZ0EwazQwY1dvTnhQVGdjQjdPdk4xV2R2OVFiYTJ2b0pEQWp3ZDVocnYwYXAtaUg?oc=5",
       "published": "2026-12-05T09:06:21+00:00",
-      "source": "Matichon Online",
+      "source": "มติชนออนไลน์",
       "category": "สภาพอากาศ"
     },
     {
@@ -1443,13 +1737,6 @@
       "published": "2026-12-05T09:03:00+00:00",
       "source": "posttoday",
       "category": "ธุรกิจ"
-    },
-    {
-      "title": "slotxoth กงล้อคาสิโนออนไลน์ที่ได้รับความไว้วางใจมากที่สุดของประเทศไทยนำเสนอกีฬาออนไลน์สำหรับทุกความต้องการและประสบการณ์คาสิโนออนไลน์ที่น่าตื่นเต้นที่คุณสามารถเล่นได้ที่บ้าน มันเป็นประสบการณ์ที่น่าตื่นเต้นคาสิโนออนไลน์ที่น่าเชื่อถือที่สุดของประเทศไทยนำเสนอกีฬาออนไล - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWVRMWjVkZDZDRmh4ZXZJYmZLNXMtZzdmSWhNTFI4dEUzaUN6d19EclQ3ZXJ5TXZfSzNwMmdZNmRXZ1RBS05GdWRVUUM3V0hGYVlYRnlreUpOYjZCQmU5RHRVeDF5MXctdnhzdUxvSzBMODNSaXJmWWVHSTBkNDJSa2NxbWZHRVRVcnJ5TjBVYlRFMGxNSzFIS2YwUHd6blJ6Y0ZPZk82WVExUjd5X08weUc2ZUtweFk?oc=5",
-      "published": "2026-12-05T08:59:18+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
     },
     {
       "title": "คปภ. เปิดเวทีประกันภัยโลก 2026 เจาะความเสี่ยงยุคใหม่ ชู AI พลิกเกมธุรกิจ - Thansettakij",
@@ -1464,293 +1751,6 @@
       "published": "2026-12-05T08:56:00+00:00",
       "source": "คลาวด์ปัง",
       "category": "เศรษฐกิจ"
-    },
-    {
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BaVAxc1hqM095TWZIV21SU29oQjM1MVdfbHhjZEF2N0paVEU2Z1NCYWFMcmdxU3lrQ3dhN3RKQkVITzlFTm5XajNaclk1VDk3Q1daaFpHQnhMMVU?oc=5",
-      "published": "2026-12-05T08:54:40+00:00",
-      "source": "BBC",
-      "category": "โลก"
-    },
-    {
-      "title": "wetter เช็กอากาศ 7-13 ธ.ค. 2569 ลมหนาวมา ฝนยังไม่หมด! - TrueID",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlWkFJY0k2Y1lTR3lDNnFVeF9VYldnQU9YVGtwY3ptQzJSWDJuT2hxcG1uZHhXYUROUXM0d2RCajFmQWxtRWFVR1hIazZ5NVdXQk5XaXFn?oc=5",
-      "published": "2026-12-05T08:46:11+00:00",
-      "source": "TrueID",
-      "category": "สภาพอากาศ"
-    },
-    {
-      "title": "ชูเกษตรไทยยุค AI พลิกเกมผลิต–ตลาด ย้ำเกษตรกรต้องเป็นศูนย์กลาง - เดลินิวส์",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXUnJZUkxEVThQWWlsNTk0QTZQdEY5THVNTG1tbGxFbGd1cGRyZXoxLVV2YnR0MmstcXBmekJBSHZ6UWJMcTZFdURvYWZVemdHMXdZ?oc=5",
-      "published": "2026-12-05T08:46:00+00:00",
-      "source": "เดลินิวส์",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "นายกสมาคมค้าทองคำ ชี้เก็งกำไรหนุนทองพุ่ง 2,100 บาท ห่วงเศรษฐกิจฉุดกำลังซื้อปีใหม่ - Matichon Online",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yY3hYM2wzdEo5R3dTMVRpMU12b1FHUjFjcS1nLXNKU3lxbDJBa3BjRmk0RXJseUhDcWgxUDFnV2tvSDVfcWZxVDR5Sy1GSDZoRDJfcnRRblExLUU?oc=5",
-      "published": "2026-12-05T08:45:30+00:00",
-      "source": "Matichon Online",
-      "category": "เศรษฐกิจ"
-    },
-    {
-      "title": "Donald Trump names Mike Waltz as White House press secretary - Sky News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXV1OUF0ZUVXUFcxTnJKajdSLVVBUHB4V3JzLWlsdS1XejgzTjk1NHhjN2FvLWdwWHV1dkVVdU1YUXpqVW51dXc4cFBsTjU4Y3BlMThVamlicG50S284emR0UzVaelptTHkxa25OUGF0bjNSd2F3ZFo5ZVU0TWRuY19LSmkxaXdEOHRnbUE3dVdmOUEzVnZvb1ZGQUY?oc=5",
-      "published": "2026-12-05T08:43:43+00:00",
-      "source": "Sky News",
-      "category": "โลก"
-    },
-    {
-      "title": "พื้นที่ลุ่ม อ.ปากพะยูน บ้านเรือนกว่า 100 หลังคา น้ำท่วมขัง - ช่อง 7",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OV3VodnRCM0FjcW1ieVdmR3FzMUc2elBueUtaODZTcG1vcG1ieDVfUmlwUDMtLTZ3Q2lEdTI2eEtxZTVyajdoeTNmOA?oc=5",
-      "published": "2026-12-05T08:35:21+00:00",
-      "source": "ช่อง 7",
-      "category": "สภาพอากาศ"
-    },
-    {
-      "title": "น่ารักเหมือนทุกปี! “พี่สายฟ้า-พี่พายุ-น้องเกล” นำพวงมาลัยมาไหว้ “พ่อน็อต” มีซีนหวานโชว์จุ๊ฟ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TdEhPbG43UlNGNHQ4VVpjZ1RpbXlIRVRpMVRYaFRCMWdES09WWUllWEI4NWh3eFpqQ3k4TFgyUDZvVUJmdDBVVFNzeDU3dUw2d1NqSVdB?oc=5",
-      "published": "2026-12-05T08:30:53+00:00",
-      "source": "LINE TODAY",
-      "category": "สภาพอากาศ"
-    },
-    {
-      "title": "แพ้เลือกตั้งเพราะผม...ไม่โกง!! | คนเคาะข่าว ใน ครม.จะมีนักการเมืองที่เป็นสายธุรกิจ...แต่จะไม่ยอมเรื่องที่ไม่ขาวสะอาดพรรคถึงลำบากในระบบซื้อเสียง #คนเคาะข่าว #news1 #ชวนหลีกภัย #ธุรกิจการเมือง #นักการเมืองไทย #ระบอบประชาธิปไตย #ระบบเลือกตั้งซื้อเสียง #ระบบรัฐสภา - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMiighBVV95cUxPNS1EYlFITy11eElIRk0zbjRyTlI0ZUFoUnZuNmtGUU9MTklQM2ViWEZKSExiVU1LNkVkLTRFdlViTFYyMVRNSlp6T1F2XzBsbVMyRzhIWVlzVkxaclZ4WHVRM2R3WjNoUlhWamRyOElPcjM3V2J1ekxuV3BWOWhUNnU5R2dKUUFnc1lPWlpKbG1LcWs4N2tsOWwtT25oYkVJX0xIMUYzMVlxdG1lczFKc01VUEFKdW1SWnNwQVdUSUFyVkhIMmM0SWRYNFB6Nm96RFV2em9zQkhnMEU0ZlZFczdlclhZR0tHcVlhNkkxWEdFZmp5bk1mX3ZBV3Y3ZlNqMktQS2IwbXZnQ0lKckJLYVdLdVd6WEsyUHJ2ODhWVmtXaDVWQ3dzMThROW5HOTQtUENpUy1jaFNzMk9mSGY0c3Y1TFdQSG1lWTRPRmVEWllPRE01RDNlb0Iwc1B5RzJsTEI2M3FxaC1nLXk4ZWloVkVBYy1rOUNVak0wT3hJS1k5cFp3NUZQMWZYME1hNS1TaVhVWTlKcGhCWGdtNXloWUlpR0hSSURIN2Q0bThqMjFOVjI1cHBDNzAzb25QVDItblNYT3Zkc25uZkdyT0tfWWF1RUxwM2RtR3dlOGQySEtGRzlRaS1zUmRnUzA4ekxGVEtkaVdrRmxWckNRN3pBTVJFYVU5WkJTc182di1LVFBhMzBSWmN1MVF5RnhjUlk5NmhlY1NkaW9qQ1BGZWJadmJFYWZGMEkteS1jQnF0TmFyU0xYZ0xqNjRhSG9fOWFPaEFTNk8tTkEtLVhpN0p5dXV0NnYxZkFFRng3STl5M3VYRFh5NGZxOU9YdTZCWXQyX3d1QWQxNDNmdjBsWjFGZm01T29lSHNBU0pvMGp4Y2ZOOVQ0RVpORGlTTVFzcVV3eVJRVUNWV1hmUUp5SUgxdjNLN1hDY1VvUmlWbW03RUlnclZwYXhYaDFiQ2tWc1A4NHBPeF85Z0RIdmNRbmltaEZNVHBNV2ppQ3JGeHN2by1tTWRSQ1h5THZFY25wOEx5ajg3dDE1UnBfMUdTV3pCWXNsU242VmRKaTVPcC1zOXRnbUtsS3Q1SDhrZzc3WGZKbDE2bUdwLVc2Q1BBcUpaeVZZR0QzQVNtNWZEUzdNZTNNOTk2YTc1MExyaFBOaXhYQ3EtWHlBSWNldWVyX1ZQWWpJcm5IQ3o3Z3hfS0pXQlZzc3drbDZ0RWU1TlNLNks1Sml2aFVqZk5zdDV2a25xM0M0Q0ttaVhqTVI5M2dMTGN5U0hNRWJiaVUwV05lYmlnQ0gyTEV3VXllYzFSTDVZRzNoZ0tEVU5Id1JMUnJ6c2s1Y05vWjdFVlAyejVITWoxU1NtOTdyQzJrZw?oc=5",
-      "published": "2026-12-05T08:28:01+00:00",
-      "source": "Facebook",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "สรุป SET100 เช้านี้ SPALI บวกสูงสุด 2.71% | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40YUxINlFNLTctaElxbDFicFBCeWpxMDV0cVFkb0RqU1o1UWdjUVloVDJ6VUNaek1MXzdsemppUXZsU0tQSU55a3hUSk9XTDRrbmNoMjhn?oc=5",
-      "published": "2026-12-05T08:25:47+00:00",
-      "source": "LINE TODAY",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "\"TLWA\" หนุนใช้ \"AI\" ร่วมเปิดตัว \"AdTrust.ai\" - Sanook",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wUHJraGhlLUpvQnhPbUNxNU5BRGdsOG4yVUxzNDZtajdCbTY5T1BsSko0ZVdfVFhuVExVWkpDMFlpT3FtS1kydGVlbjE?oc=5",
-      "published": "2026-12-05T08:24:20+00:00",
-      "source": "Sanook",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "TEGH ชี้ภาษีมาตรา 301 กระทบจำกัด ลุยตลาดยุโรป-อินเดีย ดันยอดขายยาง EUDR แตะ 50% | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iOGlRLXBidkdYNmVUVHU0eEZtNnVVbkw4allfdTlpcm9kQzZDdE4taG5vMFBBR282blRmRXJGbVQ1Q01CQ0twY3h6eFhES1NKcXVPNjBR?oc=5",
-      "published": "2026-12-05T08:18:10+00:00",
-      "source": "LINE TODAY",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "'AirAsia Move' แบกไม่ไหว! ประกาศเตรียมปลดพนักงาน 30% เซ่นพิษการเงินกลุ่มบริษัทแอร์เอเชีย - แนวหน้า",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uT2twT0VIejhGYWRVc2dPWFdaOVEtZjRHVmFDaEVXS3VGUUNMaURjVE9SaHRVV21heU9rZ2pHcy1QT2ZLSkhOTzlnRlgtN3czYXI4d0ZNVQ?oc=5",
-      "published": "2026-12-05T08:15:57+00:00",
-      "source": "แนวหน้า",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "Xiaosu Robotics เปิดตัวหุ่นยนต์สุนัขนำทางพลัง AI ช่วยผู้พิการทางสายตา - TheReporterAsia",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zcGVDMk5uRzEwSWVsS1ZMV25kdGYyd0ZNWHhDNW5POEh0ZHJTUVdtMm9GZm5SU2tnUGhkcFJZbXB3NkY3QkVsa2NocThSTzJuX1EwdzNmNEFnN2NDZnVNczdwaUhNdEgwcWppVTJ2RQ?oc=5",
-      "published": "2026-12-05T08:15:46+00:00",
-      "source": "TheReporterAsia",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "MGC รับแรงหนุน XPENG ยอดจองคึกคัก ลุย Motor Expo ส่งรถไฟฟ้า 5 รุ่นดันรายได้ | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vcDlvNS0xMnJ6ZTc1eHpRRGdTdUhzaElYaDVmQlNBNUZJcUZyeVJWejd2d1hiQXlVNVpCRXprdExWYk41OW9EaVVZM0ZsM2VMaVo2RGhB?oc=5",
-      "published": "2026-12-05T08:13:48+00:00",
-      "source": "LINE TODAY",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "COCOCO ร่วมฉลอง 30 ปี Walmart China ตอกย้ำพันธมิตรค้าปลีกระดับโลก | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPTWJyejFtV2VOVGMwLXZCMEowY3k1dVUtQW9hZzRiakxCT0NsSDd6ejJiYkUtX0dLVEtxaG1tYmU5aVBDUm5hSV81TjJ5LTRydWg2b1Rn?oc=5",
-      "published": "2026-12-05T08:12:18+00:00",
-      "source": "LINE TODAY",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "Germany's AfD in Push to Appoint First-Ever State Premier in Saxony-Anhalt - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGgtME5FZ0N6eXZmXzRvT1BBUEdfWUE5OW1hTHl5QjJzeUdQSUpYYXZ6Y1JpZ2UyME5yNkxZbzdqV0ZfM2ZlMlhZWjF1cU1XM0g2STZLTVVZeGg1NXBleUdvZV9nMUtwWmxoc3dpYVlvWFcxSjVvWlA4NmpfYWpwWHBWNW04RUpKcXYxQlpldE5zRFhpeEtYbXdZaFBmUDEzSml3S0hFTkRIT2NDWG1kZDdQRFM0RDNvX2k5VkFCNmYzMkM1d2c?oc=5",
-      "published": "2026-12-05T08:08:00+00:00",
-      "source": "U.S. News & World Report",
-      "category": "โลก"
-    },
-    {
-      "title": "สมาคมกีฬา จำใจต้องรับงบจากกองทุนตามที่ AI กำหนด เพราะนโยบายจากรัฐบาล - ข่าวสด",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zV19FYklTV0x1VHFob08xdXViaklJQ005MXRmNHNVcEpBQkNJaW0zZVJvU2xkQ0V1aXpSaUNfcVAxR3hiRTU0OE5QRXl5TnVWTnc2aWRUVkN3Zw?oc=5",
-      "published": "2026-12-05T08:07:00+00:00",
-      "source": "ข่าวสด",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "FLOYD คว้า 2 งานใหม่มูลค่า 405 ล้านบาท ลุยระบบวิศวกรรมอาคาร-ดาต้าเซ็นเตอร์ 100 MW | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0blRvanotSE9BRlRyT3V1S2dwbHd5R2Y4THpjZVJzNEROeUVBWm1jY0ZFZkFoLUhRVmg0c3V0bjc4TXY1UEVmcktMVUllV3JELU9IeUln?oc=5",
-      "published": "2026-12-05T08:02:42+00:00",
-      "source": "LINE TODAY",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "บทเรียน ธุรกิจยาสูบบ่อนทำลายกองทุน รณรงค์ไม่สูบบุหรี่ - เชียงไหม่นิวส์",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tdG1BenRzOEdCZXlfZlZzQmt2OURqZUZpWG12YXlQTmRBY2QxNi1Td3hiVk01SEdqd2k1TVNTbTJqRVBRcUZZRFduM1JZY3hNMzhNNWswcXZzaDA?oc=5",
-      "published": "2026-12-05T08:01:09+00:00",
-      "source": "เชียงไหม่นิวส์",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "กรุงเทพธุรกิจ. . อยากเป็นเทรดเดอร์ที่สำเร็จ ต้องรู้สิ่งนี้! | Money Club . “Win Rate ไม่ได้สำคัญเท่ากับ Risk Management” ข้อคิดเตือนสติมือใหม่สายกราฟ จาก ดร.กฤตพงศ์ อรชัยพันธ์ลาภ เจ้าของเพจ ทุกคนปอยมีเรื่องมาเล่า . รับชมฉบับเต็ม ได้ที่ YT / FB กรุงเทพธุรกิจ | เทรดกราฟเทคนิคให้ - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMiyAZBVV95cUxPVmgxNUNyalZnaFNTRjY0MzMxNldNUHFQaGFualNIdEFac25qb1R2dlZTWDZrWThJOVhCX2VrUVZSMDUzNnRDcHFJQmV5M1M1clNfRFdlZUdoaE1rR3NROG5hZU1uR3ZPOWszVVpKV2F4VU1PaUxSeHdkQ1pOZjdQMTEzQ3FZMEFPcl9SSGFMZEtzSGVBc255cDItV1ZLYkNjS0VYYlVpdUdSMHdlQTAxd0ZlNGg3TWg1VWE3YlVQR1FLOFlUNDRmVTVDcGx1YTlnUzVWV09IazZKS2JhR1M0dEtTbklZaXR6UDlwLV9mZmk5TXVaMnlpZW14NDh4bW9OSmM4ZFNrWFIyM0xOczJPY1BqbDltSHM3dk5YTnMxdU5MeHZTU1ZmR2FsWkI1S2o5MGdIMUJRc2x6YnY5WWJjaWZKaGhCbGQzbld4bmJjb01SZDRLbjVHWHN5QUEzUGt0SENmUFlSQmpxYWtfc1lwWGc4TllzMDlnZWdyaHN1T3V2dlhxX0Rpa1NjbzdTVDRmZTNxa2o4b2g5SFNQZnV4ZWE2S0xYdkowaDdweEpWRGxBZ25icE1jR0ZucUF3ZUVwLXpiM20tVEVTWUtqbTN1V0FFN1pqX3l5RlJxcGxKRmtoWUJNOEtGYjhpOXBhUm83Q3Bkcng1VGhGbkNEX2JqbDJWcU1NQ1huS2xiTHBnek5RdWljMURrWHZraHV6ZkVBSm9QclZNbjhCeXFTYVFETEZvV2c2VUZIclVyREp0SV9PTlMtaHh5NGJPeExNU1F6ZUR4Y0lYLVZ4cTcyaDRfVjJyemZXekV5emh6YldyV3BXa0FMMWpiUzVWcWE2S08tVVRxcUVfT2Ztdlp6dTljYW1FTzczcnFTVTJnNWU0bGl4SmVWMnlNMkY1QVhGMm9pQzRiUDRJTzRlUEg1ZXQtRWo4M284NW9odU5pSWhONmhnVE5IalA3cjFlUDQ4S0h5Q2RMMWhhQkMxaUdIRFJqUXo5VTNzYnMxRVNNX1RkUE5rd2Y2U1ltYlJtaW4wSjhKRmRlbG8wNmpGRFBGUjMzaGV5Wmk2YWhSVWhIUmRKQnJmMUF3QWw1QzJkV09CVlpNaFRsWHdZXzA?oc=5",
-      "published": "2026-12-05T08:00:50+00:00",
-      "source": "Facebook",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "ตรวจหวย ออมส นคาสิโนออนไลน์ที่น่าเชื่อถือที่สุดในประเทศไทยพร้อมอุปกรณ์กีฬาออนไลน์และคาสิโนออนไลน์ รับรางวัลเกมกีฬาออนไลน์ฟรี เข้าร่วมความสนุกคาสิโนออนไลน์คาสิโนออนไลน์ที่น่าเชื่อถือที่สุดในประเทศไทยพร้อมอุปกรณ์กีฬาออนไลน์และคาสิโนออนไลน์ที่จะเพลิดเพลินไปกับชัย - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWXNNTmdjMk1jU1k0c1BFWGFxUW9ZX3dvWjZ1TmdTQ29WUE5yeENMRXdoTEU5SEZZM25GRnZHcm9QTTczZWltVWo4bUQwUTRNTVRtbTZyU3NhVmlZX09mTldCbmhwWkZpNWhQZFFmaVR1YVByUFYyRFFuTzI3LXFOWXRnY01IZFdGWjQ5ckpCenFSZDJVd1VMY2l2LXpzbFhpaWtRQlVWdGRwV3N2WFlNeWhMZEtCbzZ4RnJza2JSTFV5MkZIeGRuX1pPQXNhYW54ZkFUTV9MM0E5aVFjUzY3WFBtWW9penpPdklmVS11S0pFUU16N0lxYktGUTVhQm0zbWc?oc=5",
-      "published": "2026-12-05T07:55:28+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
-    },
-    {
-      "title": "SISU ปักหมุดไทย! หารือมหาลัย-วิสาหกิจจีน ปูทางฝึกงานและเส้นทางอาชีพ - bangkokbiznews",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WMUJIX2MyLV9ieHVKVlVyV3VuZFdUNFE4ZzhaeUdQTElVNldrMGVDODNIZTRsb0JpX1BrVHJoajFxdHVQYTR1TjZfYVl2TjZlSlF4OWpwYw?oc=5",
-      "published": "2026-12-05T07:45:00+00:00",
-      "source": "bangkokbiznews",
-      "category": "ไทย"
-    },
-    {
-      "title": "สมาคมกีฬา จำใจรับงบกองทุนฯ ตาม AI ตัดเกรด ชลิตรัตน์ซัดบริหารแบบนี้ ผลงานดิ่งเหวแน่ - Matichon Online",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YLUhGUElaYkJRaFM5aThiTHJVUER1MFhHMlU1OWhScDB3MnFGMUhGUTRKQ05OaGlNRmhyb2d0Y3dhV3JPV1VfQldXbkxKNnh3eE1XT0cyRS0?oc=5",
-      "published": "2026-12-05T07:42:00+00:00",
-      "source": "Matichon Online",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "สมาคมกีฬาจำใจรับงบ ตาม AI จัดสรรแบ่งเกรด “บิ๊กหม่อง” เตือน 2-3 ปี ผลงานไทยอาจร่วง - ผู้จัดการออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HajRybTZjeDRjTWMxRU1keVNNSGo5ZTFRb245a1o2YzNHX1dTMjM3MVk1NG1LdWQ3S29TbWItc1c3Q0RRNkdiNTNZSk5NcFQ3MTBTM0VCSmFBbm42?oc=5",
-      "published": "2026-12-05T07:39:00+00:00",
-      "source": "ผู้จัดการออนไลน์",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "AI บีบให้มนุษย์เกษียณก่อนวัย วิกฤตที่มากกว่าการตกงานคือจิตใจ - springnews",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YXF6U0E1OUFxSlNCaThWWlVSajVTWWdrYmt5ZGd3cGVOTURtMlRLMXctVXh0R0x0ZVFUanROV0l2ZXNyWDFFLVBKSkJQdHE2ZjBmSFp0MUlXcUNfTEhaRVNGVkJtSmFn?oc=5",
-      "published": "2026-12-05T07:38:23+00:00",
-      "source": "springnews",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "บิล เกตส์ เตือน โลกจ่อเผชิญภัยไซเบอร์ครั้งใหญ่จาก AI ชี้สหรัฐฯ-จีนวางมาตรฐานความปลอดภัย - thestandard.co",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mOV9QRzNtY1N6bGNpYWVobkNrTkNLbUxJbmdOOGJCMUUxX1M5eWFDT2s5eHVKSFN6bXQ0aENBRENQWklaQU5QVGd0YzNXcW9NalZUeG0ySDNjTGFlZkRzeHZXbmdqdm1F?oc=5",
-      "published": "2026-12-05T07:36:42+00:00",
-      "source": "thestandard.co",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "PSU ECON Think Tank คลังสมองเศรษฐกิจภาคใต้ คณะเศรษฐศาสตร์ม.อ.เปลี่ยนข้อมูลจากพื้นที่สู่ข้อเสนอเชิงนโยบาย - ข่าวสด",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRUE1lYlF0THBoaXhlZXA0OHQ2Y0hhUFVMUUlIVi16b2dtTlhQR2JvNlJoNldDeWlGLVVZMWpOclpVR3Y2X1RqdFBfT2lqT0xxdGFlS3l6d1Jjd283SUpEUkM4RTdidw?oc=5",
-      "published": "2026-12-05T07:31:00+00:00",
-      "source": "ข่าวสด",
-      "category": "เศรษฐกิจ"
-    },
-    {
-      "title": "สลด! ไฟไหม้รถบรรทุกกลางอุโมงค์ทางด่วนจีน ดับพุ่ง 26 ศพ เจ็บ 10 ราย - The Bangkok Insight",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmdERrdVhlRERxTHVLOUpSVW9uWmtaWERBejAxVFNfUXhWWmQyOGlfVk9Ta0lDY1JwX1pyNTJLVDhXS1JXQUhsQllfYzA2TkQ4Zkt2SWxCRzZEd2taV3ozTVRQWFFkdmJ6Vmc?oc=5",
-      "published": "2026-12-05T07:30:45+00:00",
-      "source": "The Bangkok Insight",
-      "category": "จราจร"
-    },
-    {
-      "title": "ฝนถล่มนราธิวาสข้ามคืน น้ำทะลักท่วมบ้านเรือน 151 ครัวเรือน ผู้ว่าฯ เร่งช่วยเหลือ - thairath.co.th",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odFZ3RWR0Z010enVXczVPNnRRUzdVanJMU1NiNFlMYm9EZjBOWTAxSTVCOGNMTXpTZG1YZElldzNXWkR2TW1BcTM1dzc4YjNJR0gwaWtfNzlNOGU4U0hHag?oc=5",
-      "published": "2026-12-05T07:30:42+00:00",
-      "source": "thairath.co.th",
-      "category": "สภาพอากาศ"
-    },
-    {
-      "title": "‘วัชระพล’ ชวนมองความคุ้มค่า “พืชสวนโลกอุดรฯ” รอบด้านทั้งด้านเศรษฐกิจ-สังคม – อย่าตัดสินจากแค่ยอดผู้ชม - เตรียมอัดกิจกรรม 3 เดือนสุดท้ายดึงนักท่องเที่ยว นายวัชระพล ขาวขำ รัฐมนตรีช่วยว่าการกระทรวงเกษตรและสหกรณ์ กล่าวถึงการจัดงานมหกรรมพืชสวนโลก จังหวัดอุดรธานี 2569 ใ - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi-wdBVV95cUxQVlFGTVk1cmp4aEZhN1FlZFVhQTQxTm9rekc2X1A2SzU0N2ZGMG1ZTkRlMERIRVBuZ0VJTkJreUtEVm5qVVh6WmhpeEQwRXl2dUl5VUNBN3lUS3lXX2hqek50cm1fUmlXUWc5VkE0TEM5c2tvUk81REJyLUJnZHV5cGs5cFFIUnJCUUZRME1kcGpBZG9HLW5LeFhscGF1WVlmeUM3ZFZPc3FvcFdtcGtWMHpRcDdjN0lJTDBmZDhjUXF5Rmk5Y2lCcWJPRnpUYmFlV3JaVS1hQmVjWVdBdTFJU1RQb2ZTS2RKQ3Y0eVB1ZjhmVmFxU1pVMmF5TTJkV0Q3Z1RhZ0RLWkEzZFdWNzZXaWJlRUp5cHc3YTZhZTI0NEpCN3ZmOVB5T1JyV216MEVvMlZjblBBMDl1YnZ5TlZ5UnJTdTUyVGhZOW9NZE1BT2F4NnJ3WFNwdTNpeHE2MmxiYVpBTGpVT3F6d3NWa3dHRmp4NFJ5TGFxM0dsVFk4Z1Z3bXhZZlJ6b2V6VWRsYmZfRlMxVHYwUTFtRmlRMS1CaTVzU1ljZjdrT1ZpVDhXNmNad2RaM3J1dGpPM2xYcWJCTnlEVXlzN2FFVGJZZzJ4REUtVHVyREJXT0E5UGVJcG1SclpESGZzY3RlQzVLTFhDS2VYY1VHMnRST3NTN3ZjOUt4YmkzUHF3aG1oa0pmRDUtb3ZYSjRKNXBPQ0NMRWdPSW9qSWNWYnZyYzhMSEZRRXV4RVFJNFV1OGtia3dTeFpNR0c4cG5kWVVMWG5hXzdwMXNFWWUxZFVrWTFkVEptX3VTdWd1ZzlUY3RwZnpYdDQ0LXdhc28tdXFpVWMwUDhfT25ON3k1dWFHaHZrcl8teFhNX3BKU2N1alZCclpHa3k0OFZFYlI2SklQaGdxSUJlY0pVNnFFV2pPWU55S20xU3R2SFQ4WmpXY2JBMWF1X2t3emg5eTVBSmp5SEZuQmY0VS00bUlnaXJGdkFCY25WWEhVZ2p6SDhUdzBUTHJDWlE0LVpEdDhkNFlSR1pPYkNmYkxnallCTEdFNFZRTU5qem9iWHlUUWN1aXU2X3N6UGFLMEZDMnE4RTNKWmk1WE5JWFRkNEpzekR0Y3JNZThlT0V5c29rQkR0cmY3bGg5UEtjeDl6SENfc2MxUVEzUm9jMmlqVWp3TGVFMGRZUkYwSWRzWll3ZVBpcmpTRi1jczVwdkVRbU1hdENUQ1d3WXVuTWdQTGZzbXFRYUE1eTRVbVgweGgxbHJBNlBnVENHMzhCektLTjJ1dkdRUXNKR1JoMHQ4UlR3VlJwazFPcVcwN3V2MnU5TGN0NjE4dmN1WlB1eUlGQnJnaG9oWQ?oc=5",
-      "published": "2026-12-05T07:30:20+00:00",
-      "source": "Facebook",
-      "category": "เศรษฐกิจ"
-    },
-    {
-      "title": "นายกฯ นำ ครม. ทำบุญตักบาตร–ถวายราชสักการะ รัชกาลที่ 9 เนื่องในวันชาติและวันพ่อแห่งชาติ - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xQnpSZDZ3aVRMTURPZk1obGt2OHBoVlRqOGNEMTRQaWMySjNJelhwMnRaOGMzQ05sQ19aVHRmeEF0RTBEa2w3VVhEMkV5SzJYZEhVWXdB?oc=5",
-      "published": "2026-12-05T07:23:04+00:00",
-      "source": "LINE TODAY",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "ตรวจหวย 17ก นยายน 2561โอกาสคาสิโนในประเทศไทยจะทำให้คุณตื่นเต้นทุกวัน เปิดโลกใหม่แห่งการเล่นเกมออนไลน์ด้วยเกมไพ่ที่น่าตื่นเต้นที่สุดโอกาสคาสิโนในประเทศไทยจะทำให้คุณตื่นเต้นกับการชนะรางวัลแจ็คพอตที่ยิ่งใหญ่ที่สุดแห่งปีของประเทศไทยทุกวัน - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOc1dJdFY1UzhjaGppT19Zdk51b2dUcEZOQ185SWhYcmZlMldSeXN5dnVSQ19zVVRWbmdQUHk1bkdLSHdYRHNvMFJnNVNsaFZ5TW5KeUcxdkd6ek1WOFBoc2FuWjV6VmdCNFpfSG80NWZBMGxSMmdhbUFuYU5DTTkzdFZqU2d1UGhTZEZWajdSeGhRVDRYVDNxYUhUZjhZNEMtNVRrX0FJdnczYVdhbWxqa0RKSzZsckh1dlVZN3Q2RFpUdGVGVEpnQW4wWmxCbkNfVmhtbU5hc2JMVGh3amtERWJJb1FwS2xkWnd5ZEZzUDhFdHN2cnoxOXkwUUNLRmg4cGVSX3lxdzdaVDVDRmhTTFQzUFFEUXc?oc=5",
-      "published": "2026-12-05T07:19:13+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
-    },
-    {
-      "title": "คนแห่เที่ยวช่วงหยุดยาว #วันพ่อแห่งชาติ 5-7 ธ.ค. พบขาออกจาก กทม. มุ่งหน้าต่างจังหวัด มีรถติดหนาแน่น - thairath.co.th",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUaU9GQ29IbkVjQ3I1bkwyR1VveXk3bDhuY0FlQzZtN0dJMVJxSElNem93elZCdjFsb1JtTTAxeVBSUEhMbmtxUXYxOXdfeDVRNU5Dd2FScFpLdFBIcEdOVQ?oc=5",
-      "published": "2026-12-05T07:17:04+00:00",
-      "source": "thairath.co.th",
-      "category": "จราจร"
-    },
-    {
-      "title": "OpenAI รายได้หยุดนิ่ง 5 หมื่นล้าน ต่ำเป้า 20% หลังเสียแชมป์ API องค์กรให้ Anthropic | การเงินธนาคาร - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YdXd5U1BwMkxRSDR6STRpWmFhQzZQeFZwaVp0clZIcTRSWkx0VVM4S0VoTkZTRFVFeUlKbDM0NGlEZTczQ3pRVEZZQjB2dGZYT19EbEVR?oc=5",
-      "published": "2026-12-05T07:10:46+00:00",
-      "source": "LINE TODAY",
-      "category": "เศรษฐกิจ"
-    },
-    {
-      "title": "เสนอปฏิรูป ‘ประกันสังคม’ มีอิสระการบริหารงานบุคลากร-การเงิน-ลงทุนภายใต้กรอบกฎหมาย - เดลินิวส์",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzcl94R3gxdXo4NTVFQVNJOHFQUmxQdmtpUGZrd0FnV253TTE3bC1hdXh1RDVWVXZKdUttZ0YtUmJSemU3ZW9rMFFLSFdjMlh2a2NF?oc=5",
-      "published": "2026-12-05T07:10:00+00:00",
-      "source": "เดลินิวส์",
-      "category": "เศรษฐกิจ"
-    },
-    {
-      "title": "วิกฤตสื่อไทย ปิดรายการ ลดคน รื้อโครงสร้างธุรกิจรับปี 2570 - The Bangkok Insight",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45ajBvc2IyRDF3ckVzaFlvQWhfU0doWnBEUk9CODZSckt3TDc4amFEdU9MQ1VsYmdqU3BUYlFNcWNUU3VBeXpiUVJ0YlhQQmQ1MFM2TmpwVFZXR2JJT3Q2dWNoQkMzWVU?oc=5",
-      "published": "2026-12-05T07:05:58+00:00",
-      "source": "The Bangkok Insight",
-      "category": "ธุรกิจ"
-    },
-    {
-      "title": "‘Quantum AI’ ภัยคุกคามจริง หรือแค่ตลาดตื่นกลัว? ถอดรหัสวิกฤติบิตคอยน์ดิ่งหนัก หลุด 50,000 ดอลลาร์\n.\nราคาบิตคอยน์ปรับตัวลดลงกว่า 60%  ซึ่งเป็นระดับต่ำสุดในรอบ 2 ปี ท่ามกลางดัชนี Fear & Greed ที่ดิ่งลงแตะระดับ 6 สะท้อนภาวะตลาดตื่นตระหนกขั้นสุด\n.\nความวิตกเกี่ยวกับความก้าวหน้าของเทคโนโลยีควอนตัมคอมพิวติ้งและ AI ที่อาจเจาะระบบสินทรัพย์ดิจิทัล ถูกประเมินว่าเป็นเพียงแรงกดดันทางจิตวิทยาจากความตื่นตระหนก เนื่องจากในปัจจุบันยังไม่มีหลักฐานว่าสามารถเจาะระบบเข้ารหัสของบิตคอยน์ได้จริง\n.\nวิกฤติการร่วงลงของราคาบิตคอยน์รอบนี้ยังถูกซ้ำเติมจากความกังวลต่อนโยบายดอกเบี้ยของเฟด เงินทุนไหลออกจาก Bitcoin ETF และการเทขายสินทรัพย์เสี่ยงหลังการปรับฐานของหุ้นกลุ่มเทคโนโลยี\n.\nผู้เชี่ยวชาญหากหลุด 50,000 ดอลลาร์ อาจเป็นเพียงการหลุดชั่วคราว พร้อมแนะนำให้นักลงทุนบริหารความเสี่ยงอย่างรัดกุมและไม่ควรรีบซื้อสวนตลาด\n.\nอ่าน: https://www.bangkokbiznews.com/finance/cryptocurrency/1263660\n.\n.\n#กรุงเทพธุรกิจ #InsightForOpportunities #กรุงเทพธุรกิจFinance - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMikAdBVV95cUxNcHhMR2ZXZU1JOFNYQlR1N19VWVRKZFM1Zm90eGZHM0RSZWs3YnJBN25SU1FiZU1La0dST0FIcTNabkJBOVgxdnA1NDJzRWJoQnZibS11OWVHSTFCVFlyNWlXRXN2Y3J3UHVHVjBfeVFESjlnN051X1Z2ckhGWGo4U29Ldk1DSkNsZkNqMk9OTzFDZ08xdGJWZHNKbTJRVG53d3dwVGc0azVhaG0wZUFTbmVFeGNtYk1MNFN5Y3pUS1czMWtmRmFSQ3hUME1fSjdUcnpYb2NlYnhURXRzeC1ZamJwUm16VkhaU3BKWFl1S1I4MHFzNk1oek5hLU1BTkxGT0RIVFNrU0RueVdsUmRGMjJlcktmbmE1RnlwUHh4VHNYVUpXQ1pIbXlrd0hMVU5QZ0Y2UDJEaGluNUl5RkFpNjZzdWRKdVVkT3h2YVNFZkNoUjFBRk43S1gtbl91Y2xnMkphM0xpWGRheHpGRmVtWEJvRHBXXzE4Q2w1M05xX25ONjVDa05qdmJXNUJKRDYxUVBWbEd2TjdHRmNzTGthMzBxMnVkbG5BVWo4Nm9rckZNX0hHY2d0b2tYaFdMb1k2SEJmal9OTkNaaFBxa3ZoaEJwSDBlQUtmMXVvRnpIdm9HVlhHMGVzcmJkMzlTY1dGZlZ3ZnROYWhYYzJFb05xRnhyOUg2RUF5cDE5YnR6Ml9XVlFQWFoyNmJaVEtQYXJycEVGVEpSVWNSazhjcEpDSVg3cFlmRWZfNTVUTGxEQjFFcGs0R3hZUzBXR0NVcU9Ea1h5WDN6cXBxa2EwZ0lDVThfRzhjS3RPMFlMbG10ckd1LU9ZQTNRdVc4VVlkVThOSng3QlptaWRiNlNHN083cTFsODUzVmJCa0hMYXlXMjJ3dk5LYmxCM3ZyNDUwZkRxSF9DMGE1UGZKQUh2dU9jYmdsaEhFeG9sZ3VyQlUwVGZEVC1lT2MyQUZiUnY4SzFvUVNfakIyZDBxQ3M2OFVkQk54LVQxNi1UaFZsTHdNaThGTlczbzJ0em1RblpDejFJR0RNRUFFWVQtWGlrOUNRX3NUMEFqUWdIV09TSEpJdUNEbEJaUkVzb2VZV2lZU0YwYUs5UUV6X1BYTVg4MEdVZGNYdndTNXBYY3BwSDJzdk5aRElqbTh6VzN1eEZINS1yZndEQUc5ZTk0TVRENUpYOXlwWGtINFhLMi1lWTNSYVg?oc=5",
-      "published": "2026-12-05T07:00:08+00:00",
-      "source": "Facebook",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "Watch: Why did this woman let her face be used to make viral AI chatbot? - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KVW1MN3JXZ2VtZE1tT19YM0hOclBjWTBTR25IMFJGb2ZtTjhBd1N0ZVk2ZkpLcjBXaGw3MEp6YTlSODl5YWVJVmtqQVEtb3FydHcwYWpIZHY?oc=5",
-      "published": "2026-12-05T06:56:25+00:00",
-      "source": "BBC",
-      "category": "โลก"
-    },
-    {
-      "title": "เกม แตก ง่าย pgเข้าร่วมความสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดในประเทศไทยในปี 2026 และเพลิดเพลินไปกับประสบการณ์คาสิโนที่เชื่อถือได้และราบรื่นโดยการเปิดบัญชีคาสิโนด้วยเงินจริงฟรีเข้าร่วมความสนุกที่คาสิโนด้วยเงินจริงที่ดีที่สุดของประเทศไทยในปี 2568 เพลิดเพลินไปกับประสบการ - Portal Imbiara",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjVkTHF0aXlSLVdXR1JYTlRXYkM0emN2X3F2ZE9jYWVMa1IxUkNvVS1mNDJRdTl2anRVWmJCNldCUFhxUmVnNUloTDBKUHEtVV94eXlyV0dQSXVIOW9QN0lTbWUxb1loY3Q3RWZyOGc0d0M0aEl3aFMxandlTzRvY3YtZHZ1NGtiR1RRa1JpcGpZNW9oWXBEUi1uamZjSW5LRkVLd1c1MW1nZUdPSGVzdzBDSTNKMDF4TjAwdkdKRFJhRVgwZnFqZmN5NnI2N2d5MEdHYTIxZ2x5M3ZrR2pCQ1AxbGFxcENiM2pUdg?oc=5",
-      "published": "2026-12-05T06:54:15+00:00",
-      "source": "Portal Imbiara",
-      "category": "ไทย"
-    },
-    {
-      "title": "นิวยอร์กไทม์สแฉ 'แฮกเกอร์จีน' ใช้ AI เจาะระบบหลายหน่วยงานในสหรัฐฯ รวมถึง CIA และ FBI - ผู้จัดการออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ga21FVm1ZeGdrSmhra2gtbjF4NTJOeFlKSlE1RWJhYnkzeTFodXpOY3pxanM3cm5oTmIzRjJvMUdrUXZ1UGJ3cXBWdE1uNjZlNWktME9kYnRIMDNOUGc?oc=5",
-      "published": "2026-12-05T06:35:00+00:00",
-      "source": "ผู้จัดการออนไลน์",
-      "category": "เทคโนโลยี"
-    },
-    {
-      "title": "FM91 Trafficpro. . ภาวะPM2.5 กับสัตว์เลี้ยง EP.3 : FM91 คลินิกสัตว์เลี้ยง : 5 ธันวาคม 2569\n\nFM91 คลินิกสัตว์เลี้ยง : DJ นิตยา ลีธีระกุล ทุกวันเสาร์-อาทิตย์ เวลา 13.30 - 14.00 น.\n\nสัมภาษณ์ นายสัตวแพทย์ชิษณุ ติยะเจริญศรี รองประธานมูลนิธิช่วยชีวิตสัตว์ป่าแห่งประเทศไทย \n\n#สุนัข #หมา #แมว #สัตว์เลี้ยง #PM2 - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMiigVBVV95cUxNNXdGQ3JES1Y1NXhqY0pYSkNqZ2lqSzRpR0FwaVR5bGI2RjlvUy11ZkllamVhc2pUX1VyMW5uaWFlaFZ6TWN3Rk5JSGxFWlNVR2ttZVd5V21OS0RSMHFrQlBoOXdTcEEwYUJTTWc3cU54X2d2b3k1Y2tjZk1JRTM1ZDhjWDl0YWhGeGI1QlZGdTZuUEpwOXBxREdhR2tpVEdnUHFFNS1UNGxFd0dxVjZROWJSNnhnQmNQQjdtTzVmTW1YLXNxaTBWMFYza3V3YUczdkJtcnNyT25qbWp6S21HdkRTT1NFODFpWEVTeDYzTnl5QWFNVzRvcW1udnNteTJ1WFh6am1haEc5MkZKZmdsc1k0ZEJwWHZodXRIN0xNckE5QnFjcmFVMlhKa1FqM3hPU1V6R1lrelhnUWVoSXl3d0hnQlJfTGdBTEtKQUpHdzR1RklWVkh4X3NlSjVyTTFyQWFLbnNfOXBWWXhlQmhjeW00WXFQc3I1b0c1Y1dzT1pib3BFdjZ4ZUprX1ZBTWZZblE5Mi0zU2VQQUNRTTlVT0VPS04zY0ROenRSa2ZqT1JKdlEtbGh1ZGxUUjJQc09ONGxpSGhjbDhqalFEN2FMRGFLdzdiWHk5Uy1Qb043SnhWVVVMdmoyTENVYko3ZVFOT2FqY19jNEZERUQzejlpUlpacTA1cW5DOEVLRTU0VnR0NWJzM0FEQS0tNThsNWNXaWVhOTEwQ3IxcmQ2dDd4dC1JZ0p5VWtrVkJ2SGFYeFhiZWVOQm5ZOEdNNTEzclFUTk9YM2lJU1hoY3p1djJCbW5uUGR4a1FvOEJpSVQwQ1RlZ2VaRHlWbVgzZUhfeWNhNXVGbW0xUmNYZw?oc=5",
-      "published": "2026-12-05T06:32:28+00:00",
-      "source": "Facebook",
-      "category": "ไทย"
     }
   ],
   "feedErrors": []
